@@ -3,6 +3,7 @@
 # コンパイラ: Arm GNU Toolchain 13.2.Rel1 (arm-none-eabi) を .toolchain/gcc に展開しておく。
 # Python の docutils: .toolchain/venv に入れておく。
 # 使い方: build_tools/build_5d2_macos.sh          … 差分ビルド
+#         JOBS=8 build_tools/build_5d2_macos.sh   … 並列数を変える (既定は 2)
 #         build_tools/build_5d2_macos.sh clean    … 5D2.212 とモジュールの生成物を消す
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -31,4 +32,4 @@ if [ "${1:-}" = clean ]; then
     exit
 fi
 
-make -C "$ROOT/platform/5D2.212" -j"$(sysctl -n hw.ncpu)" "${OPTS[@]}"
+make -C "$ROOT/platform/5D2.212" -j"${JOBS:-2}" "${OPTS[@]}"

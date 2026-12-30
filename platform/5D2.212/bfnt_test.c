@@ -66,6 +66,7 @@ static volatile int running = 0;
 static volatile int quit = 0;
 static volatile int page = 0;
 static volatile int dirty = 0;
+static volatile int closed = 0;     /* テスト中に ML メニューが閉じられた */
 
 static struct stats stats[NUM_ENC];
 static int best_enc;
@@ -176,7 +177,7 @@ static void count_chars()
     memset(stats, 0, sizeof(stats));
     bad_glyphs = 0;
 
-    for (int i = 0; i < NUM_CHARS; i++)
+    for (int i = 0; i < NUM_CHARS && !quit; i++)
     {
         uint32_t c = char_code(i);
         for (int e = 0; e < NUM_ENC; e++)
@@ -368,7 +369,7 @@ static void draw_chars(int first)
     int last = MIN(first + PER_PAGE, NUM_CHARS);
     bmp_printf(FONT_SMALL, 4, 4, "Characters %d-%d of %d", first, last - 1, NUM_CHARS);
 
-    for (int i = first; i < last; i++)
+    for (int i = first; i < last && gui_menu_shown(); i++)
     {
         int x = ((i - first) % COLS) * CELL_W;
         int y = ((i - first) / COLS) * CELL_H + GRID_Y;
@@ -418,6 +419,8 @@ static void bfnt_test_task()
     running = 0;
     if (gui_menu_shown())
         menu_redraw();
+    else if (!ml_shutdown_requested)
+        redraw();   /* 閉じたあとに描いた分が残らないように */
 }
 
 static MENU_SELECT_FUNC(bfnt_test_start)
@@ -427,15 +430,33 @@ static MENU_SELECT_FUNC(bfnt_test_start)
     page = 0;
     quit = 0;
     dirty = 1;
+    closed = 0;
     running = 1;
     menu_redraw_blocked = 1;
-    task_create("bfnt_test", 0x1c, 0x4000, bfnt_test_task, 0);
+
+    /* 奇数が返ったら失敗 (modules/lua/lua_task.c と同じ見分け方) */
+    uint32_t id = task_create("bfnt_test", 0x1c, 0x4000, bfnt_test_task, 0);
+    if (id & 1)
+    {
+        menu_redraw_blocked = 0;
+        running = 0;
+    }
 }
 
 /* GUI タスクから呼ばれる。0 を返すと、そのボタンは ML メニューにも Canon にも渡らない */
 int handle_bfnt_test_keys(struct event * event)
 {
     if (!running)
+        return 1;
+
+    /* 集計や書き出しの途中でメニューが閉じたら、終わるのを待たずにボタンを返す */
+    if (!gui_menu_shown())
+    {
+        closed = 1;
+        quit = 1;
+        menu_redraw_blocked = 0;
+    }
+    if (closed)
         return 1;
 
     switch (event->param)
