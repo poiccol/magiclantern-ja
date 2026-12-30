@@ -19,6 +19,12 @@ build_tools/build_5d2_macos.sh clean    # 生成物を消す
 `doc/cam/*` が無いという `cp` のエラーは無視してよい（元からの動き）。
 zip には、ビルドした人のユーザー名とホスト名が入る（`version.bin`）。人に配る前に確かめる。
 
+## 日本語化の資料
+
+- 対訳表: `docs/ja/対訳表.tsv`（元はこのファイル。直したら `tools/ja/check_translation.py` で検査）
+- 用語集: `docs/ja/用語集.md`、設計: `docs/ja/日本語表示の設計.md`（表示の実装はまだ）
+- 英語の抜き出し: `tools/ja/extract_menu.py`、届いた BFNT.TXT の判定: `tools/ja/check_bfnt.py`
+
 ## 決まり
 
 - **upstream には push も投稿もしない**（読むだけ）。upstream は AI が書いた15行程度以上のコードを受け取らない（`LLM_POLICY.md`）
