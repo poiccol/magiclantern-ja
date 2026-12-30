@@ -1,0 +1,1982 @@
+英語	日本語	状態	種類	ファイル:行	メモ
+Modules	モジュール	訳	タブ名	src/module.c:2110 src/menu.c:5523 src/menu.c:5527	
+Debug	デバッグ	訳	タブ名	src/module.c:2111 src/mem.c:1711 src/menu.c:5524 src/debug.c:1841 src/lens.c:2271 src/patch.c:521 src/zebra.c:4534 platform/5D2.212/bfnt_test.c:523 modules/file_man/file_man.c:1315 modules/bench/bench.c:188 modules/selftest/selftest.c:2783 modules/selftest/selftest.c:2786 modules/dev_tools/edmac/edmac.c:806	
+Prefs	設定	訳	タブ名	src/menu.c:441 src/menu.c:5520 src/debug.c:1836 src/config.c:983 src/tweaks.c:3907 src/tweaks.c:3911 src/tweaks.c:3914 src/tweaks.c:3915 src/lens.c:2270 src/powersave.c:656	
+MyMenu	マイメニュー	訳	タブ名	src/menu.c:444 src/menu.c:445	
+Modified	変更項目	訳	タブ名	src/menu.c:448 src/menu.c:449	
+Audio	音声	訳	タブ名	src/menu.c:5513 src/beep.c:1127 src/audio-ak.c:719	
+Expo	露出	訳	タブ名	src/menu.c:5514 src/shoot.c:6210 src/shoot.c:6216 src/shoot.c:6221 src/picstyle.c:854 modules/ettr/ettr.c:1744 modules/dual_iso/dual_iso.c:1624 modules/autoexpo/autoexpo.c:568	
+Overlay	画面表示	訳	タブ名	src/menu.c:5515 src/zebra.c:4533 src/zebra.c:4538 src/vectorscope.c:311	
+Movie	動画	訳	タブ名・選択肢	src/menu.c:5516 src/movtweaks.c:1153 src/movtweaks.c:1181 src/fps-engio.c:1713 src/hdr.c:486 src/lv-img-engio.c:1138 src/bitrate.c:616 modules/raw_video/mlv_lite/mlv_lite.c:4560 modules/crop_rec/crop_rec.c:2022 src/tweaks.c:2325	
+Shoot	撮影	訳	タブ名	src/menu.c:5517 src/shoot.c:6209 modules/silent/silent.c:1883 modules/deflick/deflick.c:251 modules/img_name/img_name.c:313	
+Focus	ピント	訳	タブ名・項目名	src/menu.c:5518 src/focus.c:1333 src/focus.c:1336 src/af_patterns.c:432 modules/dot_tune/dot_tune.c:761 modules/adv_int/adv_int.c:919	
+Display	モニター	訳	タブ名・項目名	src/menu.c:5519 src/tweaks.c:3916 src/tweaks.c:2035	
+Scripts	スクリプト	訳	タブ名	src/menu.c:5521 modules/lua/lua.c:1250 modules/lua/lua.c:1353	
+Games	ゲーム	訳	タブ名	src/menu.c:5522 modules/arkanoid/arkanoid.c:783	
+Help	ヘルプ	訳	タブ名	src/menu.c:5525 src/menu.c:5532 src/menuindex.c:166	
+File Manager	ファイル管理	訳	タブ名・モジュール名・項目名	src/debug.c:888 modules/file_man/file_man.c:158 modules/file_man/file_man.c:343 modules/file_man/README.rst:1	予約枠
+Movie Tweaks	動画の調整	訳	タブ名・項目名	src/lens.c:2290 src/bitrate.c:617 src/movtweaks.c:1085	
+Intervalometer	インターバル撮影	訳	タブ名・項目名	src/shoot.c:3432 modules/adv_int/adv_int.c:964	
+RAW video	RAW 動画	訳	タブ名・項目名	modules/raw_video/mlv_lite/mlv_lite.c:4017 modules/raw_video/mlv_snd/mlv_snd.c:711	
+RAW video (MLV)	RAW 動画 (MLV)	訳	タブ名	modules/raw_video/mlv_snd/mlv_snd.c:715	
+DotTune AFMA	DotTune AF調整	訳	タブ名・項目名	modules/dot_tune/dot_tune.c:664 modules/dot_tune/dot_tune.c:762	
+List Keyframes	キーフレーム一覧	訳	タブ名・項目名	modules/adv_int/adv_int.c:789 modules/adv_int/adv_int.c:100	
+Post Deflicker	後処理デフリッカー	訳	モジュール名・項目名	src/shoot.c:3484 modules/deflick/deflick.c:209 modules/deflick/README.rst:1	予約枠
+Auto exposure	ML の自動露出	訳	モジュール名・項目名	modules/autoexpo/autoexpo.c:461 modules/autoexpo/README.rst:1	
+Benchmarks	速度の測定	訳	モジュール名・項目名	modules/bench/bench.c:29 modules/bench/README.rst:1	
+Advanced Intervalometer	拡張インターバル	訳	モジュール名	modules/adv_int/README.rst:1	
+Arkanoid game	ブロック崩し	訳	モジュール名・モジュール説明	modules/arkanoid/README.rst:1 modules/arkanoid/README.rst:12	
+Crop mode recording	クロップ動画	訳	モジュール名	modules/crop_rec/README.rst:1	
+Dot-Tune AFMA	Dot-Tune AF調整	訳	モジュール名	modules/dot_tune/README.rst:1	
+EDmac tools	EDMAC ツール	訳	モジュール名	modules/dev_tools/edmac/README.rst:1	
+Expose To The Right	自動 ETTR	訳	モジュール名	modules/ettr/README.rst:1	
+Image name preferences	画像ファイル名の設定	訳	モジュール名	modules/img_name/README.rst:1	
+Lua scripting	Lua スクリプト	訳	モジュール名・モジュール説明	modules/lua/README.rst:1 modules/lua/README.rst:18	
+Raw video v1.1 (MLV Lite)	RAW 動画 v1.1 (MLV Lite)	訳	モジュール名	modules/raw_video/mlv_lite/README.rst:1	
+MLV Player	MLV プレーヤー	訳	モジュール名	modules/raw_video/mlv_play/README.rst:1	
+MLV Sound Support	MLV の録音	訳	モジュール名	modules/raw_video/mlv_snd/README.rst:1	
+Picture Viewer	画像ビューアー	訳	モジュール名	modules/pic_view/README.rst:1	
+Self-testing routines	動作テスト	訳	モジュール名	modules/selftest/README.rst:1	
+Silent Pictures	サイレント撮影	訳	モジュール名	modules/silent/README.rst:1	
+Advanced ramping and exposure control for the intervalometer	インターバル撮影の設定を時間とともに変える	訳	モジュール説明	modules/adv_int/README.rst:8	
+Auto exposure algorithm	露出を自動で決めるしくみ	訳	モジュール説明	modules/autoexpo/README.rst:11	
+Benchmarks (speed tests)	速度の測定	訳	モジュール説明	modules/bench/README.rst:15	
+Turn the 1080p and 720p video modes into 1:1 sensor crop modes	1080p と 720p の動画を、センサー等倍のクロップにする	訳	モジュール説明	modules/crop_rec/README.rst:15	
+Post deflicker sidecar files	明るさをそろえる補助ファイルを作る	訳	モジュール説明	modules/deflick/README.rst:9	
+Autofocus fine-tuning.	オートフォーカスの微調整	訳	モジュール説明	modules/dot_tune/README.rst:11	
+Dynamic range improvement by using two ISOs in one picture	1枚に2つの ISO を使い、ダイナミックレンジを広げる	訳	モジュール説明	modules/dual_iso/README.rst:7	
+EDMAC reverse engineering and diagnostic tools.	EDMAC の解析と診断の道具	訳	モジュール説明	modules/dev_tools/edmac/README.rst:8	
+Expose To The Right - auto exposure that minimizes noise	ノイズが最も少なくなるように露出を自動で決める	訳	モジュール説明	modules/ettr/README.rst:6	
+File manager (browse the files on the card)	ファイル管理（カードの中のファイルを見る）	訳	モジュール説明	modules/file_man/README.rst:6	
+Customize Canon's image file naming (IMG_1234.CR2 -> ABCD1234.CR2)	Canon の画像ファイル名を変える（IMG_1234.CR2 → ABCD1234.CR2）	訳	モジュール説明	modules/img_name/README.rst:15	
+Records 14-bit RAW video	14ビット RAW 動画を記録する	訳	モジュール説明	modules/raw_video/mlv_lite/README.rst:16	
+Play MLV/RAW	MLV/RAW 動画を再生する	訳	モジュール説明	modules/raw_video/mlv_play/README.rst:19	
+Adds sound recording functionality to mlv_rec	mlv_rec に録音の機能を加える	訳	モジュール説明	modules/raw_video/mlv_snd/README.rst:8	
+Image viewer that integrates with the file manager.	ファイル管理と連動して画像を表示する	訳	モジュール説明	modules/pic_view/README.rst:18	
+Stability tests	安定して動くかのテスト	訳	モジュール説明	modules/selftest/README.rst:14	
+Take pictures in LiveView without shutter actuation	ライブビューで、シャッターを動かさずに撮影する	訳	モジュール説明	modules/silent/README.rst:19	
+Module info	モジュール情報	訳	項目名	src/module.c:1947	
+Module	モジュール	訳	項目名	src/module.c:1968 src/module.c:1969 src/module.c:1970 src/module.c:1971 src/module.c:1972 src/module.c:1973 src/module.c:1974 src/module.c:1975 src/module.c:1976 src/module.c:1977 src/module.c:1978 src/module.c:1979 src/module.c:1980 src/module.c:1981 src/module.c:1982 src/module.c:1983 src/module.c:1985 src/module.c:1986 src/module.c:1987 src/module.c:1988 src/module.c:1989 src/module.c:1990 src/module.c:1991 src/module.c:1992 src/module.c:1993 src/module.c:1994 src/module.c:1995 src/module.c:1996 src/module.c:1997 src/module.c:1998 src/module.c:1999 src/module.c:2000 src/module.c:2001 src/module.c:2002 src/module.c:2003 src/module.c:2004 src/module.c:2005 src/module.c:2006 src/module.c:2007 src/module.c:2008 src/module.c:2009 src/module.c:2010 src/module.c:2011 src/module.c:2012 src/module.c:2013 src/module.c:2014 src/module.c:2015 src/module.c:2016 src/module.c:2017 src/module.c:2018 src/module.c:2019 src/module.c:2020 src/module.c:2021 src/module.c:2022 src/module.c:2023 src/module.c:2024 src/module.c:2025 src/module.c:2026 src/module.c:2027 src/module.c:2028 src/module.c:2029 src/module.c:2030 src/module.c:2031 src/module.c:2032	
+Show console	コンソール表示	訳	項目名	src/module.c:2038 modules/lua/lua.c:1124	
+Modules debug	モジュールの診断	訳	項目名	src/module.c:2045	
+Disable all modules	全モジュール無効	訳	項目名	src/module.c:2051	
+Load modules after crash	異常終了後も読込	訳	項目名	src/module.c:2057	
+Show hidden modules	隠しモジュール表示	訳	項目名	src/module.c:2063	
+Free Memory	空きメモリー	訳	項目名	src/mem.c:1635 src/debug.c:1098	予約枠
+Allocated RAM	確保済み RAM	訳	項目名	src/mem.c:1643	
+stack space	スタック領域	訳	項目名	src/mem.c:1669	
+shoot contig	shoot 連続領域	訳	項目名	src/mem.c:1676	
+shoot total	shoot 合計	訳	項目名	src/mem.c:1683	
+SRM job total	SRM ジョブ合計	訳	項目名	src/mem.c:1690	
+AUTOEXEC.BIN	AUTOEXEC.BIN	そのまま	項目名	src/mem.c:1697	
+Customize Menus	メニューの編集	訳	項目名	src/menu.c:316	
+(empty)	（空き）	訳	項目名	src/menu.c:339 src/menu.c:340 src/menu.c:341 src/menu.c:342 src/menu.c:343 src/menu.c:344 src/menu.c:345 src/menu.c:346 src/menu.c:347 src/menu.c:348 src/menu.c:349 src/menu.c:381 src/menu.c:382 src/menu.c:383 src/menu.c:384 src/menu.c:385 src/menu.c:386 src/menu.c:387 src/menu.c:388 src/menu.c:389 src/menu.c:390 src/menu.c:392 src/menu.c:393 src/menu.c:394 src/menu.c:395 src/menu.c:396 src/menu.c:397 src/menu.c:398 src/menu.c:399 src/menu.c:400 src/menu.c:401 src/menu.c:404 src/menu.c:405 src/menu.c:406 src/menu.c:407 src/menu.c:408 src/menu.c:409 src/menu.c:410 src/menu.c:411 src/menu.c:412 src/menu.c:413 src/menu.c:415 src/menu.c:416 src/menu.c:417 src/menu.c:418 src/menu.c:419 src/menu.c:420 src/menu.c:421 src/menu.c:422 src/menu.c:423 src/menu.c:424 src/menu.c:426 src/menu.c:427 src/menu.c:428 src/menu.c:429 src/menu.c:430 src/menu.c:431 src/menu.c:432 src/menu.c:433 src/menu.c:434 src/menu.c:435 src/patch.c:480 src/patch.c:481 src/patch.c:482 src/patch.c:483 src/patch.c:484 src/patch.c:485 src/patch.c:486 src/patch.c:487 src/patch.c:488 src/patch.c:489 src/patch.c:490 src/patch.c:491 src/patch.c:492 src/patch.c:493 src/patch.c:494 src/patch.c:495 src/patch.c:497 src/patch.c:498 src/patch.c:499 src/patch.c:500 src/patch.c:501 src/patch.c:502 src/patch.c:503 src/patch.c:504 src/patch.c:505 src/patch.c:506 src/patch.c:507 src/patch.c:508 src/patch.c:509 src/patch.c:510 src/patch.c:511 src/patch.c:512	
+Advanced...	詳細設定...	訳	項目名・項目名(動的)	src/menu.c:7148 src/fps-engio.c:1704 modules/raw_video/mlv_lite/mlv_lite.c:4171 modules/ettr/ettr.c:1731 modules/crop_rec/crop_rec.c:1594	
+Screenshot - 10s	画面保存（10秒後）	訳	項目名	src/debug.c:949	
+Dump ROM and RAM	ROM・RAM の保存	訳	項目名	src/debug.c:982	
+Dump image buffers	画像バッファー保存	訳	項目名	src/debug.c:994	
+Don't click me!	押さないで！	訳	項目名	src/debug.c:1010	
+Show tasks	タスク表示	訳	項目名	src/debug.c:1052	
+Task list	タスク一覧	訳	項目名	src/debug.c:1057	
+Show CPU usage	CPU 使用率	訳	項目名	src/debug.c:1073	
+Show GUI events	GUI イベント表示	訳	項目名	src/debug.c:1083	
+Image buffers	画像バッファー	訳	項目名	src/debug.c:1101	
+Shutter Count	シャッター回数	訳	項目名	src/debug.c:1110	
+Internal Temp	内部温度	訳	項目名	src/debug.c:1147	
+Battery level	電池残量	訳	項目名	src/debug.c:1169	
+Config options	設定の保存と復元	訳	項目名	src/config.c:874	
+SET at startup	起動時の SET	訳	項目名	src/config.c:881 src/menuindex.c:133	
+Config preset	設定プリセット	訳	項目名	src/config.c:892	
+Config AutoSave	設定の自動保存	訳	項目名	src/config.c:902	
+Save config now	今すぐ設定を保存	訳	項目名	src/config.c:909	
+Restore ML defaults	ML 設定を初期化	訳	項目名	src/config.c:915	
+Focus box settings	AFフレーム設定	訳	項目名	src/tweaks.c:1997	
+Speed	速さ	訳	項目名	src/tweaks.c:2005	
+Snap points	止まる位置	訳	項目名	src/tweaks.c:2015	
+Arrow/SET shortcuts	矢印/SETの割当	訳	項目名	src/tweaks.c:2050	
+Audio Gain	音声ゲイン	訳	項目名	src/tweaks.c:2063	
+ISO/Kelvin	ISO/色温度	訳	項目名	src/tweaks.c:2070	
+Shutter/Aperture	シャッター/絞り	訳	項目名	src/tweaks.c:2076	
+LCD Bright/Saturation	液晶の明るさ/色	訳	項目名	src/tweaks.c:2082	
+Use SET button	SETボタンも使う	訳	項目名	src/tweaks.c:2088	
+Misc key settings	その他のボタン設定	訳	項目名	src/tweaks.c:2100	
+Sticky DOF Preview	絞り込みの固定	訳	項目名	src/tweaks.c:2116	
+Sticky HalfShutter	半押しの固定	訳	項目名	src/tweaks.c:2124	
+Warning for bad settings	設定ミスの警告	訳	項目名	src/tweaks.c:2164	
+Mode warning	撮影モードの警告	訳	項目名	src/tweaks.c:2171	
+Quality warning	画質の警告	訳	項目名	src/tweaks.c:2179	
+ALO warning	ALOの警告	訳	項目名	src/tweaks.c:2186	
+WB warning	WBの警告	訳	項目名	src/tweaks.c:2193	
+AF/MF warning	AF/MFの警告	訳	項目名	src/tweaks.c:2200	
+Warning message	警告の方法	訳	項目名	src/tweaks.c:2207	
+LV Display	LV の表示	訳	項目名	src/tweaks.c:2323	
+LV DIGIC peaking	LV DIGICピーキング	訳	項目名	src/tweaks.c:3438	
+LV brightness	LV の明るさ	訳	項目名	src/tweaks.c:3454	
+LV contrast	LV コントラスト	訳	項目名	src/tweaks.c:3465	
+LV saturation	LV 色の濃さ	訳	項目名	src/tweaks.c:3479	
+LV display gain	LV 表示ゲイン	訳	項目名	src/tweaks.c:3510	
+Clear overlays	表示を消す	訳	項目名	src/tweaks.c:3525	
+Defishing	魚眼の補正	訳	項目名	src/tweaks.c:3550	
+Anamorphic	アナモルフィック	訳	項目名	src/tweaks.c:3579	
+Advanced settings	詳細設定	訳	項目名	src/tweaks.c:3601	
+Screen Layout	画面の配置	訳	項目名	src/tweaks.c:3618	
+Color scheme	配色	訳	項目名	src/tweaks.c:3640	
+Image position	画像の位置	訳	項目名	src/tweaks.c:3650	
+UpsideDown mode	上下逆さま表示	訳	項目名	src/tweaks.c:3661	
+LV crazy colors	LV の特殊な色	訳	項目名	src/tweaks.c:3689	
+Swap U-V	U-V 入れ替え	訳	項目名・選択肢	src/tweaks.c:3694 src/lv-img-engio.c:1047	
+Force HDMI-VGA	HDMI-VGA 固定	訳	項目名	src/tweaks.c:3717	
+Image review settings	画像再生の設定	訳	項目名	src/tweaks.c:3733	
+Play mode actions	再生時の操作	訳	項目名	src/tweaks.c:3741	
+Action type	操作の種類	訳	項目名	src/tweaks.c:3748	
+Trigger key(s)	使うボタン	訳	項目名	src/tweaks.c:3766	
+Image Review	撮影画像の確認	訳	項目名	src/tweaks.c:3780	
+Quick Zoom	すばやく拡大	訳	項目名	src/tweaks.c:3790	
+LV button	LV ボタン	訳	項目名	src/tweaks.c:3810	
+Quick Erase	すばやく消去	訳	項目名	src/tweaks.c:3832	
+Movie Logging	動画情報の記録	訳	項目名	src/lens.c:2063	
+Lens Info Prefs	レンズ情報の設定	訳	項目名	src/lens.c:2187	
+Focus Distance Units	距離の単位	訳	項目名	src/lens.c:2201	
+Lens info	レンズ情報	訳	項目名	src/lens.c:2215	
+Name	名前	訳	項目名	src/lens.c:2220	
+Focal len	焦点距離	訳	項目名	src/lens.c:2226	
+Lens ID	レンズ ID	訳	項目名	src/lens.c:2232	
+Serial num	製造番号	訳	項目名	src/lens.c:2238	
+Version	バージョン	訳	項目名	src/lens.c:2244	
+Capability	対応機能	訳	項目名	src/lens.c:2250	
+Extender	エクステンダー	訳	項目名	src/lens.c:2256	
+REC key	録画ボタン	訳	項目名	src/movtweaks.c:1013	
+Require long press	長押しが必要	訳	項目名	src/movtweaks.c:1023	
+Allowed actions	できる操作	訳	項目名	src/movtweaks.c:1031	
+Gradual Exposure	なめらか露出	訳	項目名	src/movtweaks.c:1056	
+Ramping speed	変化の速さ	訳	項目名	src/movtweaks.c:1065	
+Movie Restart	録画の自動再開	訳	項目名	src/movtweaks.c:1093	
+REC/STBY notify	録画/待機の通知	訳	項目名	src/movtweaks.c:1102	
+Force LiveView	LV を強制	訳	項目名	src/movtweaks.c:1126	
+Shutter Lock	シャッター固定	訳	項目名	src/movtweaks.c:1137	
+Expo. Override	露出の直接制御	訳	項目名	src/movtweaks.c:1167	
+Press INFO	INFO を押す	訳	項目名・選択肢	src/menuindex.c:38 src/shoot.c:4191	
+Pict.Style / PLAY	ピクスタ / PLAY	訳	項目名	src/menuindex.c:50	
+... like this :)	... こんなふうに :)	訳	項目名	src/menuindex.c:68 src/menuindex.c:81	
+Joystick long-press	スティック長押し	訳	項目名	src/menuindex.c:75	
+SET / 	SET / 	そのまま	項目名	src/menuindex.c:93	
+\x86 or Zoom In	\x86 か拡大ボタン	訳	項目名	src/menuindex.c:103	
+Press PicStyle	PicStyle を押す	訳	項目名	src/menuindex.c:118 src/menuindex.c:125	
+Key Shortcuts	ボタンの割り当て	訳	項目名	src/menuindex.c:141	
+Trap Focus	トラップフォーカス	訳	項目名	src/focus.c:1087	
+Follow Focus	フォローフォーカス	訳	項目名	src/focus.c:1122	
+Focus End Point	ピントの終点	訳	項目名	src/focus.c:1147	
+Rack Focus	ピント送り	訳	項目名	src/focus.c:1156	
+Focus Stacking	フォーカスブラケット	訳	項目名	src/focus.c:1167	
+Run focus stack	ブラケット開始	訳	項目名	src/focus.c:1173	
+Num. pics in front	手前の枚数	訳	項目名	src/focus.c:1180	
+Num. pics behind	奥の枚数	訳	項目名	src/focus.c:1188	
+Focus steps / picture	1枚ごとの移動量	訳	項目名	src/focus.c:1196	
+Flash Delay	ストロボ待ち時間	訳	項目名	src/focus.c:1203	
+Copy rack focus range	ピント送り範囲を使う	訳	項目名	src/focus.c:1209	
+Focus Settings	ピント駆動の設定	訳	項目名	src/focus.c:1236	
+Step Size	移動の大きさ	訳	項目名	src/focus.c:1242	
+Step Delay	移動の間隔	訳	項目名	src/focus.c:1249	
+Step Wait	完了を待つ	訳	項目名	src/focus.c:1258	
+Left/Right dir	左右ボタンの向き	訳	項目名	src/focus.c:1264	
+Up/Down dir	上下ボタンの向き	訳	項目名	src/focus.c:1271	
+Start Delay	開始までの時間	訳	項目名	src/focus.c:1278	
+DOF Settings	被写界深度の設定	訳	項目名	src/focus.c:1289	
+Circle of Confusion	許容錯乱円	訳	項目名	src/focus.c:1297	
+DOF formula	深度の計算式	訳	項目名	src/focus.c:1306	
+DOF info in LiveView	LV に被写界深度	訳	項目名	src/focus.c:1315	
+FPS override	FPS 変更	訳	項目名	src/fps-engio.c:1542	
+Desired FPS	目標の FPS	訳	項目名	src/fps-engio.c:1553	
+Optimize for	優先すること	訳	項目名	src/fps-engio.c:1563	
+Shutter range	シャッターの範囲	訳	項目名	src/fps-engio.c:1597 modules/crop_rec/crop_rec.c:1513	
+FPS timer A	FPS タイマー A	訳	項目名	src/fps-engio.c:1607	
+FPS timer B	FPS タイマー B	訳	項目名	src/fps-engio.c:1616	
+Main Clock	メインクロック	訳	項目名	src/fps-engio.c:1625	
+Actual FPS	実際の FPS	訳	項目名	src/fps-engio.c:1632	
+Rolling shutter	ローリングシャッター	訳	項目名	src/fps-engio.c:1639	
+Constant expo	露出を一定に	訳	項目名	src/fps-engio.c:1648	
+Sync w. Shutter	シャッターと同期	訳	項目名	src/fps-engio.c:1660	
+FPS ramping	FPS の連続変化	訳	項目名	src/fps-engio.c:1683	
+Ramp duration	変化にかける時間	訳	項目名	src/fps-engio.c:1693	
+Advanced Bracket	拡張ブラケット	訳	項目名	src/shoot.c:3352	
+Bracket type	ブラケットの種類	訳	項目名	src/shoot.c:3361	
+Frames	撮影枚数	訳	項目名	src/shoot.c:3372	
+EV increment	段数 (EV)	訳	項目名	src/shoot.c:3382	
+Sequence	撮影順序	訳	項目名	src/shoot.c:3393	
+2-second delay	2秒待つ	訳	項目名	src/shoot.c:3406	
+ISO shifting	ISO もずらす	訳	項目名	src/shoot.c:3415	
+Take a pic every	撮影間隔	訳	項目名	src/shoot.c:3441	
+Start trigger	開始のきっかけ	訳	項目名	src/shoot.c:3450	
+Start after	開始までの時間	訳	項目名	src/shoot.c:3462	
+Stop after	終了までの枚数	訳	項目名	src/shoot.c:3471	
+Bulb Timer	バルブタイマー	訳	項目名	src/shoot.c:3488	
+Exposure duration	露光時間	訳	項目名	src/shoot.c:3498	
+Display during exposure	露光中の画面	訳	項目名	src/shoot.c:3505	
+Audio RemoteShot	音でレリーズ	訳	項目名	src/shoot.c:3533	
+Trigger level (dB)	反応する音量 (dB)	訳	項目名	src/shoot.c:3541	
+Motion Detect	動体検知	訳	項目名	src/shoot.c:3553	
+Trigger by	検知の方法	訳	項目名	src/shoot.c:3562	
+Trigger level	反応するレベル	訳	項目名	src/shoot.c:3573	
+Detect Size	検知の範囲	訳	項目名	src/shoot.c:3580	
+Delay	待ち時間	訳	項目名	src/shoot.c:3587	
+Silent Picture	サイレント撮影	訳	項目名	src/shoot.c:3600 modules/silent/silent.c:1769	予約枠
+Mirror Lockup	ミラーアップ	訳	項目名	src/shoot.c:3610	
+MLU mode	ミラーアップの方法	訳	項目名	src/shoot.c:3626	
+Handheld Shutter	手持ちの速度範囲	訳	項目名	src/shoot.c:3642	
+Handheld Delay	手持ちの待ち時間	訳	項目名	src/shoot.c:3650	
+Normal MLU Delay	通常の待ち時間	訳	項目名	src/shoot.c:3671	
+Shoot Preferences	撮影の設定	訳	項目名	src/shoot.c:3755	
+Pics at once	1回の枚数	訳	項目名	src/shoot.c:3762	
+Use Autofocus	AF を使う	訳	項目名	src/shoot.c:3773	
+Post scripts	後処理スクリプト	訳	項目名	src/shoot.c:3786	
+Intervalometer Script	インターバル用	訳	項目名	src/shoot.c:3795	
+Snap Simulation	撮影のまね	訳	項目名	src/shoot.c:3804	
+LiveView zoom tweaks	LV 拡大の調整	訳	項目名	src/shoot.c:3832	
+Zoom x5	x5 拡大	訳	項目名	src/shoot.c:3852	
+Zoom x10	x10 拡大	訳	項目名	src/shoot.c:3861	
+Auto exposure on Zoom	拡大時の自動露出	訳	項目名	src/shoot.c:3874	
+Increase SharpContrast	くっきり表示	訳	項目名	src/shoot.c:3885	
+Zoom on HalfShutter	半押しで拡大	訳	項目名	src/shoot.c:3892	
+Zoom with Focus Ring	フォーカスリングで拡大	訳	項目名	src/shoot.c:3899	
+White Balance	ホワイトバランス	訳	項目名	src/shoot.c:3945 src/shoot.c:3954 modules/adv_int/adv_int.c:947	
+WBShift G/M	WB補正 G/M	訳	項目名	src/shoot.c:3961	
+WBShift B/A	WB補正 B/A	訳	項目名	src/shoot.c:3971	
+R multiplier	R の係数	訳	項目名	src/shoot.c:3981	
+G multiplier	G の係数	訳	項目名	src/shoot.c:3990	
+B multiplier	B の係数	訳	項目名	src/shoot.c:3999	
+Auto adjust Kelvin + G/M	色温度+G/M 自動調整	訳	項目名	src/shoot.c:4018	
+ISO	ISO	そのまま	項目名	src/shoot.c:4030	
+Equivalent ISO	等価 ISO	訳	項目名	src/shoot.c:4041	
+Canon analog ISO	Canon アナログ ISO	訳	項目名	src/shoot.c:4050	
+Canon digital ISO	Canon デジタル ISO	訳	項目名	src/shoot.c:4060	
+ML digital ISO	ML デジタル ISO	訳	項目名	src/shoot.c:4071	
+Shutter	シャッター速度	訳	項目名	src/shoot.c:4126	
+Aperture	絞り	訳	項目名	src/shoot.c:4136	
+Picture Style	ピクチャースタイル	訳	項目名	src/shoot.c:4145 src/picstyle.c:705	予約枠
+REC-PicStyle	録画時の PicStyle	訳	項目名	src/shoot.c:4146	予約枠
+Auto ETTR	自動 ETTR	訳	項目名	src/shoot.c:4147 modules/ettr/ettr.c:1619	予約枠
+Expo. Lock	露出の固定	訳	項目名	src/shoot.c:4150	
+Tv  -> 	Tv  -> 	そのまま	項目名	src/shoot.c:4159	
+Av  -> 	Av  -> 	そのまま	項目名	src/shoot.c:4167	
+ISO -> 	ISO -> 	そのまま	項目名	src/shoot.c:4175	
+Expo. Presets	露出プリセット	訳	項目名	src/shoot.c:4188	
+Dual ISO	デュアル ISO	訳	項目名	src/shoot.c:4197 modules/dual_iso/dual_iso.c:951	予約枠
+HDR video	HDR 動画	訳	項目名	src/hdr.c:397	
+ISO A	ISO A	そのまま	項目名	src/hdr.c:406	
+ISO B	ISO B	そのまま	項目名	src/hdr.c:416	
+Vignetting	周辺光量	訳	項目名	src/lv-img-engio.c:907	
+Mid-range correction     	中間部の補正	訳	項目名	src/lv-img-engio.c:917	
+Corner correction        	四すみの補正	訳	項目名	src/lv-img-engio.c:928	
+Extreme corner correction	四すみの強い補正	訳	項目名	src/lv-img-engio.c:938	
+Image Fine-tuning	画質の微調整	訳	項目名	src/lv-img-engio.c:953	
+ML Digital ISO	ML デジタル ISO	訳	項目名	src/lv-img-engio.c:963	
+Black Level	黒レベル	訳	項目名	src/lv-img-engio.c:973	
+Absolute Zero Sharpness	シャープネス完全ゼロ	訳	項目名	src/lv-img-engio.c:1001	
+Edge Emphasis	輪郭の強調	訳	項目名	src/lv-img-engio.c:1009	
+Creative Effects	特殊効果	訳	項目名	src/lv-img-engio.c:1025	
+Desaturate	白黒にする	訳	項目名	src/lv-img-engio.c:1031	
+Negative	ネガ	訳	項目名	src/lv-img-engio.c:1039	
+Cartoon Look	アニメ調	訳	項目名	src/lv-img-engio.c:1055	
+Speaker Volume	スピーカー音量	訳	項目名	src/beep.c:1007	
+Beep, test tones	電子音とテスト音	訳	項目名	src/beep.c:1016	
+Enable Beeps	電子音を使う	訳	項目名	src/beep.c:1023	
+Tone Waveform	音の波形	訳	項目名	src/beep.c:1029	
+Tone Frequency	音の高さ	訳	項目名	src/beep.c:1036	
+Play test tone	テスト音を鳴らす	訳	項目名	src/beep.c:1045	
+Test beep sound	電子音を試す	訳	項目名	src/beep.c:1052	
+Powersave in LiveView	LV の節電	訳	項目名	src/powersave.c:584	
+Enable while recording	録画中も使う	訳	項目名	src/powersave.c:591	
+Use shortcut key	ショートカットボタン	訳	項目名	src/powersave.c:606	
+Dim display	画面を暗くする	訳	項目名	src/powersave.c:613	
+Turn off LCD	液晶を消す	訳	項目名	src/powersave.c:622	
+Turn off GlobalDraw	画面表示を止める	訳	項目名	src/powersave.c:631	
+30-minute timer	30分タイマー	訳	項目名	src/powersave.c:640	
+Memory patches	メモリーの書き換え	訳	項目名	src/patch.c:463	
+Active style	使用中のスタイル	訳	項目名	src/picstyle.c:718	
+Sharpness	シャープネス	訳	項目名	src/picstyle.c:753	
+Contrast	コントラスト	訳	項目名	src/picstyle.c:761	
+Saturation	色の濃さ	訳	項目名	src/picstyle.c:768	
+Color Tone	色あい	訳	項目名	src/picstyle.c:775	
+Force style for REC	録画時に切り替え	訳	項目名	src/picstyle.c:783	
+Style for recording	録画用スタイル	訳	項目名	src/picstyle.c:793	
+Bit Rate	ビットレート	訳	項目名	src/bitrate.c:522	
+Mode	モード	訳	項目名	src/bitrate.c:531	
+CBR factor	CBR の倍率	訳	項目名	src/bitrate.c:540	
+QScale	QScale	そのまま	項目名	src/bitrate.c:550	
+Bitrate Info	ビットレート表示	訳	項目名	src/bitrate.c:560	
+BuffWarnLevel	バッファー警告	訳	項目名	src/bitrate.c:566	
+Time Indicator	時間の表示	訳	項目名	src/bitrate.c:593	
+Focus Patterns	AFフレームパターン	訳	項目名	src/af_patterns.c:396	
+Center selection	中央の選択	訳	項目名	src/af_patterns.c:402	
+Horizontal selection	横方向の選択	訳	項目名	src/af_patterns.c:407	
+Vertical selection	縦方向の選択	訳	項目名	src/af_patterns.c:412	
+Shortcut keys	ショートカットボタン	訳	項目名	src/af_patterns.c:418	
+Analog Gain	アナログゲイン	訳	項目名	src/audio-ak.c:453	
+Digital Gain	デジタルゲイン	訳	項目名	src/audio-ak.c:470	
+Left Digital Gain	左デジタルゲイン	訳	項目名	src/audio-ak.c:476	
+Right Digital Gain	右デジタルゲイン	訳	項目名	src/audio-ak.c:485	
+AGC	自動ゲイン (AGC)	訳	項目名	src/audio-ak.c:495	
+Input source	入力の選択	訳	項目名	src/audio-ak.c:507	
+Wind Filter	ウィンドカット	訳	項目名	src/audio-ak.c:519	
+Mic Power	マイク電源	訳	項目名	src/audio-ak.c:536	
+Headphone Mon.	ヘッドホンで確認	訳	項目名	src/audio-ak.c:563	
+Headphone Volume	ヘッドホン音量	訳	項目名	src/audio-ak.c:571	
+Cropmarks	構図の枠線	訳	項目名	src/cropmarks.c:174 src/zebra.c:2919	予約枠
+Bitmap	画像ファイル	訳	項目名	src/cropmarks.c:184	
+Show in photo mode	静止画でも表示	訳	項目名	src/cropmarks.c:192	
+Show in PLAY mode	再生時も表示	訳	項目名	src/cropmarks.c:199	
+Global Draw	ML の画面表示	訳	項目名	src/zebra.c:2683	
+Zebras	ゼブラ	訳	項目名	src/zebra.c:2700	
+Color Space	色空間	訳	項目名	src/zebra.c:2708	
+Underexposure	露出アンダー	訳	項目名	src/zebra.c:2721	
+Overexposure	露出オーバー	訳	項目名	src/zebra.c:2730	
+When recording	録画中	訳	項目名	src/zebra.c:2740	
+Use RAW zebras	RAW ゼブラを使う	訳	項目名	src/zebra.c:2749	
+Raw zebra underexposure	RAWゼブラ アンダー	訳	項目名	src/zebra.c:2757	
+Focus Peak	ピーキング	訳	項目名	src/zebra.c:2778	
+Filter bias	検出の傾向	訳	項目名	src/zebra.c:2787	
+Threshold	しきい値	訳	項目名	src/zebra.c:2818	
+Color	色	訳	項目名	src/zebra.c:2827	
+Grayscale image	白黒の画像	訳	項目名	src/zebra.c:2835	
+Magic Zoom	マジックズーム	訳	項目名	src/zebra.c:2846	
+Trigger mode	表示のきっかけ	訳	項目名	src/zebra.c:2856 modules/ettr/ettr.c:1627	
+Size	大きさ	訳	項目名	src/zebra.c:2869	
+Position	位置	訳	項目名	src/zebra.c:2882	
+Magnification	拡大率	訳	項目名	src/zebra.c:2890	
+Focus confirm	合焦の表示	訳	項目名	src/zebra.c:2899	
+Ghost image	ゴースト画像	訳	項目名	src/zebra.c:2926	
+Auto-update	自動で更新	訳	項目名	src/zebra.c:2935	
+Spotmeter	スポット測光表示	訳	項目名	src/zebra.c:2946	
+Spotmeter Unit	測光の単位	訳	項目名	src/zebra.c:2954	
+Spot Position	測光の位置	訳	項目名	src/zebra.c:2972	
+False color	フォルスカラー	訳	項目名	src/zebra.c:2985	
+Palette      	色の種類	訳	項目名	src/zebra.c:2995	
+Histogram	ヒストグラム	訳	項目名	src/zebra.c:3009	
+Histogram type	ヒストグラムの種類	訳	項目名	src/zebra.c:3018	
+RAW EV indicator	RAW の EV 表示	訳	項目名	src/zebra.c:3038	
+Scaling	目盛り	訳	項目名	src/zebra.c:3050	
+Clip warning	白飛び警告	訳	項目名	src/zebra.c:3058	
+Waveform	波形モニター	訳	項目名	src/zebra.c:3070	
+Waveform Size	波形の大きさ	訳	項目名	src/zebra.c:3078	
+Vectorscope	ベクトルスコープ	訳	項目名	src/zebra.c:3090 src/vectorscope.c:289	予約枠
+LV Display Presets	LV 表示の切替数	訳	項目名	src/zebra.c:3116	
+UV scaling	UV の拡大	訳	項目名	src/vectorscope.c:297	
+Canon font test	Canon フォントテスト	訳	項目名	platform/5D2.212/bfnt_test.c:513	
+Resolution	解像度	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4027	
+Aspect ratio	縦横比	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4035	
+Data format	データ形式	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4042	
+Preview	プレビュー	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4063	
+Pre-record	プリ記録	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4075	
+Rec trigger	録画のきっかけ	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4083	
+Card Spanning	カード分割記録	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4094	
+Digital dolly	デジタルドリー	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4101	
+H.264 proxy	H.264 プロキシ	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4109	
+Card warm-up	カードの準備運転	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4118	
+Use SRM memory	SRM メモリーを使う	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4127	
+Small hacks	小さな工夫	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4135	
+Show graph	グラフを表示	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4142 modules/autoexpo/autoexpo.c:470	
+Sync beep	同期用の電子音	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4150	
+Show EDMAC	EDMAC を表示	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4157	
+Playback	再生	訳	項目名	modules/raw_video/mlv_lite/mlv_lite.c:4165	
+Sound recording	録音	訳	項目名	modules/raw_video/mlv_snd/mlv_snd.c:655	
+Enable sound	録音する	訳	項目名	modules/raw_video/mlv_snd/mlv_snd.c:662	
+Sampling rate	サンプリング周波数	訳	項目名	modules/raw_video/mlv_snd/mlv_snd.c:668	
+Audio delay	音声の遅延	訳	項目名	modules/raw_video/mlv_snd/mlv_snd.c:676	
+Trace output	動作ログの出力	訳	項目名	modules/raw_video/mlv_snd/mlv_snd.c:683	
+Slowest shutter	最も遅い速度	訳	項目名	modules/ettr/ettr.c:1638	
+Exposure target	露出の目標	訳	項目名	modules/ettr/ettr.c:1648	
+Highlight ignore	無視する明部	訳	項目名	modules/ettr/ettr.c:1657	
+Allow clipping	白飛びを許す色	訳	項目名	modules/ettr/ettr.c:1667	
+Midtone SNR limit	中間部の SNR 下限	訳	項目名	modules/ettr/ettr.c:1675	
+Shadow SNR limit	暗部の SNR 下限	訳	項目名	modules/ettr/ettr.c:1685	
+Link to Canon shutter	Canon の Tv と連動	訳	項目名	modules/ettr/ettr.c:1695	
+Link to Dual ISO	デュアル ISO と連動	訳	項目名	modules/ettr/ettr.c:1702	
+Show metered areas	測光した部分を表示	訳	項目名	modules/ettr/ettr.c:1709	
+Allow beeps	電子音で知らせる	訳	項目名	modules/ettr/ettr.c:1717	
+Show debug info	デバッグ情報を表示	訳	項目名	modules/ettr/ettr.c:1724	
+Recovery ISO	暗部用の ISO	訳	項目名	modules/dual_iso/dual_iso.c:960	
+Dynamic range gained	広がる DR	訳	項目名	modules/dual_iso/dual_iso.c:971	
+Midtone overlapping	中間部の重なり	訳	項目名	modules/dual_iso/dual_iso.c:978	
+Every other frame	1枚おきに使う	訳	項目名	modules/dual_iso/dual_iso.c:985	
+Custom file prefix	ファイル名を変える	訳	項目名	modules/dual_iso/dual_iso.c:991	
+Silent Mode	サイレントの種類	訳	項目名	modules/silent/silent.c:1779	
+Slit-Scan Mode	スキャンの方向	訳	項目名	modules/silent/silent.c:1803	
+Trigger Mode	撮影のきっかけ	訳	項目名	modules/silent/silent.c:1823	
+File Format	ファイル形式	訳	項目名	modules/silent/silent.c:1839	
+Start Scan	測定を開始	訳	項目名	modules/dot_tune/dot_tune.c:672	
+Scan type	測定の範囲	訳	項目名	modules/dot_tune/dot_tune.c:681	
+Scan passes	測定の回数	訳	項目名	modules/dot_tune/dot_tune.c:695	
+AF microadjust	AFマイクロ調整	訳	項目名	modules/dot_tune/dot_tune.c:701	
+AFMA mode	調整の対象	訳	項目名	modules/dot_tune/dot_tune.c:714 modules/dot_tune/dot_tune.c:732	
+Use in LV	LV で使う	訳	項目名	modules/autoexpo/autoexpo.c:476	
+Lens aperture	レンズの絞り	訳	項目名	modules/autoexpo/autoexpo.c:484	
+TV minimum	Tv の下限	訳	項目名	modules/autoexpo/autoexpo.c:491	
+Same TV curve	Tv カーブを保つ	訳	項目名	modules/autoexpo/autoexpo.c:499	
+AV range	Av の範囲	訳	項目名	modules/autoexpo/autoexpo.c:506	
+AV curve	Av カーブ	訳	項目名	modules/autoexpo/autoexpo.c:513	
+ISO range	ISO の範囲	訳	項目名	modules/autoexpo/autoexpo.c:520	
+ISO curve	ISO カーブ	訳	項目名	modules/autoexpo/autoexpo.c:528	
+EC	露出補正	訳	項目名	modules/autoexpo/autoexpo.c:535	
+EC range	露出補正の範囲	訳	項目名	modules/autoexpo/autoexpo.c:542	
+EC curve	露出補正カーブ	訳	項目名	modules/autoexpo/autoexpo.c:549	
+Browse	カーブを見る	訳	項目名	modules/autoexpo/autoexpo.c:556	
+Arkanoid	ブロック崩し	訳	項目名	modules/arkanoid/arkanoid.c:760	
+Level	レベル	訳	項目名	modules/arkanoid/arkanoid.c:766	
+Sound	音	訳	項目名	modules/arkanoid/arkanoid.c:773	
+Sidecar file type	補助ファイルの種類	訳	項目名	modules/deflick/deflick.c:219	
+Deflicker percentile	測光の位置 (%)	訳	項目名	modules/deflick/deflick.c:226	
+Deflicker target level	目標の明るさ	訳	項目名	modules/deflick/deflick.c:235	
+Image file naming	画像のファイル名	訳	項目名	modules/img_name/img_name.c:255	
+Image file prefix	先頭の4文字	訳	項目名	modules/img_name/img_name.c:263	
+Image file number	画像の番号	訳	項目名	modules/img_name/img_name.c:271	
+Image folder number	フォルダの番号	訳	項目名	modules/img_name/img_name.c:282	
+Card Benchmarks	カードの速度測定	訳	項目名	modules/bench/bench.c:35	
+Quick R/W benchmark (1 min)	カード読み書き（1分）	訳	項目名	modules/bench/bench.c:40	
+CF+SD write benchmark (1 min)	CF+SD 書き込み（1分）	訳	項目名	modules/bench/bench.c:47	
+Buffer R/W benchmark (5 min)	バッファー読書き(5分)	訳	項目名	modules/bench/bench.c:54	
+Buffer write benchmark (inf)	バッファー書込(無限)	訳	項目名	modules/bench/bench.c:61	
+Memory Benchmarks	メモリーの速度測定	訳	項目名	modules/bench/bench.c:71	
+Memcpy benchmark (20s)	memcpy 測定（20秒）	訳	項目名	modules/bench/bench.c:76	
+Memory benchmark (1 min)	メモリー測定（1分）	訳	項目名	modules/bench/bench.c:83	
+Cache benchmark (RAM)	キャッシュ測定 (RAM)	訳	項目名	modules/bench/bench.c:90	
+Cache benchmark (RAM, no cache)	キャッシュなし測定(RAM)	訳	項目名	modules/bench/bench.c:97	
+Cache benchmark (ROM)	キャッシュ測定 (ROM)	訳	項目名	modules/bench/bench.c:104	
+Misc Benchmarks	その他の速度測定	訳	項目名	modules/bench/bench.c:114	
+Focus peaking benchmark (30s)	ピーキング測定（30秒）	訳	項目名	modules/bench/bench.c:119	
+Menu benchmark (10s)	メニュー測定（10秒）	訳	項目名	modules/bench/bench.c:126	
+Self tests	動作テスト	訳	項目名	modules/selftest/selftest.c:2397	
+Stubs API test	スタブ API テスト	訳	項目名	modules/selftest/selftest.c:2403	
+Thread safety test	スレッド安全性テスト	訳	項目名	modules/selftest/selftest.c:2409	
+RPC reliability test (infinite)	RPC テスト（無限）	訳	項目名	modules/selftest/selftest.c:2415	
+Quick test (around 15 min)	簡単なテスト（約15分）	訳	項目名	modules/selftest/selftest.c:2422	
+Random tests (infinite loop)	ランダムテスト（無限）	訳	項目名	modules/selftest/selftest.c:2428	
+Menu backend test (infinite)	メニューテスト（無限）	訳	項目名	modules/selftest/selftest.c:2434	
+Redraw test (infinite)	再描画テスト（無限）	訳	項目名	modules/selftest/selftest.c:2440	
+Rectangle test (infinite)	四角形テスト（無限）	訳	項目名	modules/selftest/selftest.c:2446	
+Info screen test (infinite)	情報画面テスト（無限）	訳	項目名	modules/selftest/selftest.c:2452	
+SRM memory test (5 minutes)	SRM テスト（5分）	訳	項目名	modules/selftest/selftest.c:2459	
+Small-block malloc test (quick)	小さい malloc テスト	訳	項目名	modules/selftest/selftest.c:2465	
+Memory leak test (1 minute)	メモリーリーク（1分）	訳	項目名	modules/selftest/selftest.c:2471	
+EDMAC screen test (infinite)	EDMAC画面テスト(無限)	訳	項目名	modules/selftest/selftest.c:2477	
+Null pointer test (quick)	NULL ポインターテスト	訳	項目名	modules/selftest/selftest.c:2484	
+Fault emulation	故障の再現	訳	項目名	modules/selftest/selftest.c:2494	
+Create a stuck task	止まるタスクを作る	訳	項目名	modules/selftest/selftest.c:2500	
+Freeze the GUI task	GUI タスクを止める	訳	項目名	modules/selftest/selftest.c:2507	
+Lock-up the ARM CPU	ARM CPU を止める	訳	項目名	modules/selftest/selftest.c:2512	
+Division by zero	0 で割る	訳	項目名	modules/selftest/selftest.c:2519	
+AllocateMemory 1MB	1MB AllocateMemory	訳	項目名	modules/selftest/selftest.c:2525	
+Allocate 10MB of RAM	10MB の RAM を確保	訳	項目名	modules/selftest/selftest.c:2532	
+Menu edit tests	メニュー編集テスト	訳	項目名	modules/selftest/selftest.c:2554	
+Decimal 0..5	10進 0..5	訳	項目名	modules/selftest/selftest.c:2559	
+Decimal 0..10	10進 0..10	訳	項目名	modules/selftest/selftest.c:2567	
+Decimal 0..15	10進 0..15	訳	項目名	modules/selftest/selftest.c:2575	
+Decimal 10..20	10進 10..20	訳	項目名	modules/selftest/selftest.c:2583	
+Decimal 0..99	10進 0..99	訳	項目名	modules/selftest/selftest.c:2591	
+Decimal 0..100	10進 0..100	訳	項目名	modules/selftest/selftest.c:2598	
+Decimal 25..150	10進 25..150	訳	項目名	modules/selftest/selftest.c:2605	
+Decimal -5..5	10進 -5..5	訳	項目名	modules/selftest/selftest.c:2612	
+Decimal -9..9	10進 -9..9	訳	項目名	modules/selftest/selftest.c:2619	
+Decimal -10..10	10進 -10..10	訳	項目名	modules/selftest/selftest.c:2626	
+Decimal -50..500	10進 -50..500	訳	項目名	modules/selftest/selftest.c:2633	
+Decimal 1..10000000	10進 1..10000000	訳	項目名	modules/selftest/selftest.c:2640	
+Hex 0..7	16進 0..7	訳	項目名	modules/selftest/selftest.c:2647	
+Hex 0..F	16進 0..F	訳	項目名	modules/selftest/selftest.c:2654	
+Hex 0..FF	16進 0..FF	訳	項目名	modules/selftest/selftest.c:2661	
+Hex 0..1FF	16進 0..1FF	訳	項目名	modules/selftest/selftest.c:2668	
+Hex 0..3FF	16進 0..3FF	訳	項目名	modules/selftest/selftest.c:2675	
+Hex 100..3FF	16進 100..3FF	訳	項目名	modules/selftest/selftest.c:2682	
+Hex 0..FFFFFFFF	16進 0..FFFFFFFF	訳	項目名	modules/selftest/selftest.c:2689	
+Time 0..10s	時間 0..10s	訳	項目名	modules/selftest/selftest.c:2696	
+Time 0..1m	時間 0..1m	訳	項目名	modules/selftest/selftest.c:2703	
+Time 0..1h	時間 0..1h	訳	項目名	modules/selftest/selftest.c:2710	
+Time 0..24h	時間 0..24h	訳	項目名	modules/selftest/selftest.c:2717	
+Time 0..500ms	時間 0..500ms	訳	項目名	modules/selftest/selftest.c:2724	
+Time 113..512\x84s	時間 113..512\x84s	訳	項目名	modules/selftest/selftest.c:2731	
+Ramping options	連続変化の設定	訳	項目名	modules/adv_int/adv_int.c:752	
+Enabled	有効	訳	項目名	modules/adv_int/adv_int.c:761 modules/adv_int/adv_int.c:844 modules/adv_int/adv_int.c:873 modules/adv_int/adv_int.c:902	
+Use Global Time	時刻を使う	訳	項目名	modules/adv_int/adv_int.c:767	
+Loop After	くり返し	訳	項目名	modules/adv_int/adv_int.c:774	
+External Source	外部の機器を使う	訳	項目名	modules/adv_int/adv_int.c:782	
+Save Keyframes	キーフレームを保存	訳	項目名	modules/adv_int/adv_int.c:798	
+Clear Keyframes	キーフレームを消去	訳	項目名	modules/adv_int/adv_int.c:804	
+New Keyframe...	新しいキーフレーム...	訳	項目名	modules/adv_int/adv_int.c:810	
+Create Keyframe	キーフレームを作成	訳	項目名	modules/adv_int/adv_int.c:818	
+Keyframe Time	キーフレームの時点	訳	項目名	modules/adv_int/adv_int.c:823	
+Shutter 	シャッター速度	訳	項目名	modules/adv_int/adv_int.c:833	
+Adjust Shutter	シャッター速度の調整	訳	項目名	modules/adv_int/adv_int.c:851	
+Aperture 	絞り	訳	項目名	modules/adv_int/adv_int.c:862	
+Adjust Aperture	絞りの調整	訳	項目名	modules/adv_int/adv_int.c:880	
+ISO 	ISO 	そのまま	項目名	modules/adv_int/adv_int.c:892	
+Adjust ISO	ISO の調整	訳	項目名	modules/adv_int/adv_int.c:909	
+Interval Time	撮影間隔	訳	項目名	modules/adv_int/adv_int.c:929	
+Bulb Duration	バルブの時間	訳	項目名	modules/adv_int/adv_int.c:937	
+Crop mode	クロップモード	訳	項目名	modules/crop_rec/crop_rec.c:1507	
+Target YRES	縦の解像度	訳	項目名	modules/crop_rec/crop_rec.c:1522	
+Delta ADTG 0		要確認	項目名	modules/crop_rec/crop_rec.c:1531	センサー駆動回路 (ADTG) のレジスターの増減。何の値かソースだけでは確かめられない
+Delta ADTG 1		要確認	項目名	modules/crop_rec/crop_rec.c:1541	ADTG のレジスターの増減。何の値かソースだけでは確かめられない
+Delta HEAD3		要確認	項目名	modules/crop_rec/crop_rec.c:1551	HEAD3 タイマーの増減。意味を確かめられない
+Delta HEAD4		要確認	項目名	modules/crop_rec/crop_rec.c:1560	HEAD4 タイマーの増減。意味を確かめられない
+CMOS[1] lo		要確認	項目名	modules/crop_rec/crop_rec.c:1569	CMOS レジスター 1 の下位。説明は「開始の走査線」。短い名前にしてよいか確認
+CMOS[1] hi		要確認	項目名	modules/crop_rec/crop_rec.c:1577	CMOS レジスター 1 の上位。説明は「終了の走査線」。短い名前にしてよいか確認
+CMOS[2]		要確認	項目名	modules/crop_rec/crop_rec.c:1586	CMOS レジスター 2。説明は「横の位置とビニング」。短い名前にしてよいか確認
+EDMAC tools	EDMAC ツール	訳	項目名	modules/dev_tools/edmac/edmac.c:739	
+Show EDMAC channels	EDMACチャンネル表示	訳	項目名	modules/dev_tools/edmac/edmac.c:743	
+EDMAC display	EDMAC の表示	訳	項目名	modules/dev_tools/edmac/edmac.c:749	
+Find free EDMAC channels	空き EDMAC を探す	訳	項目名	modules/dev_tools/edmac/edmac.c:758	
+Log EDMAC activity	EDMAC の動作を記録	訳	項目名	modules/dev_tools/edmac/edmac.c:764	
+Start logging	記録を開始	訳	項目名	modules/dev_tools/edmac/edmac.c:770	
+Log every	記録の間隔	訳	項目名	modules/dev_tools/edmac/edmac.c:777	
+EDMAC model test	EDMAC モデルのテスト	訳	項目名	modules/dev_tools/edmac/edmac.c:791	
+Run Script	スクリプトを実行	訳	項目名	modules/lua/lua.c:1085	
+Edit Script	スクリプトを編集	訳	項目名	modules/lua/lua.c:1092	
+Autorun	自動で実行	訳	項目名	modules/lua/lua.c:1099	
+%s	%s	そのまま	項目名(動的)・説明(動的)・警告(動的)・値(動的)・右側の表示(動的)	src/mem.c:1360 src/mem.c:1365 src/mem.c:1370 src/mem.c:1427 src/mem.c:1432 src/mem.c:1479 src/mem.c:1617 src/lens.c:2079 src/shoot.c:496 src/shoot.c:1545 src/shoot.c:1722 src/picstyle.c:626 src/cropmarks.c:150 modules/ettr/ettr.c:1541 modules/autoexpo/autoexpo.c:405 modules/img_name/img_name.c:95 modules/adv_int/adv_int.c:459 modules/adv_int/adv_int.c:513 modules/lua/lua_menu.c:106 modules/lua/lua_menu.c:111 src/config.c:547 src/patch.c:307 src/patch.c:312 modules/raw_video/mlv_lite/mlv_lite.c:1077 modules/file_man/file_man.c:1213 modules/adv_int/adv_int.c:412 modules/adv_int/adv_int.c:429 modules/lua/lua_menu.c:138 modules/lua/lua_menu.c:143 src/patch.c:322 modules/file_man/file_man.c:1176 modules/file_man/file_man.c:1204 modules/lua/lua_menu.c:122 modules/lua/lua_menu.c:127 modules/lua/lua_menu.c:154 modules/lua/lua.c:884	書式指定つき
+Memory Error	メモリーエラー	訳	項目名(動的)	src/mem.c:1520	
+Simple...	簡単表示...	訳	項目名(動的)	src/menu.c:7148	
+FPS timer %s	FPS タイマー %s	訳	項目名(動的)	src/fps-engio.c:1277	書式指定つき
+A	A	そのまま	項目名(動的)・右側の表示(動的)	src/fps-engio.c:1277 src/shoot.c:1928	実行時につなぐ部品
+B	B	そのまま	項目名(動的)・値(動的)・右側の表示(動的)	src/fps-engio.c:1277 src/shoot.c:1968 src/shoot.c:1928 src/zebra.c:2009	実行時につなぐ部品
+Take pics...	撮影間隔	訳	項目名(動的)	src/shoot.c:470	
+G	G	そのまま	項目名(動的)・値(動的)・右側の表示(動的)	src/shoot.c:1921 src/shoot.c:1968 src/zebra.c:2009	実行時につなぐ部品
+%s multiplier	%s の係数	訳	項目名(動的)	src/shoot.c:1968	書式指定つき
+R	R	そのまま	項目名(動的)・値(動的)	src/shoot.c:1968 src/zebra.c:2009	実行時につなぐ部品
+Bit Rate (CBR)	ビットレート(CBR)	訳	項目名(動的)	src/bitrate.c:252	
+Bit Rate (VBR)	ビットレート(VBR)	訳	項目名(動的)	src/bitrate.c:273	
+Bitmap (%d/%d)	画像 (%d/%d)	訳	項目名(動的)	src/cropmarks.c:146	書式指定つき
+T=%02d:%02d:%02d	T=%02d:%02d:%02d	そのまま	項目名(動的)	modules/adv_int/adv_int.c:71	書式指定つき
+T=%d	T=%d	そのまま	項目名(動的)	modules/adv_int/adv_int.c:73	書式指定つき
+<allocators [ 0 ] . name>		対象外	項目名(変数)	src/mem.c:1651	名前が変数に入っている（実行時に決まる）／変数
+<allocators [ 1 ] . name>		対象外	項目名(変数)	src/mem.c:1657	名前が変数に入っている（実行時に決まる）／変数
+<allocators [ 2 ] . name>		対象外	項目名(変数)	src/mem.c:1663	名前が変数に入っている（実行時に決まる）／変数
+<placeholder -> name>		対象外	項目名(変数)	src/menu.c:1499	名前が変数に入っている（実行時に決まる）／変数
+OFF	OFF	そのまま	選択肢・値(動的)	src/debug.c:1076 src/config.c:590 src/tweaks.c:2175 src/tweaks.c:2182 src/tweaks.c:2189 src/tweaks.c:2196 src/tweaks.c:2203 src/tweaks.c:3447 src/tweaks.c:3515 src/tweaks.c:3528 src/tweaks.c:3556 src/tweaks.c:3583 src/tweaks.c:3694 src/tweaks.c:3751 src/tweaks.c:3793 src/tweaks.c:3838 src/movtweaks.c:1017 src/movtweaks.c:1027 src/movtweaks.c:1113 src/movtweaks.c:1129 src/focus.c:1095 src/shoot.c:3411 src/shoot.c:3422 src/shoot.c:3592 src/shoot.c:3790 src/shoot.c:3799 src/shoot.c:3808 src/shoot.c:4163 src/shoot.c:4171 src/shoot.c:4179 src/shoot.c:4191 src/lv-img-engio.c:1059 src/powersave.c:609 src/picstyle.c:787 src/bitrate.c:598 src/cropmarks.c:195 src/zebra.c:2693 src/zebra.c:2753 src/zebra.c:2760 src/zebra.c:3041 src/vectorscope.c:300 modules/raw_video/mlv_lite/mlv_lite.c:4086 modules/raw_video/mlv_lite/mlv_lite.c:4121 modules/raw_video/mlv_lite/mlv_lite.c:4144 modules/ettr/ettr.c:1670 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689 modules/dual_iso/dual_iso.c:994 src/tweaks.c:195 src/tweaks.c:1311 src/shoot.c:539 src/shoot.c:2515 src/shoot.c:2970 modules/raw_video/mlv_lite/mlv_lite.c:1265 modules/autoexpo/autoexpo.c:359 modules/img_name/img_name.c:83 modules/adv_int/adv_int.c:573 modules/adv_int/adv_int.c:582 modules/adv_int/adv_int.c:588 src/histogram.c:412	実行時につなぐ部品
+Percentage	％表示	訳	選択肢	src/debug.c:1076	
+Busy tasks (ABS)	動作中タスク(絶対)	訳	選択肢	src/debug.c:1076	
+Busy tasks (REL)	動作中タスク(相対)	訳	選択肢	src/debug.c:1076	
+Bypass loading ML	ML を読み込まない	訳	選択肢	src/config.c:884 src/menuindex.c:137	
+Required to load ML	押すと ML を読み込む	訳	選択肢	src/config.c:884 src/menuindex.c:137	
+Startup mode	起動時のモード	訳	選択肢	src/config.c:591	
+Startup key	起動時のボタン	訳	選択肢	src/config.c:592	
+Preset 1   	プリセット1	訳	選択肢	src/config.c:593	
+Preset 2   	プリセット2	訳	選択肢	src/config.c:594	
+Preset 3   	プリセット3	訳	選択肢	src/config.c:595	
+Preset 4   	プリセット4	訳	選択肢	src/config.c:596	
+Preset 5   	プリセット5	訳	選択肢	src/config.c:597	
+Preset 6   	プリセット6	訳	選択肢	src/config.c:598	
+Preset 7   	プリセット7	訳	選択肢	src/config.c:599	
+Preset 8   	プリセット8	訳	選択肢	src/config.c:600	
+Preset 9   	プリセット9	訳	選択肢	src/config.c:601	
+Preset 10  	プリセット10	訳	選択肢	src/config.c:602	
+Preset 11  	プリセット11	訳	選択肢	src/config.c:603	
+Preset 12  	プリセット12	訳	選択肢	src/config.c:604	
+Preset 13  	プリセット13	訳	選択肢	src/config.c:605	
+Normal (OFF)	標準 (OFF)	訳	選択肢	src/tweaks.c:2009	
+Fast	速い	訳	選択肢	src/tweaks.c:2009	
+Center (OFF)	中央 (OFF)	訳	選択肢	src/tweaks.c:2025	
+Center/Top/Right	中央/上/右	訳	選択肢	src/tweaks.c:2025	
+Center/T/R/B/L	中央/上/右/下/左	訳	選択肢	src/tweaks.c:2025	
+Center/TL/TR/BR/BL	中央/四すみ	訳	選択肢	src/tweaks.c:2025	
+Center + 8 pts	中央＋8点	訳	選択肢	src/tweaks.c:2025	
+Center to x5 RAW	中央→x5 RAW	訳	選択肢	src/tweaks.c:2027	
+Show	表示	訳	選択肢	src/tweaks.c:2038 src/zebra.c:2743	
+Auto-Hide	自動で隠す	訳	選択肢	src/tweaks.c:2038	
+other than M	M 以外	訳	選択肢	src/tweaks.c:2175	
+other than Av	Av 以外	訳	選択肢	src/tweaks.c:2175	
+other than Tv	Tv 以外	訳	選択肢	src/tweaks.c:2175	
+other than P	P 以外	訳	選択肢	src/tweaks.c:2175	
+other than RAW	RAW 以外	訳	選択肢	src/tweaks.c:2182	
+other than fine	ファイン以外	訳	選択肢	src/tweaks.c:2182	
+other than OFF	OFF 以外	訳	選択肢	src/tweaks.c:2189	
+other than AWB	AWB 以外	訳	選択肢	src/tweaks.c:2196	
+other than AF	AF 以外	訳	選択肢	src/tweaks.c:2203	
+other than MF	MF 以外	訳	選択肢	src/tweaks.c:2203	
+LED, popup, beep	ランプ、画面、音	訳	選択肢	src/tweaks.c:2210	
+LED, popup, rep. beep	ランプ、画面、連続音	訳	選択肢	src/tweaks.c:2211	
+LED, popup	ランプ、画面	訳	選択肢	src/tweaks.c:2212	
+popup, beep	画面、音	訳	選択肢	src/tweaks.c:2213	
+popup, rep. beep	画面、連続音	訳	選択肢	src/tweaks.c:2214	
+popup only	画面だけ	訳	選択肢	src/tweaks.c:2215	
+rep. popup	画面（くり返し）	訳	選択肢	src/tweaks.c:2216	
+Photo, no ExpSim	静止画、露出Simなし	訳	選択肢	src/tweaks.c:2325	
+Photo, ExpSim	静止画、露出Simあり	訳	選択肢	src/tweaks.c:2325	
+Slightly sharper	少しくっきり	訳	選択肢	src/tweaks.c:3447	
+Edge image	輪郭の画像	訳	選択肢	src/tweaks.c:3447	
+Edge + chroma	輪郭＋色	訳	選択肢	src/tweaks.c:3447	
+Normal	標準	訳	選択肢	src/tweaks.c:3460 src/tweaks.c:3472 src/tweaks.c:3492 src/tweaks.c:3654	
+High	高	訳	選択肢	src/tweaks.c:3460 src/tweaks.c:3472 src/tweaks.c:3492	
+Very high	とても高	訳	選択肢	src/tweaks.c:3460 src/tweaks.c:3472 src/tweaks.c:3492	
+Zero	ゼロ	訳	選択肢	src/tweaks.c:3472	
+Very low	とても低	訳	選択肢	src/tweaks.c:3472	
+Low	低	訳	選択肢	src/tweaks.c:3472 src/tweaks.c:3492	
+Auto	オート	訳	選択肢・値(動的)	src/tweaks.c:3472 src/shoot.c:3411 modules/raw_video/mlv_lite/mlv_lite.c:4066 src/shoot.c:1545 modules/adv_int/adv_int.c:513 src/shoot.c:1899	実行時につなぐ部品
+Grayscale	白黒	訳	選択肢	src/tweaks.c:3492	
+Boost on WB adjust	WB調整時に強調	訳	選択肢	src/tweaks.c:3492	
+1 EV	1 EV	そのまま	選択肢	src/tweaks.c:3515 src/zebra.c:2760 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689	
+2 EV	2 EV	そのまま	選択肢	src/tweaks.c:3515 src/zebra.c:2760 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689	
+3 EV	3 EV	そのまま	選択肢	src/tweaks.c:3515 src/zebra.c:2760 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689	
+4 EV	4 EV	そのまま	選択肢	src/tweaks.c:3515 src/zebra.c:2760 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689	
+5 EV	5 EV	そのまま	選択肢	src/tweaks.c:3515 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689	
+6 EV	6 EV	そのまま	選択肢	src/tweaks.c:3515 modules/ettr/ettr.c:1679 modules/ettr/ettr.c:1689	
+HalfShutter	半押し	訳	選択肢	src/tweaks.c:3528 src/movtweaks.c:1017 src/zebra.c:2861	
+WhenIdle	操作がないとき	訳	選択肢	src/tweaks.c:3528	
+Always	常に	訳	選択肢	src/tweaks.c:3528 src/movtweaks.c:1129 src/zebra.c:2753	
+Recording	記録中	訳	選択肢	src/tweaks.c:3528	
+Rectilinear	直線	訳	選択肢	src/tweaks.c:3556	
+Panini	パニーニ	訳	選択肢	src/tweaks.c:3556	
+5:4 (1.25)	5:4 (1.25)	そのまま	選択肢	src/tweaks.c:3583	
+4:3 (1.33)	4:3 (1.33)	そのまま	選択肢	src/tweaks.c:3583	
+7:5 (1.4)	7:5 (1.4)	そのまま	選択肢	src/tweaks.c:3583	
+3:2 (1.5)	3:2 (1.5)	そのまま	選択肢	src/tweaks.c:3583	
+5:3 (1.66)	5:3 (1.66)	そのまま	選択肢	src/tweaks.c:3583	
+9:5 (1.8)	9:5 (1.8)	そのまま	選択肢	src/tweaks.c:3583	
+2:1	2:1	そのまま	選択肢・値(動的)	src/tweaks.c:3583 src/zebra.c:2893 modules/raw_video/mlv_lite/mlv_lite.c:123 src/zebra.c:2073	実行時につなぐ部品
+4:3 display,auto	4:3 画面、自動	訳	選択肢	src/tweaks.c:3623	
+16:10 HDMI,t/b	16:10 HDMI、上下	訳	選択肢	src/tweaks.c:3623	
+16:9  HDMI,t/b	16:9 HDMI、上下	訳	選択肢	src/tweaks.c:3623	
+Bottom,under 3:2	下、3:2 の下	訳	選択肢	src/tweaks.c:3623	
+Bottom,under16:9	下、16:9 の下	訳	選択肢	src/tweaks.c:3623	
+Default	標準	訳	選択肢	src/tweaks.c:3643 src/tweaks.c:3812	
+Dark	暗い	訳	選択肢	src/tweaks.c:3643	
+Bright Gray	明るいグレー	訳	選択肢	src/tweaks.c:3643	
+Dark Gray	暗いグレー	訳	選択肢	src/tweaks.c:3643	
+Dark Red	暗い赤	訳	選択肢	src/tweaks.c:3643	
+Dark Green	暗い緑	訳	選択肢	src/tweaks.c:3643	
+-16px	-16px	そのまま	選択肢	src/tweaks.c:3654	
+-8px	-8px	そのまま	選択肢	src/tweaks.c:3654	
++8px	+8px	そのまま	選択肢	src/tweaks.c:3654	
++16px	+16px	そのまま	選択肢	src/tweaks.c:3654	
+Extreme Chroma	色を極端に濃く	訳	選択肢	src/tweaks.c:3694	
+Exposure Fusion	露出合成	訳	選択肢	src/tweaks.c:3751	
+Compare Images	画像の比較	訳	選択肢	src/tweaks.c:3751	
+Timelapse Play	タイムラプス再生	訳	選択肢	src/tweaks.c:3751	
+Exposure Adjust	露出の調整	訳	選択肢	src/tweaks.c:3751	
+Set+MainDial	SET+メインダイヤル	訳	選択肢	src/tweaks.c:3769	
+Left/Right	左/右	訳	選択肢	src/tweaks.c:3769	
+L/R & Set+Dial	左右 と SET+ダイヤル	訳	選択肢	src/tweaks.c:3769	
+QuickReview default	クイックレビュー標準	訳	選択肢	src/tweaks.c:3783	
+CanonMnu:Hold->PLAY	確認ホールド→PLAY	訳	選択肢	src/tweaks.c:3783	
+ON (fast zoom)	ON（速い拡大）	訳	選択肢	src/tweaks.c:3793	
+SinglePress -> 100%	1回押し→100%	訳	選択肢	src/tweaks.c:3793	
+Full zoom on AF pt.	AF点を最大に拡大	訳	選択肢	src/tweaks.c:3793	
+Full Z on last pos.	前回位置を最大に拡大	訳	選択肢	src/tweaks.c:3793	
+Protect Image	プロテクト	訳	選択肢	src/tweaks.c:3812	
+Rate Image	レーティング	訳	選択肢	src/tweaks.c:3812	
+SET+Erase	SET+消去	訳	選択肢	src/tweaks.c:3838	
+ON	ON	そのまま	選択肢・値(動的)	src/tweaks.c:1311 src/shoot.c:2970 src/shoot.c:3855 src/shoot.c:3865 src/powersave.c:644 src/picstyle.c:787 src/cropmarks.c:195	
+mm/cm	mm/cm	そのまま	選択肢	src/lens.c:2203	
+ft/in	ft/in	そのまま	選択肢	src/lens.c:2203	
+ON (1s)	ON（1秒）	訳	選択肢	src/movtweaks.c:1027	
+Start/Stop	開始/停止	訳	選択肢	src/movtweaks.c:1035	
+Start only	開始だけ	訳	選択肢	src/movtweaks.c:1035	
+Stop only	停止だけ	訳	選択肢	src/movtweaks.c:1035	
+1 EV / 8 frames	1 EV / 8コマ	訳	選択肢	src/movtweaks.c:1070	
+1 EV / 16 frames	1 EV / 16コマ	訳	選択肢	src/movtweaks.c:1070	
+1 EV / 32 frames	1 EV / 32コマ	訳	選択肢	src/movtweaks.c:1070	
+1 EV / 64 frames	1 EV / 64コマ	訳	選択肢	src/movtweaks.c:1070	
+1 EV / 128 frames	1 EV / 128コマ	訳	選択肢	src/movtweaks.c:1070	
+1 EV / 256 frames	1 EV / 256コマ	訳	選択肢	src/movtweaks.c:1070	
+1 EV / 512 frames	1 EV / 512コマ	訳	選択肢	src/movtweaks.c:1070	
+Red Crossout	赤いバツ印	訳	選択肢	src/movtweaks.c:1113	
+REC/STBY	REC/STBY	そのまま	選択肢	src/movtweaks.c:1113	
+Blue LED	青いランプ	訳	選択肢	src/movtweaks.c:1115	
+Beep, start/stop	開始/停止の電子音	訳	選択肢	src/movtweaks.c:1117	
+Start & CPUlens	起動時と電子レンズ	訳	選択肢	src/movtweaks.c:1129	
+Context help	項目のヘルプ	訳	選択肢	src/menuindex.c:39	
+Open submenu (Q)	サブメニュー(Q)	訳	選択肢	src/menuindex.c:51	
+Open submenu	サブメニューを開く	訳	選択肢	src/menuindex.c:77	
+Edit values	値を変える	訳	選択肢	src/menuindex.c:96	
+Edit in LiveView	LV で変更	訳	選択肢	src/menuindex.c:105	
+Overlays (PLAY only)	画面表示（再生中）	訳	選択肢	src/menuindex.c:119	
+Shortcuts (LV only)	ボタン割当（LVだけ）	訳	選択肢	src/menuindex.c:126	
+Hold AF button	AFボタン長押し	訳	選択肢	src/focus.c:1095	
+Continuous	連続	訳	選択肢	src/focus.c:1095	
++ / -	+ / -	そのまま	選択肢	src/focus.c:1267 src/focus.c:1274	
+- / +	- / +	そのまま	選択肢	src/focus.c:1267 src/focus.c:1274	
+Simple	簡易	訳	選択肢・値(動的)	src/focus.c:1309 modules/silent/silent.c:1783 modules/silent/silent.c:121	
+Diffraction-aware	回折も考慮	訳	選択肢	src/focus.c:1309	
+Low light	暗い場所	訳	選択肢	src/fps-engio.c:1566	
+Exact FPS	正確な FPS	訳	選択肢	src/fps-engio.c:1567	
+Low Jello, 180d	ゆがみ少、180度	訳	選択肢	src/fps-engio.c:1572	
+HiJello, FastTv	ゆがみ大、高速Tv	訳	選択肢	src/fps-engio.c:1573	
+1s	1s	そのまま	選択肢	src/fps-engio.c:1697 src/shoot.c:3592 src/shoot.c:3655 src/shoot.c:3676	
+2s	2s	そのまま	選択肢	src/fps-engio.c:1697 src/shoot.c:3676	
+5s	5s	そのまま	選択肢	src/fps-engio.c:1697 src/shoot.c:3676	
+15s	15s	そのまま	選択肢	src/fps-engio.c:1697	
+30s	30s	そのまま	選択肢	src/fps-engio.c:1697	
+1min	1分	訳	選択肢	src/fps-engio.c:1697	
+2min	2分	訳	選択肢	src/fps-engio.c:1697	
+5min	5分	訳	選択肢	src/fps-engio.c:1697	
+10min	10分	訳	選択肢	src/fps-engio.c:1697	
+20min	20分	訳	選択肢	src/fps-engio.c:1697	
+30min	30分	訳	選択肢	src/fps-engio.c:1697	
+Exposure (Tv,Ae)	露出 (Tv,Ae)	訳	選択肢	src/shoot.c:3365	
+Exposure (Flash)	露出 (ストロボ)	訳	選択肢	src/shoot.c:3365	
+DOF (Aperture)	被写界深度 (絞り)	訳	選択肢	src/shoot.c:3365	
+Autodetect	自動判定	訳	選択肢・値(動的)	src/shoot.c:3378 src/shoot.c:2554	
+2	2	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765 src/zebra.c:3119	
+3	3	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765 src/zebra.c:3119	
+4	4	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765 src/zebra.c:3119	
+5	5	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765	
+6	6	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765	
+7	7	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765	
+8	8	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765	
+9	9	そのまま	選択肢	src/shoot.c:3378 src/shoot.c:3765	
+10	10	そのまま	選択肢	src/shoot.c:3378	
+11	11	そのまま	選択肢	src/shoot.c:3378	
+12	12	そのまま	選択肢	src/shoot.c:3378	
+0 - --	0 - --	そのまま	選択肢	src/shoot.c:3397	
+0 - + -- ++	0 - + -- ++	そのまま	選択肢	src/shoot.c:3397	
+0 + ++	0 + ++	そのまま	選択肢	src/shoot.c:3397	
+Full	すべて	訳	選択肢	src/shoot.c:3422	
+Half	半分	訳	選択肢	src/shoot.c:3422	
+Leave Menu	メニューを閉じる	訳	選択肢	src/shoot.c:3454	
+Half Shutter	シャッター半押し	訳	選択肢	src/shoot.c:3454	
+Take a Pic	1枚撮影	訳	選択肢	src/shoot.c:3454	
+Don't change	変えない	訳	選択肢	src/shoot.c:3513	
+Turn off	消灯	訳	選択肢	src/shoot.c:3513	
+Show previous pic	前の画像を表示	訳	選択肢	src/shoot.c:3513	
+Expo. change	露出の変化	訳	選択肢	src/shoot.c:3565	
+Frame diff.	画像の差	訳	選択肢	src/shoot.c:3565	
+Steady hands	手ブレなし	訳	選択肢	src/shoot.c:3565	
+Small	小	訳	選択肢・値(動的)	src/shoot.c:3583 src/zebra.c:2878 src/zebra.c:3081 src/zebra.c:2036	
+Medium	中	訳	選択肢	src/shoot.c:3583 src/zebra.c:2878	
+Large	大	訳	選択肢・値(動的)	src/shoot.c:3583 src/zebra.c:2878 src/zebra.c:3081 src/zebra.c:2036	
+0.1s	0.1s	そのまま	選択肢	src/shoot.c:3592 src/shoot.c:3655	
+0.2s	0.2s	そのまま	選択肢	src/shoot.c:3592 src/shoot.c:3655	
+0.3s	0.3s	そのまま	選択肢	src/shoot.c:3592 src/shoot.c:3655	
+0.4s	0.4s	そのまま	選択肢	src/shoot.c:3592 src/shoot.c:3655	
+0.5s	0.5s	そのまま	選択肢	src/shoot.c:3592 src/shoot.c:3655 src/shoot.c:3676	
+0.6s	0.6s	そのまま	選択肢	src/shoot.c:3592	
+0.7s	0.7s	そのまま	選択肢	src/shoot.c:3592	
+0.8s	0.8s	そのまま	選択肢	src/shoot.c:3592	
+0.9s	0.9s	そのまま	選択肢	src/shoot.c:3592	
+Always ON	常に ON	訳	選択肢・値(動的)	src/shoot.c:3634 modules/ettr/ettr.c:1630 src/shoot.c:2970 modules/ettr/ettr.c:1510	
+Self-Timer	セルフタイマー	訳	選択肢	src/shoot.c:3634	
+Handheld	手持ち	訳	選択肢・値(動的)	src/shoot.c:3634 src/shoot.c:2970	
+All values	すべての速度	訳	選択肢	src/shoot.c:3646	
+1/2...1/125	1/2...1/125	そのまま	選択肢	src/shoot.c:3646	
+0.75s	0.75s	そのまま	選択肢	src/shoot.c:3655 src/shoot.c:3676	
+3s	3s	そのまま	選択肢	src/shoot.c:3676	
+4s	4s	そのまま	選択肢	src/shoot.c:3676	
+1 (OFF)	1枚 (OFF)	訳	選択肢	src/shoot.c:3765	
+Enfuse	Enfuse	そのまま	選択肢	src/shoot.c:3790	
+Align+Enfuse	位置合わせ+Enfuse	訳	選択肢	src/shoot.c:3790	
+File List	ファイル一覧	訳	選択肢	src/shoot.c:3790 src/shoot.c:3799	
+Bash	Bash	そのまま	選択肢	src/shoot.c:3799	
+MS-DOS	MS-DOS	そのまま	選択肢	src/shoot.c:3799	
+Blink & Beep	点滅と音	訳	選択肢	src/shoot.c:3808	
+Disable	使わない	訳	選択肢	src/shoot.c:3855 src/shoot.c:3865	
+Av,ISO	Av,ISO	そのまま	選択肢	src/shoot.c:4163	
+ISO,Av	ISO,Av	そのまま	選択肢	src/shoot.c:4163	
+Tv,ISO	Tv,ISO	そのまま	選択肢	src/shoot.c:4171	
+ISO,Tv	ISO,Tv	そのまま	選択肢	src/shoot.c:4171	
+Tv,Av	Tv,Av	そのまま	選択肢	src/shoot.c:4179	
+Av,Tv	Av,Tv	そのまま	選択肢	src/shoot.c:4179	
+Press SET	SET を押す	訳	選択肢・値(動的)	src/shoot.c:4191 modules/ettr/ettr.c:1630 modules/ettr/ettr.c:1510	
+Disabled	無効	訳	選択肢・値(動的)	src/shoot.c:496 src/powersave.c:644 modules/dot_tune/dot_tune.c:719 modules/dot_tune/dot_tune.c:737 src/zebra.c:1986 modules/dot_tune/dot_tune.c:630	実行時につなぐ部品
+Mode 1	モード 1	訳	選択肢	src/lv-img-engio.c:1059	
+Mode 2	モード 2	訳	選択肢	src/lv-img-engio.c:1059	
+Mode 3	モード 3	訳	選択肢	src/lv-img-engio.c:1059	
+Square	矩形波	訳	選択肢	src/beep.c:1032	
+Sine	サイン波	訳	選択肢	src/beep.c:1032	
+White Noise	ホワイトノイズ	訳	選択肢	src/beep.c:1032	
+55 Hz (A1)	55 Hz (ラ1)	訳	選択肢	src/beep.c:1041	
+110 Hz (A2)	110 Hz (ラ2)	訳	選択肢	src/beep.c:1041	
+220 Hz (A3)	220 Hz (ラ3)	訳	選択肢	src/beep.c:1041	
+262 Hz (Do)	262 Hz (ド)	訳	選択肢	src/beep.c:1041	
+294 Hz (Re)	294 Hz (レ)	訳	選択肢	src/beep.c:1041	
+330 Hz (Mi)	330 Hz (ミ)	訳	選択肢	src/beep.c:1041	
+349 Hz (Fa)	349 Hz (ファ)	訳	選択肢	src/beep.c:1041	
+392 Hz (Sol)	392 Hz (ソ)	訳	選択肢	src/beep.c:1041	
+440 Hz (La-A4)	440 Hz (ラ4)	訳	選択肢	src/beep.c:1041	
+494 Hz (Si)	494 Hz (シ)	訳	選択肢	src/beep.c:1041	
+880 Hz (A5)	880 Hz (ラ5)	訳	選択肢	src/beep.c:1041	
+1 kHz	1 kHz	そのまま	選択肢	src/beep.c:1041	
+1760 Hz (A6)	1760 Hz (ラ6)	訳	選択肢	src/beep.c:1041	
+2 kHz	2 kHz	そのまま	選択肢	src/beep.c:1041	
+3520 Hz (A7)	3520 Hz (ラ7)	訳	選択肢	src/beep.c:1041	
+5 kHz	5 kHz	そのまま	選択肢	src/beep.c:1041	
+12 kHz	12 kHz	そのまま	選択肢	src/beep.c:1041	
+INFO	INFO	そのまま	選択肢	src/powersave.c:609	
+Standard	スタンダード	訳	選択肢	src/picstyle.c:696	
+Portrait	ポートレート	訳	選択肢	src/picstyle.c:696	
+Landscape	風景	訳	選択肢	src/picstyle.c:696	
+Neutral	ニュートラル	訳	選択肢	src/picstyle.c:700	
+Faithful	忠実設定	訳	選択肢	src/picstyle.c:700	
+Monochrome	モノクロ	訳	選択肢	src/picstyle.c:700	
+UserDef1	ユーザー設定1	訳	選択肢	src/picstyle.c:700	
+UserDef2	ユーザー設定2	訳	選択肢	src/picstyle.c:700	
+UserDef3	ユーザー設定3	訳	選択肢	src/picstyle.c:700	
+FW default	Canon の標準	訳	選択肢	src/bitrate.c:536	
+CBR	CBR	そのまま	選択肢	src/bitrate.c:536	
+VBR (QScale)	VBR (QScale)	そのまま	選択肢	src/bitrate.c:536	
+Elapsed	経過時間	訳	選択肢	src/bitrate.c:598	
+Remain.Card	カードの残り	訳	選択肢	src/bitrate.c:598	
+Remain.4GB	4GBまでの残り	訳	選択肢	src/bitrate.c:598	
+0 dB	0 dB	そのまま	選択肢	src/audio-ak.c:462 src/audio-ak.c:576	
+10 dB	10 dB	そのまま	選択肢	src/audio-ak.c:462	
+17 dB	17 dB	そのまま	選択肢	src/audio-ak.c:462	
+20 dB	20 dB	そのまま	選択肢	src/audio-ak.c:462	
+23 dB	23 dB	そのまま	選択肢	src/audio-ak.c:462	
+26 dB	26 dB	そのまま	選択肢	src/audio-ak.c:462	
+29 dB	29 dB	そのまま	選択肢	src/audio-ak.c:462	
+32 dB	32 dB	そのまま	選択肢	src/audio-ak.c:462	
+Internal mic	内蔵マイク	訳	選択肢	src/audio-ak.c:511	
+L:int R:ext	左:内蔵 右:外部	訳	選択肢	src/audio-ak.c:511	
+External stereo	外部ステレオ	訳	選択肢	src/audio-ak.c:511	
+L:int R:balanced	左:内蔵 右:バランス	訳	選択肢	src/audio-ak.c:511	
+Auto int/ext	内蔵/外部 自動	訳	選択肢	src/audio-ak.c:511	
+2 dB (digital)	2 dB (デジタル)	訳	選択肢	src/audio-ak.c:576	
+4 dB (digital)	4 dB (デジタル)	訳	選択肢	src/audio-ak.c:576	
+6 dB (digital)	6 dB (デジタル)	訳	選択肢	src/audio-ak.c:576	
+LiveView	ライブビュー	訳	選択肢	src/zebra.c:2693	
+QuickReview	クイックレビュー	訳	選択肢	src/zebra.c:2693	
+ON, all modes	ON、すべてのモード	訳	選択肢	src/zebra.c:2693	
+Luma	輝度	訳	選択肢・値(動的)	src/zebra.c:2715 src/zebra.c:1935	実行時につなぐ部品
+RGB	RGB	そのまま	選択肢・値(動的)	src/zebra.c:2715 src/zebra.c:1935 src/zebra.c:2136	実行時につなぐ部品
+Luma Fast	輝度（高速）	訳	選択肢	src/zebra.c:2715	
+Hide	隠す	訳	選択肢	src/zebra.c:2743	
+Photo only	静止画だけ	訳	選択肢	src/zebra.c:2753	
+0 EV	0 EV	そのまま	選択肢	src/zebra.c:2760	
+Strong edges	はっきりした輪郭	訳	選択肢	src/zebra.c:2790	
+Balanced	バランス	訳	選択肢	src/zebra.c:2790	
+Fine details	細かい部分	訳	選択肢	src/zebra.c:2790	
+Red	赤	訳	選択肢	src/zebra.c:2830	
+Green	緑	訳	選択肢	src/zebra.c:2830	
+Blue	青	訳	選択肢	src/zebra.c:2830	
+Cyan	シアン	訳	選択肢	src/zebra.c:2830	
+Magenta	マゼンタ	訳	選択肢	src/zebra.c:2830	
+Yellow	黄	訳	選択肢	src/zebra.c:2830	
+Global Focus	全体のピント	訳	選択肢	src/zebra.c:2830	
+Local Focus	部分のピント	訳	選択肢	src/zebra.c:2830	
+Focus Ring	フォーカスリング	訳	選択肢	src/zebra.c:2861	
+FocusR+HalfS	リング+半押し	訳	選択肢	src/zebra.c:2861	
+Always On	常に ON	訳	選択肢	src/zebra.c:2861	
+FullScreen	全画面	訳	選択肢・値(動的)	src/zebra.c:2878 src/zebra.c:3081 src/zebra.c:2036 src/zebra.c:2073	実行時につなぐ部品
+Focus box	AF フレーム	訳	選択肢	src/zebra.c:2885 src/zebra.c:2975	
+Top-Left	左上	訳	選択肢	src/zebra.c:2885	
+Top-Right	右上	訳	選択肢	src/zebra.c:2885	
+Bottom-Right	右下	訳	選択肢	src/zebra.c:2885	
+Bottom-Left	左下	訳	選択肢	src/zebra.c:2885	
+1:1	1:1	そのまま	選択肢・値(動的)	src/zebra.c:2893 modules/raw_video/mlv_lite/mlv_lite.c:123 src/zebra.c:2073	実行時につなぐ部品
+3:1	3:1	そのまま	選択肢・値(動的)	src/zebra.c:2893 modules/raw_video/mlv_lite/mlv_lite.c:123 src/zebra.c:2073	実行時につなぐ部品
+4:1	4:1	そのまま	選択肢・値(動的)	src/zebra.c:2893 modules/raw_video/mlv_lite/mlv_lite.c:123 src/zebra.c:2073	実行時につなぐ部品
+Green Bars	緑の帯	訳	選択肢	src/zebra.c:2902	
+SplitScreen	スプリット	訳	選択肢	src/zebra.c:2902	
+SS ZeroCross	スプリット ゼロ交差	訳	選択肢	src/zebra.c:2902	
+Percent	％	訳	選択肢・値(動的)	src/zebra.c:2961 src/zebra.c:2136	実行時につなぐ部品
+0..255	0..255	そのまま	選択肢・値(動的)	src/zebra.c:2961 src/zebra.c:2136	実行時につなぐ部品
+RGB (HTML)	RGB (HTML)	そのまま	選択肢	src/zebra.c:2961	
+RAW (EV)	RAW (EV)	そのまま	選択肢	src/zebra.c:2961	
+RGB (Percent)	RGB (％)	訳	選択肢	src/zebra.c:2961	
+Center	中央	訳	選択肢	src/zebra.c:2975	
+Marshall	Marshall	そのまま	選択肢	src/zebra.c:2999	
+SmallHD	SmallHD	そのまま	選択肢	src/zebra.c:2999	
+50-55%	50-55%	そのまま	選択肢	src/zebra.c:2999	
+67-72%	67-72%	そのまま	選択肢	src/zebra.c:2999	
+Banding detection	階調の段差を検出	訳	選択肢	src/zebra.c:2999	
+GreenScreen	グリーンバック	訳	選択肢	src/zebra.c:2999	
+YUV-based, Luma	YUV、輝度	訳	選択肢	src/zebra.c:3027	
+YUV-based, RGB	YUV、RGB	訳	選択肢	src/zebra.c:3028	
+RAW-based (RGB)	RAW (RGB)	訳	選択肢	src/zebra.c:3029	
+RAW HistoBar (MAX)	RAW 棒グラフ (最大)	訳	選択肢	src/zebra.c:3030	
+Dynamic Range	ダイナミックレンジ	訳	選択肢	src/zebra.c:3041	
+ETTR hint	ETTR の目安	訳	選択肢	src/zebra.c:3041	
+Linear	直線	訳	選択肢	src/zebra.c:3053	
+Log	対数	訳	選択肢	src/zebra.c:3053	
+OFF (1)	OFF (1)	そのまま	選択肢	src/zebra.c:3119	
+2x	2x	そのまま	選択肢	src/vectorscope.c:300	
+4x	4x	そのまま	選択肢	src/vectorscope.c:300	
+640	640	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+960	960	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+1280	1280	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+1600	1600	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032 modules/dual_iso/dual_iso.c:966	
+1920	1920	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+2240	2240	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+2560	2560	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+2880	2880	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+3072	3072	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+3520	3520	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+4096	4096	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+5796	5796	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4032	
+5:1	5:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+2.67:1	2.67:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+2.50:1	2.50:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+2.39:1	2.39:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+2.35:1	2.35:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+2.20:1	2.20:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+1.85:1	1.85:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+16:9	16:9	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+5:3	5:3	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+3:2	3:2	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+4:3	4:3	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+1.2:1	1.2:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+1.175:1	1.175:1	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+1:2	1:2	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:123	
+14-bit	14ビット	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4046	
+12-bit	12ビット	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4046	
+10-bit	10ビット	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4046	
+14-bit lossless	14ビット ロスレス	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4046	
+12-bit lossless	12ビット ロスレス	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4046	
+11...8-bit lossless	11..8ビットロスレス	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4046	
+Real-time	リアルタイム	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4066	
+Framing	構図優先	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4066	
+Frozen LV	LV を停止	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4066	
+Half-shutter: start/pause	半押し: 開始/停止	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4086	
+Half-shutter: hold	半押し: 押す間だけ	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4086	
+Half-shutter: pre only	半押し: プリ記録だけ	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4086	
+16 MB	16 MB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+32 MB	32 MB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+64 MB	64 MB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+128 MB	128 MB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+256 MB	256 MB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+512 MB	512 MB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+1 GB	1 GB	そのまま	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4121	
+Buffers	バッファー	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4144	
+Buffer usage	バッファー使用量	訳	選択肢	modules/raw_video/mlv_lite/mlv_lite.c:4144	
+48kHz	48kHz	そのまま	選択肢	modules/raw_video/mlv_snd/mlv_snd.c:672	
+44.1kHz	44.1kHz	そのまま	選択肢	modules/raw_video/mlv_snd/mlv_snd.c:672	
+22kHz	22kHz	そのまま	選択肢	modules/raw_video/mlv_snd/mlv_snd.c:672	
+11kHz	11kHz	そのまま	選択肢	modules/raw_video/mlv_snd/mlv_snd.c:672	
+8kHz	8kHz	そのまま	選択肢	modules/raw_video/mlv_snd/mlv_snd.c:672	
+Auto Snap	自動で再撮影	訳	選択肢・値(動的)	modules/ettr/ettr.c:1630 modules/ettr/ettr.c:1510	
+HalfS DblClick	半押し2回	訳	選択肢	modules/ettr/ettr.c:1630	
+-4 EV	-4 EV	そのまま	選択肢	modules/ettr/ettr.c:1652 modules/dual_iso/dual_iso.c:966 modules/deflick/deflick.c:239	
+-3 EV	-3 EV	そのまま	選択肢	modules/ettr/ettr.c:1652 modules/dual_iso/dual_iso.c:966 modules/deflick/deflick.c:239	
+-2 EV	-2 EV	そのまま	選択肢	modules/ettr/ettr.c:1652 modules/dual_iso/dual_iso.c:966 modules/deflick/deflick.c:239	
+-1 EV	-1 EV	そのまま	選択肢	modules/ettr/ettr.c:1652 modules/dual_iso/dual_iso.c:966 modules/deflick/deflick.c:239	
+-0.5 EV	-0.5 EV	そのまま	選択肢	modules/ettr/ettr.c:1652	
+Green channel	緑チャンネル	訳	選択肢	modules/ettr/ettr.c:1670	
+Any channel	どの色でも	訳	選択肢	modules/ettr/ettr.c:1670	
+7 EV	7 EV	そのまま	選択肢	modules/ettr/ettr.c:1679	
+8 EV	8 EV	そのまま	選択肢	modules/ettr/ettr.c:1679	
+-6 EV	-6 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966 modules/deflick/deflick.c:239	
+-5 EV	-5 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966 modules/deflick/deflick.c:239	
++1 EV	+1 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
++2 EV	+2 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
++3 EV	+3 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
++4 EV	+4 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
++5 EV	+5 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
++6 EV	+6 EV	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+100	100	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+200	200	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+400	400	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+800	800	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+3200	3200	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+6400	6400	そのまま	選択肢	modules/dual_iso/dual_iso.c:966	
+DUAL (unreliable!)	DUAL（不安定！）	訳	選択肢	modules/dual_iso/dual_iso.c:994	
+Burst	連写	訳	選択肢・値(動的)	modules/silent/silent.c:1783 modules/silent/silent.c:125	
+Burst, End Trigger	連写、離して終了	訳	選択肢	modules/silent/silent.c:1783	
+Best Focus	ピント最良	訳	選択肢	modules/silent/silent.c:1783	
+Slit-Scan	スリットスキャン	訳	選択肢・値(動的)	modules/silent/silent.c:1783 modules/silent/silent.c:137	
+Full-res	フル解像度	訳	選択肢・値(動的)	modules/silent/silent.c:1783 modules/silent/silent.c:141	
+Full-res LV	フル解像度 LV	訳	選択肢・値(動的)	modules/silent/silent.c:1783 modules/silent/silent.c:145	
+Top->Bottom	上→下	訳	選択肢	modules/silent/silent.c:1806	
+Bottom->Top	下→上	訳	選択肢	modules/silent/silent.c:1806	
+Left->Right	左→右	訳	選択肢	modules/silent/silent.c:1806	
+Right->Left	右→左	訳	選択肢	modules/silent/silent.c:1806	
+Horizontal	水平	訳	選択肢	modules/silent/silent.c:1806	
+Half-shutter press	半押ししたとき	訳	選択肢	modules/silent/silent.c:1826	
+Half-shutter release	半押しを離したとき	訳	選択肢	modules/silent/silent.c:1826	
+Delayed	遅らせる	訳	選択肢	modules/silent/silent.c:1826	
+DNG	DNG	そのまま	選択肢	modules/silent/silent.c:1848	
+MLV	MLV	そのまま	選択肢	modules/silent/silent.c:1848	
+Lossless DNG	ロスレス DNG	訳	選択肢	modules/silent/silent.c:1848	
+Auto range detection	範囲を自動で判定	訳	選択肢	modules/dot_tune/dot_tune.c:686	
+Linear -20 .. +20	順番に -20 .. +20	訳	選択肢	modules/dot_tune/dot_tune.c:686	
+Linear -40 .. +40	順番に -40 .. +40	訳	選択肢	modules/dot_tune/dot_tune.c:686	
+Linear -100 .. +100	順番に -100 .. +100	訳	選択肢	modules/dot_tune/dot_tune.c:686	
+All lenses	すべてのレンズ	訳	選択肢	modules/dot_tune/dot_tune.c:719 modules/dot_tune/dot_tune.c:737	
+This lens	このレンズ	訳	選択肢	modules/dot_tune/dot_tune.c:719	
+This lens, wide end	このレンズ、広角側	訳	選択肢	modules/dot_tune/dot_tune.c:737	
+This lens, tele end	このレンズ、望遠側	訳	選択肢	modules/dot_tune/dot_tune.c:737	
+This lens, prime/both	このレンズ全体	訳	選択肢	modules/dot_tune/dot_tune.c:737	
+Adobe XMP	Adobe XMP	そのまま	選択肢	modules/deflick/deflick.c:222	
+UFRaw	UFRaw	そのまま	選択肢・値(動的)	modules/deflick/deflick.c:222 modules/deflick/deflick.c:190	
+-8 EV	-8 EV	そのまま	選択肢	modules/deflick/deflick.c:239	
+-7 EV	-7 EV	そのまま	選択肢	modules/deflick/deflick.c:239	
+Original	元の範囲	訳	選択肢	modules/crop_rec/crop_rec.c:1516	
+Full range	すべての範囲	訳	選択肢	modules/crop_rec/crop_rec.c:1516	
+Keep console shown after modules were loaded	モジュール読み込み後もコンソールを表示し続ける	訳	説明	src/module.c:2042	
+Diagnostic options for modules.	モジュールの診断用オプション	訳	説明	src/module.c:2048	
+For troubleshooting.	不具合の原因調べに使う	訳	説明	src/module.c:2054	
+Load modules even after camera crashed and you took battery out.	異常終了して電池を抜いたあとでもモジュールを読み込む	訳	説明	src/module.c:2060	
+If modules have .hid files, show them anyway. Requires restart.	.hid ファイルのあるモジュールも表示する。再起動が必要	訳	説明	src/module.c:2066	
+Free memory, shared between ML and Canon firmware.	ML と Canon ファームウェアが共有する空きメモリー	訳	説明	src/mem.c:1638	
+Total memory allocated by ML. Press SET for detailed info.	ML が確保したメモリーの合計。SET でくわしい情報	訳	説明	src/mem.c:1647	
+Free memory available as stack space for user tasks.	ユーザータスクのスタックに使える空きメモリー	訳	説明	src/mem.c:1673	
+Largest contiguous block from shoot memory.	shoot メモリーの連続した最大ブロック	訳	説明	src/mem.c:1680	
+Largest fragmented block from shoot memory.	shoot メモリーの断片化した最大ブロック	訳	説明	src/mem.c:1687	
+Free memory from SRM_AllocateMemoryResourceFor1stJob.	SRM_AllocateMemoryResourceFor1stJob の空きメモリー	訳	説明	src/mem.c:1694	
+Memory reserved statically at startup for ML binary.	起動時に ML 本体用として固定で確保したメモリー	訳	説明	src/mem.c:1701	
+Screenshot after 10 seconds => VRAMx.BMP.	10秒後の画面を VRAMx.BMP に保存する	訳	説明	src/debug.c:951	
+ROM0.BIN:F0000000, ROM1.BIN:F8000000, RAM4.BIN	ROM0.BIN:F0000000, ROM1.BIN:F8000000, RAM4.BIN	そのまま	説明	src/debug.c:986	
+Dump all image buffers (LV, HD, RAW) from current video mode.	今の動画モードの画像バッファー（LV、HD、RAW）をすべて保存	訳	説明	src/debug.c:997	
+The camera may turn into a 1DX or it may explode.	カメラが 1DX に変身するか、爆発するかもしれません（冗談）	訳	説明	src/debug.c:1013	
+Displays the tasks started by Canon and Magic Lantern.	Canon と Magic Lantern が動かしているタスクを表示する	訳	説明	src/debug.c:1054	
+Task info: ID, name, priority, wait_id, mem, state.	タスク情報: ID、名前、優先度、wait_id、メモリー、状態	訳	説明	src/debug.c:1063	
+Display total CPU usage (percentage).	CPU 使用率の合計を表示する（％）	訳	説明	src/debug.c:1077	
+Display GUI events (button codes).	GUI イベント（ボタンのコード）を表示する	訳	説明	src/debug.c:1087	
+Display the image buffer sizes (LiveView and Craw).	画像バッファーの大きさを表示する（LV と Craw）	訳	説明	src/debug.c:1104	
+Number of pics taken + number of LiveView actuations	撮影枚数＋ライブビューの作動回数	訳	説明	src/debug.c:1139	
+EFIC chip temperature (somewhere on the mainboard).	EFIC チップの温度（メイン基板のどこか）	訳	説明	src/debug.c:1151	
+Battery remaining. Wait for 2% discharge before reading.	電池の残量。2%減るまで待ってから読む	訳	説明	src/debug.c:1171	
+Config auto save, manual save, restore defaults...	設定の自動保存、手動保存、初期化など	訳	説明	src/config.c:878	
+[GLOBAL] If you hold the SET button pressed at camera startup:	[共通] SET を押しながらカメラを起動したとき:	訳	説明	src/config.c:887	
+Choose a configuration preset.	設定プリセットを選ぶ	訳	説明	src/config.c:899	
+If enabled, ML settings are saved automatically at shutdown.	ON なら、電源を切るときに ML の設定を自動保存する	訳	説明	src/config.c:906	
+Save ML settings to current preset directory.	ML の設定を今のプリセットのフォルダに保存する	訳	説明	src/config.c:912	
+This restores ML default settings, by deleting all CFG files.	CFG ファイルをすべて消して、ML の設定を初期状態に戻す	訳	説明	src/config.c:918	
+Tweaks for LiveView focus box: move faster, snap to points.	LV の AF フレームの調整: 速く動かす、決まった点に合わせる	訳	説明	src/tweaks.c:2000	
+Move the focus box faster (in LiveView).	AF フレームを速く動かす（ライブビュー）	訳	説明	src/tweaks.c:2010	
+Snap the focus box to preset points (press CENTER key)	AF フレームを決まった点に合わせる（中央ボタンを押す）	訳	説明	src/tweaks.c:2030	
+You can hide the focus box (the little white rectangle).	AF フレーム（白い小さな枠）を隠せる	訳	説明	src/tweaks.c:2039	
+Choose functions for arrows keys. Toggle w. PicStyle.	矢印ボタンの機能を選ぶ。切り替えは PicStyle ボタン	訳	説明	src/tweaks.c:2054	
+LEFT/RIGHT: input gain. UP/DOWN: output gain. SET: Input.	左右: 入力ゲイン。上下: 出力ゲイン。SET: 入力切替	訳	説明	src/tweaks.c:2066	
+LEFT/RIGHT: ISO. UP/DN: Kelvin white balance. SET: PushWB.	左右: ISO。上下: 色温度。SET: プッシュ WB	訳	説明	src/tweaks.c:2073	
+LEFT/RIGHT: Shutter. UP/DN: Aperture.  SET: 180d shutter.	左右: シャッター。上下: 絞り。SET: 180度シャッター	訳	説明	src/tweaks.c:2079	
+LEFT/RIGHT: LCD bright. UP/DN: LCD saturation. SET: reset.	左右: 液晶の明るさ。上下: 液晶の色の濃さ。SET: 初期値	訳	説明	src/tweaks.c:2085	
+Enables functions for SET when you use arrow shortcuts.	矢印ボタンの割り当て中に、SET の機能も有効にする	訳	説明	src/tweaks.c:2091	
+Misc options related to shortcut keys.	ショートカットボタンに関するその他の設定	訳	説明	src/tweaks.c:2103	
+Makes the DOF preview button sticky (press to toggle).	絞り込みボタンを、押すたびに ON/OFF が切り替わるようにする	訳	説明	src/tweaks.c:2119	
+Makes the half-shutter button sticky (press to toggle).	シャッター半押しを、押すたびに ON/OFF が切り替わるようにする	訳	説明	src/tweaks.c:2127	
+Warn if some of your settings are changed by mistake.	設定がうっかり変わっていたら警告する	訳	説明	src/tweaks.c:2167	
+Warn if you turn the mode dial to some other position.	モードダイヤルが別の位置になったら警告する	訳	説明	src/tweaks.c:2176	
+Warn if you change the picture quality to something else.	記録画質がほかの設定になったら警告する	訳	説明	src/tweaks.c:2183	
+Warn if you enable ALO by mistake.	うっかり ALO を有効にしたら警告する	訳	説明	src/tweaks.c:2190	
+Warn if you disable AWB by mistake.	うっかり AWB を解除したら警告する	訳	説明	src/tweaks.c:2197	
+Warn on Manual / Automatic Focus	MF / AF の切り替えを警告する	訳	説明	src/tweaks.c:2204	
+Warn type, LED, Messagebox, Beep	警告の種類: ランプ、メッセージ、電子音	訳	説明	src/tweaks.c:2217	
+Exposure simulation (LiveView display type).	露出シミュレーション（ライブビューの表示方法）	訳	説明	src/tweaks.c:2327	
+Focus peaking via DIGIC. No CPU usage!	DIGIC によるピーキング。CPU を使わない	訳	説明	src/tweaks.c:3448	
+For LiveView preview only. Does not affect recording.	ライブビューの表示だけ。記録には影響しない	訳	説明	src/tweaks.c:3457 src/tweaks.c:3470 src/tweaks.c:3484	
+Makes LiveView usable in complete darkness (photo mode).	真っ暗でもライブビューを見えるようにする（静止画モード）	訳	説明	src/tweaks.c:3517	
+Clear bitmap overlays from LiveView display.	ライブビューの文字や図形の表示を消す	訳	説明	src/tweaks.c:3530	
+Preview straightened images from fisheye lenses. LV+PLAY.	魚眼レンズの画像をまっすぐにして表示する。LV と PLAY	訳	説明	src/tweaks.c:3557	
+Stretches LiveView image vertically, for anamorphic lenses.	アナモルフィックレンズ用に LV 画像を縦に伸ばす	訳	説明	src/tweaks.c:3584	
+Screen orientation, position fine-tuning...	画面の向き、位置の微調整など	訳	説明	src/tweaks.c:3604	
+Position of top/bottom bars, useful for external displays.	上下の情報バーの位置。外部モニターで便利	訳	説明	src/tweaks.c:3634	
+Color scheme for bitmap overlays (ML menus, Canon menus...)	画面表示の配色（ML メニュー、Canon メニューなど）	訳	説明	src/tweaks.c:3644	
+May make the image easier to see from difficult angles.	ななめから見るときに見やすくなることがある	訳	説明	src/tweaks.c:3656	
+Displays overlay graphics upside-down and flips arrow keys.	画面表示を上下逆にし、矢印ボタンも逆にする	訳	説明	src/tweaks.c:3664	
+Crazy color effects that may help with white balance.	ホワイトバランス合わせに役立つ特殊な色	訳	説明	src/tweaks.c:3697	
+Force low resolution (720x480) on HDMI displays.	HDMI モニターを低解像度（720x480）に固定する	訳	説明	src/tweaks.c:3720	
+Options for PLAY (image review) mode.	再生（PLAY）モードの設定	訳	説明	src/tweaks.c:3736	
+Several helpful image actions you can trigger in PLAY mode.	再生中に使える便利な画像操作	訳	説明	src/tweaks.c:3742	
+Chose the action type to perform when triggered.	ボタンを押したときの操作を選ぶ	訳	説明	src/tweaks.c:3752	
+Either use a key combination and/or just an easier single keystroke.	ボタンの組み合わせか、1つのボタンだけで操作する	訳	説明	src/tweaks.c:3770	
+When you set \"ImageReview: Hold\", it will go to Play mode.	撮影画像の確認を「ホールド」にすると、再生モードに入る	訳	説明	src/tweaks.c:3784	
+Faster zoom in Play mode, for pixel peeping :)	再生中の拡大を速くする。細部の確認用	訳	説明	src/tweaks.c:3794	
+You may use the LiveView button to protect images quickly.	LV ボタンですばやく画像をプロテクトできる	訳	説明	src/tweaks.c:3823	
+Delete files quickly with SET+Erase (be careful!!!)	SET+消去ですばやくファイルを消す（注意！）	訳	説明	src/tweaks.c:3839	
+Save metadata for each movie, e.g. MVI_1234.LOG	動画ごとに撮影情報を保存する。例: MVI_1234.LOG	訳	説明	src/lens.c:2066	
+Can select between Metric and Imperial focus distance units	撮影距離の単位を、メートル法とヤード・ポンド法から選ぶ	訳	説明	src/lens.c:2205	
+Show current lens name (as reported by your lens or adapter).	レンズの名前（レンズかアダプターからの情報）	訳	説明	src/lens.c:2222	
+Show current lens focal length.	今の焦点距離	訳	説明	src/lens.c:2228	
+Show current lens ID. Should match exiftool TEST.CR2 -LensType -b.	レンズ ID。exiftool TEST.CR2 -LensType -b の結果と同じはず	訳	説明	src/lens.c:2234	
+Show current lens serial number. Not all cameras report this.	レンズの製造番号。対応していないカメラもある	訳	説明	src/lens.c:2240	
+Show current lens version string.	レンズのバージョン	訳	説明	src/lens.c:2246	
+Show current lens capability bits.	レンズの対応機能を示すビット	訳	説明	src/lens.c:2252	
+Show current lens extender information byte.	レンズのエクステンダー情報のバイト	訳	説明	src/lens.c:2258	
+Start recording by pressing shutter halfway. Wired remote.	シャッター半押しで録画を始める。有線リモコン用	訳	説明	src/movtweaks.c:1018	
+If ON, you have to hold half-shutter pressed for 1 second.	ON なら、半押しを1秒続けたときに働く	訳	説明	src/movtweaks.c:1028	
+Select actions for half-shutter.	シャッター半押しの操作を選ぶ	訳	説明	src/movtweaks.c:1036	
+Use smooth exposure transitions, by compensating with ISO.	ISO で補いながら、露出をなめらかに変える	訳	説明	src/movtweaks.c:1059	
+How fast the exposure transitions should be.	露出が変わる速さ	訳	説明	src/movtweaks.c:1071	
+Movie Restart, Movie Logging, REC/Standby Notify...	録画の再開、動画情報の記録、録画/待機の通知など	訳	説明	src/movtweaks.c:1087	
+Auto-restart movie recording, if it happens to stop.	録画が止まったら、自動でもう一度始める	訳	説明	src/movtweaks.c:1096	
+Custom REC/STANDBY notifications, visual or audible	録画/待機を、画面や音で知らせる	訳	説明	src/movtweaks.c:1120	
+Always use LiveView (with manual lens or after lens swap).	いつもライブビューを使う（MF レンズ、レンズ交換後も）	訳	説明	src/movtweaks.c:1131	
+Lock shutter value in movie mode (change from Expo only).	動画モードでシャッター速度を固定（変更は露出タブだけ）	訳	説明	src/movtweaks.c:1140	
+Low-level manual exposure controls (bypasses Canon limits).	露出を直接マニュアル制御する（Canon の制限を超える）	訳	説明	src/movtweaks.c:1172	
+To change this setting: Prefs -> Config options	変えるには: 設定 → 設定の保存と復元	訳	説明	src/menuindex.c:138	
+Takes a picture when the subject comes in focus. MF only.	被写体にピントが合った瞬間に撮影する。MF のみ	訳	説明	src/focus.c:1096	
+Focus with arrow keys. MENU while REC = save focus point.	矢印ボタンでピント操作。録画中に MENU でピント位置を記憶	訳	説明	src/focus.c:1128	
+[Q]: fix here rack end point. SET+L/R: start point.	[Q]: 今の位置を終点にする。SET+左右: 始点	訳	説明	src/focus.c:1152	
+Press SET for rack focus, or PLAY to also start recording.	SET でピント送りを開始。PLAY なら録画も開始	訳	説明	src/focus.c:1160	
+Takes pictures at different focus points.	ピント位置を変えながら何枚も撮影する	訳	説明	src/focus.c:1169	
+Run the focus stacking sequence.	フォーカスブラケットの連続撮影を実行する	訳	説明	src/focus.c:1176	
+Number of shots in front of current focus point.	今のピント位置より手前で撮る枚数	訳	説明	src/focus.c:1184	
+Number of shots behind current focus point.	今のピント位置より奥で撮る枚数	訳	説明	src/focus.c:1192	
+Number of focus steps between two pictures.	次の1枚までにピントを動かすステップ数	訳	説明	src/focus.c:1200	
+Seconds between stack segments to let flashes recycle.	ストロボの充電を待つため、撮影の間をあける秒数	訳	説明	src/focus.c:1206	
+Sets up stack focus to use the same range as rack focus.	ピント送りと同じ範囲をフォーカスブラケットに設定する	訳	説明	src/focus.c:1211	
+Tuning parameters and prefs for rack/stack/follow focus.	ピント送り、ブラケット、フォローフォーカスの細かい設定	訳	説明	src/focus.c:1238	
+Step size for focus commands (same units as in EOS Utility)	ピント駆動1回の大きさ（EOS Utility と同じ単位）	訳	説明	src/focus.c:1246	
+Delay between two successive focus commands.	ピント駆動の命令と命令の間の待ち時間	訳	説明	src/focus.c:1255	
+Wait for 'focus done' signal before sending next command.	「駆動完了」の合図を待ってから次の命令を送る	訳	説明	src/focus.c:1261	
+Focus direction for Left and Right keys.	左右ボタンでピントを動かす向き	訳	説明	src/focus.c:1268	
+Focus direction for Up and Down keys.	上下ボタンでピントを動かす向き	訳	説明	src/focus.c:1275	
+Number of seconds before starting focus operation.	ピント駆動を始めるまでの秒数	訳	説明	src/focus.c:1282	
+Settings about Depth of Field info displays.	被写界深度の表示に関する設定	訳	説明	src/focus.c:1292	
+Circle of confusion used for DOF calculations.	被写界深度の計算に使う許容錯乱円の大きさ	訳	説明	src/focus.c:1302	
+Formula for computing the depth of field:	被写界深度を計算する式:	訳	説明	src/focus.c:1310	
+Display DOF above Focus distance, in LiveView.	ライブビューで、撮影距離の上に被写界深度を表示する	訳	説明	src/focus.c:1318	
+Changes FPS. Also disables sound and alters shutter speeds.	FPS を変える。録音は無効になり、シャッター速度も変わる	訳	説明	src/fps-engio.c:1547	
+FPS value for recording. Video will play back at Canon FPS.	記録する FPS。再生は Canon の設定の FPS になる	訳	説明	src/fps-engio.c:1560	
+Changing FPS has side effects - choose what's best for you:	FPS の変更には副作用があるので、目的に合うものを選ぶ:	訳	説明	src/fps-engio.c:1579	
+Shutter speed range, when Canon shows 1/30-1/4000.	Canon の表示が 1/30～1/4000 のときの実際のシャッター速度	訳	説明	src/fps-engio.c:1601	
+High values = lower FPS, more jello effect, faster shutter.	大きいほど FPS が下がり、ゆがみが増え、シャッターが速くなる	訳	説明	src/fps-engio.c:1612	
+High values = lower FPS, shutter speed converges to 1/fps.	大きいほど FPS が下がり、シャッター速度が 1/fps に近づく	訳	説明	src/fps-engio.c:1621	
+Timing generator freq. (READ-ONLY). FPS = F/timerA/timerB.	基準の周波数（表示だけ）。FPS = F/タイマーA/タイマーB	訳	説明	src/fps-engio.c:1628	
+Exact FPS (computed). For fine tuning, change timer values.	正確な FPS（計算値）。微調整はタイマーの値で行う	訳	説明	src/fps-engio.c:1635	
+Amount of jello effect. Multiply \"\x84s/line\" by vertical resolution.	ゆがみの量。「\x84s/line」に縦の解像度を掛ける	訳	説明	src/fps-engio.c:1642	
+Keep the same exposure (brightness) as with default FPS.	元の FPS のときと同じ露出（明るさ）を保つ	訳	説明	src/fps-engio.c:1652	
+Sync FPS with shutter speed, for long exposures in LiveView.	FPS をシャッター速度に合わせる。ライブビューの長時間露光用	訳	説明	src/fps-engio.c:1663	
+Ramp between overridden FPS and default FPS. Undercrank only.	変更した FPS と元の FPS の間をなめらかに変える。低速だけ	訳	説明	src/fps-engio.c:1686	
+Duration of FPS ramping (in real-time, not in playback).	FPS の変化にかける時間（再生時ではなく、実際の時間）	訳	説明	src/fps-engio.c:1699	
+Advanced bracketing (expo, flash, DOF). Press shutter once.	露出、ストロボ、深度のブラケット。シャッターは1回押すだけ	訳	説明	src/shoot.c:3356	
+Choose the variables to bracket:	ブラケットで変えるものを選ぶ:	訳	説明	src/shoot.c:3366	
+Number of bracketed shots. Can be computed automatically.	ブラケットの枚数。自動で決めることもできる	訳	説明	src/shoot.c:3379	
+Exposure difference between two frames.	1枚ごとの露出の差	訳	説明	src/shoot.c:3390	
+Bracketing sequence order / type. Zero is always first.	撮影の順序と種類。最初は必ず補正なし（0）	訳	説明	src/shoot.c:3398	
+Delay before starting the exposure.	撮影を始める前に待つ	訳	説明	src/shoot.c:3409	
+Also use ISO as bracket variable. Range: 100 - max AutoISO.	ISO もブラケットに使う。範囲: 100～ISOオートの上限	訳	説明	src/shoot.c:3418	
+Take pictures at fixed intervals (for timelapse).	決まった間隔で撮影する（タイムラプス用）	訳	説明	src/shoot.c:3436	
+Duration between two shots.	次の撮影までの時間	訳	説明	src/shoot.c:3447	
+How to trigger the intervalometer start:	インターバル撮影を始めるきっかけ:	訳	説明	src/shoot.c:3455	
+Start the intervalometer after X seconds / minutes / hours.	指定した秒、分、時間がたってから始める	訳	説明	src/shoot.c:3468	
+Stop the intervalometer after taking X shots.	指定した枚数を撮ったら終わる	訳	説明	src/shoot.c:3477	
+For very long exposures (several minutes).	とても長い露光用（数分間など）	訳	説明	src/shoot.c:3492	
+Turn the screen on/off while taking bulb exposure.	バルブ撮影中に、画面をつけるか消すか	訳	説明	src/shoot.c:3514	
+Clap your hands or pop a balloon to take a picture.	手をたたく音や風船の割れる音で撮影する	訳	説明	src/shoot.c:3537	
+Picture taken when sound level becomes X dB above average.	平均より指定した dB だけ大きい音で撮影する	訳	説明	src/shoot.c:3545	
+Take a picture when subject is moving or exposure changes.	被写体が動いたときや、明るさが変わったときに撮影する	訳	説明	src/shoot.c:3557	
+Choose when the picture should be taken:	いつ撮影するかを選ぶ:	訳	説明	src/shoot.c:3567	
+Higher values = less sensitive to motion.	大きいほど動きに反応しにくい	訳	説明	src/shoot.c:3577	
+Size of the area on which motion shall be detected.	動きを検知する範囲の大きさ	訳	説明	src/shoot.c:3584	
+Delay between the detected motion and the picture taken.	動きを検知してから撮影するまでの時間	訳	説明	src/shoot.c:3593	
+MLU tricks: hand-held or self-timer modes.	ミラーアップの応用: 手持ち、セルフタイマー	訳	説明	src/shoot.c:3617	
+Choose when mirror lock-up should be active:	ミラーアップを使う場面を選ぶ:	訳	説明	src/shoot.c:3635	
+At what shutter speeds you want to use handheld MLU.	手持ちミラーアップを使うシャッター速度の範囲	訳	説明	src/shoot.c:3647	
+Delay between mirror and shutter movement.	ミラーが上がってからシャッターが開くまでの時間	訳	説明	src/shoot.c:3656	
+MLU delay used with intervalometer, bracketing etc.	インターバルやブラケットで使う、ミラーアップの待ち時間	訳	説明	src/shoot.c:3677	
+Autofocus, number of pics to take at once...	オートフォーカス、1回に撮る枚数など	訳	説明	src/shoot.c:3757	
+How many pictures to take at once (for each trigger event).	撮影のきっかけ1回につき、何枚撮るか	訳	説明	src/shoot.c:3768	
+For intervalometer, audio remote shot and motion detect.	インターバル撮影、音でレリーズ、動体検知用	訳	説明	src/shoot.c:3777	
+Post-processing scripts for bracketing and focus stacking.	ブラケットとフォーカスブラケットの、後処理用スクリプト	訳	説明	src/shoot.c:3789	
+Scripts for sorting intervalometer sequences.	インターバル撮影の画像を整理するスクリプト	訳	説明	src/shoot.c:3798	
+You can take virtual (fake) pictures just for testing.	試しに、実際には記録しない仮の撮影ができる	訳	説明	src/shoot.c:3816	
+Disable x5 or x10, boost contrast/sharpness...	x5 や x10 を使わない、コントラストやシャープネスを上げるなど	訳	説明	src/shoot.c:3836	
+Disable x5 zoom in LiveView.	ライブビューの x5 拡大を使わない	訳	説明	src/shoot.c:3857	
+Disable x10 zoom in LiveView.	ライブビューの x10 拡大を使わない	訳	説明	src/shoot.c:3866	
+Auto adjusts exposure, so you can focus manually wide open.	露出を自動で調整し、絞り開放で MF できるようにする	訳	説明	src/shoot.c:3877	
+Increase sharpness and contrast when you zoom in LiveView.	LV の拡大中に、シャープネスとコントラストを上げる	訳	説明	src/shoot.c:3888	
+Enable zoom when you hold the shutter halfway pressed.	シャッター半押しの間、拡大表示する	訳	説明	src/shoot.c:3895	
+Zoom when you turn the focus ring (only some Canon lenses).	フォーカスリングを回すと拡大する（一部の Canon レンズだけ）	訳	説明	src/shoot.c:3902	
+Adjust Kelvin white balance and GM/BA WBShift.	色温度（K）と、WB 補正の G/M・B/A を調整する	訳	説明	src/shoot.c:3948	
+Adjust Kelvin white balance.	ホワイトバランスの色温度を調整する	訳	説明	src/shoot.c:3957	
+Green-Magenta white balance shift, for fluorescent lights.	グリーン・マゼンタの WB 補正。蛍光灯などで使う	訳	説明	src/shoot.c:3967	
+Blue-Amber WBShift; 1 unit = 5 mireks on Kelvin axis.	ブルー・アンバーの WB 補正。1段は色温度の 5 ミレッド	訳	説明	src/shoot.c:3977	
+RED channel multiplier, for custom white balance.	赤チャンネルの係数。マニュアルホワイトバランス用	訳	説明	src/shoot.c:3986	
+GREEN channel multiplier, for custom white balance.	緑チャンネルの係数。マニュアルホワイトバランス用	訳	説明	src/shoot.c:3995	
+BLUE channel multiplier, for custom white balance.	青チャンネルの係数。マニュアルホワイトバランス用	訳	説明	src/shoot.c:4004	
+LiveView: adjust Kelvin and G-M once (Push-button WB).	ライブビュー: 色温度と G/M を1回だけ合わせる（プッシュ WB）	訳	説明	src/shoot.c:4020	
+Adjust and fine-tune ISO. Also displays APEX Sv value.	ISO感度の調整と微調整。APEX の Sv 値も表示する	訳	説明	src/shoot.c:4033 modules/adv_int/adv_int.c:912	
+ISO equivalent (analog + digital components).	実質の ISO感度（アナログ＋デジタル）	訳	説明	src/shoot.c:4042	
+Analog ISO component (ISO at which the sensor is driven).	アナログ部分の ISO（センサーを動かす ISO）	訳	説明	src/shoot.c:4051	
+Canon's digital ISO component. Strongly recommended: 0.	Canon のデジタル部分の ISO。0 を強くおすすめ	訳	説明	src/shoot.c:4061	
+ISO tweaks. Negative gain has better highlight roll-off.	ISO の調整。マイナスにすると明るい部分の階調がなめらかになる	訳	説明	src/shoot.c:4074 src/lv-img-engio.c:967	
+Fine-tune shutter value. Displays APEX Tv or degrees equiv.	シャッター速度の微調整。APEX の Tv 値か角度も表示する	訳	説明	src/shoot.c:4130 modules/adv_int/adv_int.c:855	
+Adjust aperture. Also displays APEX aperture (Av) in stops.	絞りの調整。APEX の Av 値も段数で表示する	訳	説明	src/shoot.c:4140 modules/adv_int/adv_int.c:884	
+In M mode, adjust Tv/Av/ISO without changing exposure.	M モードで、露出を変えずに Tv/Av/ISO を調整する	訳	説明	src/shoot.c:4154	
+When you change Tv, ML adjusts Av and ISO to keep exposure.	Tv を変えると、ML が Av と ISO を調整して露出を保つ	訳	説明	src/shoot.c:4164	
+When you change Av, ML adjusts Tv and ISO to keep exposure.	Av を変えると、ML が Tv と ISO を調整して露出を保つ	訳	説明	src/shoot.c:4172	
+When you change ISO, ML adjusts Tv and Av to keep exposure.	ISO を変えると、ML が Tv と Av を調整して露出を保つ	訳	説明	src/shoot.c:4180	
+Quickly toggle between two expo presets (ISO,Tv,Av,Kelvin).	2つの露出設定をすばやく切り替える（ISO、Tv、Av、色温度）	訳	説明	src/shoot.c:4192	
+Alternates ISO between frames. Flickers while recording.	1コマごとに ISO を切り替える。録画中は画面がちらつく	訳	説明	src/hdr.c:402	
+ISO value for one half of the frames.	半分のコマに使う ISO感度	訳	説明	src/hdr.c:413	
+ISO value for the other half of the frames.	残りの半分のコマに使う ISO感度	訳	説明	src/hdr.c:423	
+Vignetting correction or effects.	周辺光量の補正や、わざと暗くする効果	訳	説明	src/lv-img-engio.c:911	
+Correction applied between central area and corners.	中央と四すみの間の部分を補正する	訳	説明	src/lv-img-engio.c:924	
+Correction with a stronger bias towards corners.	四すみほど強く補正する	訳	説明	src/lv-img-engio.c:935	
+Subtle image enhancements via DIGIC register tweaks.	DIGIC のレジスターを使った、控えめな画質の調整	訳	説明	src/lv-img-engio.c:955	
+Adjust dark level, as with 'dcraw -k'. Fixes green shadows.	「dcraw -k」と同じ黒レベルの調整。暗部の緑かぶりを直す	訳	説明	src/lv-img-engio.c:981	
+Disable sharpening completely (below Canon's zero level).	シャープネスを完全に切る（Canon の 0 よりさらに弱い）	訳	説明	src/lv-img-engio.c:1004	
+Darken sharp edges in bright areas.	明るい部分の、はっきりした輪郭を暗くする	訳	説明	src/lv-img-engio.c:1012	
+Experimental image filters found by digging into DIGIC.	DIGIC を調べて見つけた、実験的な画像効果	訳	説明	src/lv-img-engio.c:1027	
+Grayscale recording. Use WB or pic styles for fine tuning.	白黒で記録する。微調整は WB やピクチャースタイルで行う	訳	説明	src/lv-img-engio.c:1035	
+Negative image. Inverts all colors :)	ネガ画像。すべての色を反転する	訳	説明	src/lv-img-engio.c:1043	
+Swaps U and V channels (red <--> blue).	U と V を入れ替える（赤 ⇔ 青）	訳	説明	src/lv-img-engio.c:1051	
+Cartoonish look obtained by emphasizing the edges.	輪郭を強調して、アニメのような見た目にする	訳	説明	src/lv-img-engio.c:1060	
+Volume for ML beeps and WAV playback (1-5).	ML の電子音と WAV 再生の音量（1～5）	訳	説明	src/beep.c:1012	
+Configure ML beeps and play test tones (440Hz, 1kHz...)	ML の電子音の設定と、テスト音の再生（440Hz、1kHz など）	訳	説明	src/beep.c:1020	
+Enable beep signal for misc events in ML.	ML のいろいろな場面で電子音を鳴らす	訳	説明	src/beep.c:1026	
+Type of waveform to be generated: square, sine, white noise.	鳴らす音の波形: 矩形波、サイン波、ホワイトノイズ	訳	説明	src/beep.c:1033	
+Frequency for ML beep and test tones (Hz).	ML の電子音とテスト音の高さ（Hz）	訳	説明	src/beep.c:1042	
+Play a 5-second test tone with current settings.	今の設定で、テスト音を5秒間鳴らす	訳	説明	src/beep.c:1049	
+Play a short beep which will be used for ML events.	ML が使う短い電子音を鳴らす	訳	説明	src/beep.c:1056	
+Options for reducing power consumption during idle times.	操作がないときに消費電力を減らす設定	訳	説明	src/powersave.c:587	
+Powersave always works during standby; optionally also while recording.	待機中はいつも節電する。録画中も節電するかを選べる	訳	説明	src/powersave.c:594	
+Shortcut key for enabling powersave modes right away.	すぐに節電を始めるためのボタン	訳	説明	src/powersave.c:610	
+Dim LCD display in LiveView when idle, to save power.	LV で操作がないとき、液晶を暗くして節電する	訳	説明	src/powersave.c:619	
+Turn off display. Will also pause LiveView if not recording.	画面を消す。録画中でなければライブビューも一時停止する	訳	説明	src/powersave.c:628	
+Turn off GlobalDraw when idle, to save some CPU cycles.	操作がないとき ML の画面表示を止めて、CPU の負担を減らす	訳	説明	src/powersave.c:637	
+Prevent Canon firmware from turning off LiveView after 30 minutes.	30分でライブビューが切れる Canon の動作を防ぐ	訳	説明	src/powersave.c:646	
+Show memory addresses patched in Canon code or data areas.	Canon のコードやデータのうち、書き換えた場所を表示する	訳	説明	src/patch.c:467	
+Change current picture style.	今のピクチャースタイルを変える	訳	説明	src/picstyle.c:712 src/picstyle.c:725	
+Adjust sharpness in current picture style.	今のピクチャースタイルのシャープネスを調整する	訳	説明	src/picstyle.c:756	
+Adjust contrast in current picture style.	今のピクチャースタイルのコントラストを調整する	訳	説明	src/picstyle.c:764	
+Adjust saturation in current picture style.	今のピクチャースタイルの色の濃さを調整する	訳	説明	src/picstyle.c:771	
+Adjust color tone in current picture style.	今のピクチャースタイルの色あいを調整する	訳	説明	src/picstyle.c:778	
+Enable to override active picture style while recording.	録画中だけ、別のピクチャースタイルを使う	訳	説明	src/picstyle.c:788	
+Select which PicStyle to use while recording.	録画中に使うピクチャースタイルを選ぶ	訳	説明	src/picstyle.c:800	
+Change H.264 bitrate. Be careful, recording may stop!	H.264 のビットレートを変える。注意: 録画が止まることがある！	訳	説明	src/bitrate.c:527	
+Firmware default / CBR (recommended) / VBR (very risky)	Canon の標準 / CBR（おすすめ）/ VBR（とても危険）	訳	説明	src/bitrate.c:537	
+1.0x = Canon default, 0.4x = 30minutes, 1.4x = fast card.	1.0x = Canon の標準、0.4x = 30分、1.4x = 高速カード用	訳	説明	src/bitrate.c:547	
+Quality factor (-16 = best quality). Try not to use it!	画質の係数（-16 が最高画質）。なるべく使わないでください	訳	説明	src/bitrate.c:557	
+A = average, B = instant bitrate, Q = instant QScale.	A = 平均、B = 今のビットレート、Q = 今の QScale	訳	説明	src/bitrate.c:563	
+ML will pause CPU-intensive graphics if buffer gets full.	バッファーがいっぱいになると、負担の大きい表示を一時停止する	訳	説明	src/bitrate.c:571	
+Time indicator while recording.	録画中に時間を表示する	訳	説明	src/bitrate.c:595	
+Custom AF patterns (photo mode only). Ported from 400plus.	AF フレームの組み合わせを選ぶ（静止画）。400plus から移植	訳	説明	src/af_patterns.c:398	
+Select a center-based AF pattern with LEFT and RIGHT keys.	左右ボタンで、中央を基準にした AF パターンを選ぶ	訳	説明	src/af_patterns.c:404	
+Select a horizontal AF pattern with LEFT and RIGHT keys.	左右ボタンで、横方向の AF パターンを選ぶ	訳	説明	src/af_patterns.c:409	
+Select a vertical AF pattern with LEFT and RIGHT keys.	左右ボタンで、縦方向の AF パターンを選ぶ	訳	説明	src/af_patterns.c:415	
+Choose patterns outside ML menu, display OFF, arrows+SET.	ML メニューの外で、画面が消えているときに矢印と SET で選ぶ	訳	説明	src/af_patterns.c:421	
+Gain applied to both inputs in analog domain (preferred).	両方の入力に、アナログの段階でかけるゲイン（おすすめ）	訳	説明	src/audio-ak.c:464	
+Digital gain (not recommended, use only for headphones!)	デジタルゲイン（おすすめしません。ヘッドホン用だけに）	訳	説明	src/audio-ak.c:472	
+Digital gain (LEFT). Any nonzero value reduces quality.	デジタルゲイン（左）。0 以外にすると音質が下がる	訳	説明	src/audio-ak.c:482	
+Digital gain (RIGHT). Any nonzero value reduces quality.	デジタルゲイン（右）。0 以外にすると音質が下がる	訳	説明	src/audio-ak.c:491	
+Automatic Gain Control - turn it off :)	録音レベルの自動調整。OFF がおすすめ	訳	説明	src/audio-ak.c:498	
+Audio input: internal / external / both / balanced / auto.	音声入力: 内蔵 / 外部 / 両方 / バランス / 自動	訳	説明	src/audio-ak.c:512	
+High pass filter for wind noise reduction.	風の音を減らすハイパスフィルター	訳	説明	src/audio-ak.c:521	
+Needed for int. and some other mics, but lowers impedance.	内蔵マイクや一部のマイクに必要。インピーダンスは下がる	訳	説明	src/audio-ak.c:540	
+Monitoring via A-V jack. Disable if you use a SD display.	A/V 端子で音を聞く。SD 画質のモニターを使うときは OFF に	訳	説明	src/audio-ak.c:566	
+Output volume for audio monitoring (headphones only).	音を確認するときの出力音量（ヘッドホンだけ）	訳	説明	src/audio-ak.c:577	
+Cropmarks or custom grids for framing.	構図を決めるための枠線や、自分で作ったグリッド	訳	説明	src/cropmarks.c:178	
+You can draw your own cropmarks in Paint.	ペイントなどで自分の枠線を作れます	訳	説明	src/cropmarks.c:189	
+Cropmarks are mostly used in movie mode.	枠線はおもに動画モードで使う	訳	説明	src/cropmarks.c:196	
+You may also have cropmarks in Playback mode.	再生モードでも枠線を表示できる	訳	説明	src/cropmarks.c:202	
+Enable/disable ML overlay graphics (zebra, cropmarks...)	ML の画面表示（ゼブラ、枠線など）をまとめて ON/OFF する	訳	説明	src/zebra.c:2694	
+Zebra stripes: show overexposed or underexposed areas.	しま模様で、露出オーバーとアンダーの部分を示す	訳	説明	src/zebra.c:2704	
+Luma: red/blue. RGB: show color of the clipped channel(s).	輝度: 赤と青で表示。RGB: 飽和した色のチャンネルを表示	訳	説明	src/zebra.c:2718	
+Underexposure threshold.	露出アンダーと判定する明るさ	訳	説明	src/zebra.c:2727	
+Overexposure threshold.	露出オーバーと判定する明るさ	訳	説明	src/zebra.c:2736	
+You can hide zebras when recording.	録画中はゼブラを隠せる	訳	説明	src/zebra.c:2744	
+Use RAW zebras if possible.	できるときは RAW データでゼブラを表示する	訳	説明	src/zebra.c:2754	
+RAW zebra underexposure threshold	RAW ゼブラで露出アンダーと判定する明るさ	訳	説明	src/zebra.c:2761	
+Show which parts of the image are in focus.	ピントが合っている部分を示す	訳	説明	src/zebra.c:2782	
+Fine-tune the focus detection algorithm:	ピント検出の方法を調整する:	訳	説明	src/zebra.c:2791	
+How many pixels are considered in focus (percentage).	ピントが合っているとみなす画素の割合（％）	訳	説明	src/zebra.c:2824	
+Focus peaking color (fixed or color coding).	ピーキングの色（1色に固定、またはピントの具合で色分け）	訳	説明	src/zebra.c:2831	
+Display LiveView image in grayscale.	ライブビューの画像を白黒で表示する	訳	説明	src/zebra.c:2838	
+Zoom box for checking focus. Can be used while recording.	ピント確認用の拡大枠。録画中も使える	訳	説明	src/zebra.c:2851	
+Trigger Magic Zoom by focus ring or half-shutter.	フォーカスリングかシャッター半押しで、拡大枠を表示する	訳	説明	src/zebra.c:2862	
+Size of zoom box (small / medium / large).	拡大枠の大きさ（小 / 中 / 大）	訳	説明	src/zebra.c:2876	
+Position of zoom box (fixed or linked to focus box).	拡大枠の位置（固定、または AF フレームに合わせる）	訳	説明	src/zebra.c:2887	
+1:1 displays recorded pixels, 2:1 displays them doubled.	1:1 は記録される画素のまま、2:1 は2倍で表示する	訳	説明	src/zebra.c:2895	
+How to show focus confirmation (green bars / split screen).	ピントが合ったことの示し方（緑の帯 / スプリット）	訳	説明	src/zebra.c:2904	
+Overlay any image in LiveView. In PLAY mode, press LV btn.	好きな画像をライブビューに重ねる。再生中に LV ボタンで選ぶ	訳	説明	src/zebra.c:2930	
+Update the overlay whenever you take a picture.	撮影するたびに、重ねる画像を新しくする	訳	説明	src/zebra.c:2938	
+Exposure aid: display brightness from a small spot.	露出の目安: 画面の小さな範囲の明るさを表示する	訳	説明	src/zebra.c:2950	
+Measurement unit for brightness level(s).	明るさを表す単位	訳	説明	src/zebra.c:2963	
+Spotmeter position: center or linked to focus box.	測光の位置: 中央、または AF フレームに合わせる	訳	説明	src/zebra.c:2977	
+Exposure aid: each brightness level is color-coded.	露出の目安: 明るさごとに色分けして表示する	訳	説明	src/zebra.c:2991	
+False color palettes for exposure, banding, green screen...	色分けの種類: 露出、階調の段差、グリーンバックなど	訳	説明	src/zebra.c:3001	
+Exposure aid: shows the distribution of brightness levels.	露出の目安: 明るさの分布を表示する	訳	説明	src/zebra.c:3013	
+Choose between YUV-based (JPG) or RAW-based histogram.	YUV（JPEG）か RAW のどちらでヒストグラムを作るかを選ぶ	訳	説明	src/zebra.c:3033	
+Choose an EV image indicator to display on the histogram.	ヒストグラムに表示する EV の情報を選ぶ	訳	説明	src/zebra.c:3042	
+Linear or logarithmic histogram.	ヒストグラムを直線か対数で表示する	訳	説明	src/zebra.c:3054	
+Display warning dots when one color channel is clipped.	どれかの色が飽和したら、警告の点を表示する	訳	説明	src/zebra.c:3061	
+Exposure aid: useful for checking overall brightness.	露出の目安: 全体の明るさを確かめるのに便利	訳	説明	src/zebra.c:3074	
+Waveform size: Small / Large / FullScreen.	波形の大きさ: 小 / 大 / 全画面	訳	説明	src/zebra.c:3083	
+Num. of LV display presets. Switch with INFO or from LiveV.	LV 表示プリセットの数。INFO かライブビュー画面で切り替える	訳	説明	src/zebra.c:3121	
+Shows color distribution as U-V plot. For grading & WB.	色の分布を U-V 図で表示する。色の調整と WB 用	訳	説明	src/vectorscope.c:293	
+Scaling for input signal (useful with flat picture styles).	入力信号の拡大率（淡い色のピクチャースタイルで便利）	訳	説明	src/vectorscope.c:301	
+Show the characters in Canon's built-in font (read only).	Canon の内蔵フォントの文字を表示する（読むだけ）	訳	説明	platform/5D2.212/bfnt_test.c:516	
+Record RAW video (MLV format, no sound, basic metadata).	RAW 動画を記録する（MLV 形式、音声なし、基本の情報つき）	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4023	
+Choose the output format (bit depth, compression) for the raw stream:	RAW の記録形式（ビット数、圧縮）を選ぶ:	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4054	
+Raw video preview (long half-shutter press to override):	RAW 動画のプレビュー（半押しを続けると切り替わる）:	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4067	
+Pre-records a few seconds of video into memory, discarding old frames.	数秒分の動画をメモリーにためる。古いコマから捨てる	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4079	
+Use external trigger to start/pause recording within a video clip.	1つの動画の中で、録画の開始と一時停止を外部から操作する	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4087	
+Span video file over SD + CF cards.	動画ファイルを SD と CF の両方のカードに分けて記録する	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4097	
+Smooth panning of the recording window (software dolly).	記録する範囲をなめらかに動かす（ソフトによる移動撮影）	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4104	
+Record a H.264 video at the same time.	H.264 の動画も同時に記録する	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4113	
+Write a large file on the card at camera startup.	カメラの起動時に、大きなファイルをカードに書き込む	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4122	
+Allocate memory from SRM job buffers (normally used for still capture).	SRM のバッファー（ふだんは静止画用）のメモリーを使う	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4130	
+Slow down Canon GUI, disable auto exposure, white balance...	Canon の画面を遅くする、自動露出や WB を止めるなど	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4138	
+Displays a graph of the current buffer usage and expected frames.	バッファーの使用量と、記録できるコマ数の見込みをグラフで表示	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4146	
+Beeps on recording start for better sync.	音を合わせやすいように、録画開始時に音を鳴らす	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4153	
+Plots the EDMAC read/write pointers within the source raw buffer.	RAW バッファー内の EDMAC の読み書き位置をグラフにする	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4160	
+Play back the last raw video clip.	最後に撮った RAW 動画を再生する	訳	説明	modules/raw_video/mlv_lite/mlv_lite.c:4169	
+Sound recording options provided by mlv_snd.	mlv_snd モジュールの録音の設定	訳	説明	modules/raw_video/mlv_snd/mlv_snd.c:658	
+[mlv_snd] Enable sound recording for MLV.	[mlv_snd] MLV 動画の録音を有効にする	訳	説明	modules/raw_video/mlv_snd/mlv_snd.c:665	
+[mlv_snd] Select your sampling rate.	[mlv_snd] サンプリング周波数を選ぶ	訳	説明	modules/raw_video/mlv_snd/mlv_snd.c:673	
+Delay the audio that many frames. (experimental)	指定したコマ数だけ音声を遅らせる（実験的）	訳	説明	modules/raw_video/mlv_snd/mlv_snd.c:680	
+[mlv_snd] Enable log file tracing. Needs camera restart.	[mlv_snd] 動作ログをファイルに残す。カメラの再起動が必要	訳	説明	modules/raw_video/mlv_snd/mlv_snd.c:687	
+Auto expose to the right when you shoot RAW.	RAW 撮影で、白飛びしない範囲でできるだけ明るく写す	訳	説明	modules/ettr/ettr.c:1623	
+When should the exposure be adjusted for ETTR:	ETTR の露出をいつ調整するか:	訳	説明	modules/ettr/ettr.c:1631	
+Slowest shutter speed for ETTR (longest exposure time).	ETTR で使う最も遅いシャッター速度（最も長い露光時間）	訳	説明	modules/ettr/ettr.c:1645	
+Exposure target for ETTR. Recommended: -0.5 or -1 EV.	ETTR の露出の目標。おすすめは -0.5 か -1 EV	訳	説明	modules/ettr/ettr.c:1653	
+How many bright pixels are allowed above the target level.	目標より明るくなってもよい画素の割合	訳	説明	modules/ettr/ettr.c:1663	
+Choose what color channels are allowed to be clipped.	白飛びしてもよい色のチャンネルを選ぶ	訳	説明	modules/ettr/ettr.c:1671	
+Stop underexposing when at least half of the image gets	画像の半分以上が、選んだ SNR よりノイズが多くなるなら、	訳	説明	modules/ettr/ettr.c:1680	
+Stop underexposing when at least 5% of the image gets	画像の 5% 以上が、選んだ SNR よりノイズが多くなるなら、	訳	説明	modules/ettr/ettr.c:1690	
+Hack to adjust slowest shutter from main dial.	メインダイヤルで「最も遅い速度」を変えられるようにする	訳	説明	modules/ettr/ettr.c:1698	
+Let ETTR change DualISO settings so you get the SNR values	中間部と暗部が指定の SNR になるように、デュアル ISO の	訳	説明	modules/ettr/ettr.c:1705	
+Show where the white point and the SNR levels are metered	白い点と SNR をどこで測ったかを表示する	訳	説明	modules/ettr/ettr.c:1712	
+Make status beeps (1 = OK, 2 = need more pictures, 3 = error).	音で知らせる（1回 = OK、2回 = もう1枚必要、3回 = エラー）	訳	説明	modules/ettr/ettr.c:1720	
+For camera nerds.	カメラにとてもくわしい人向け	訳	説明	modules/ettr/ettr.c:1728	
+Alternate ISO for every 2 sensor scan lines.	センサーの走査線2本ごとに ISO感度を切り替える	訳	説明	modules/dual_iso/dual_iso.c:955	
+ISO for half of the scanlines (usually to recover shadows).	走査線の半分に使う ISO感度（ふつうは暗部を明るくするため）	訳	説明	modules/dual_iso/dual_iso.c:967	
+[READ-ONLY] How much more DR you get with current settings	[表示だけ] 今の設定でダイナミックレンジがどれだけ広がるか	訳	説明	modules/dual_iso/dual_iso.c:974	
+[READ-ONLY] How much of midtones will get better resolution	[表示だけ] 中間の明るさのうち、解像度が保たれる範囲	訳	説明	modules/dual_iso/dual_iso.c:981	
+Shoot one image with the hack, one without.	デュアル ISO の画像と普通の画像を、1枚ずつ交互に撮る	訳	説明	modules/dual_iso/dual_iso.c:988	
+Change file prefix for dual ISO photos (e.g. DUAL0001.CR2).	デュアル ISO の画像のファイル名を変える（例: DUAL0001.CR2）	訳	説明	modules/dual_iso/dual_iso.c:995	
+Take pics in LiveView without moving the shutter mechanism.	ライブビューで、シャッターを動かさずに撮影する	訳	説明	modules/silent/silent.c:1774	
+Choose the silent picture mode:	サイレント撮影の種類を選ぶ:	訳	説明	modules/silent/silent.c:1792	
+Choose slitscan mode:	スリットスキャンの方向を選ぶ:	訳	説明	modules/silent/silent.c:1813	
+Choose when to capture the image:	いつ撮影するかを選ぶ:	訳	説明	modules/silent/silent.c:1831	
+File format to save the image as:	保存する画像のファイル形式:	訳	説明	modules/silent/silent.c:1843	
+Auto calibrate AF microadjustment ( youtu.be/7zE50jCUPhM )	AF マイクロ調整を自動で行う ( youtu.be/7zE50jCUPhM )	訳	説明	modules/dot_tune/dot_tune.c:666	
+Step 1: achieve critical focus in LiveView with 10x zoom.	手順1: LV の x10 拡大で、ピントを正確に合わせる	訳	説明	modules/dot_tune/dot_tune.c:676	
+AFMA scan type and range	AF マイクロ調整の測定方法と範囲	訳	説明	modules/dot_tune/dot_tune.c:692	
+Number of time to check for focus confirmation.	合焦したかどうかを確かめる回数	訳	説明	modules/dot_tune/dot_tune.c:698	
+Adjust AFMA value manually. Range: -100...+100.	AF マイクロ調整の値を手動で変える。範囲: -100～+100	訳	説明	modules/dot_tune/dot_tune.c:704	
+Where to apply the AFMA adjustment.	AF マイクロ調整をどのレンズに使うか	訳	説明	modules/dot_tune/dot_tune.c:724	
+Where to apply the AFMA adjustment:	AF マイクロ調整をどのレンズに使うか:	訳	説明	modules/dot_tune/dot_tune.c:744	
+Automatic exposure algorithm based on predefined curves.	あらかじめ決めたカーブを使って、露出を自動で決める	訳	説明	modules/autoexpo/autoexpo.c:466	
+When you press halfshutter exposure will be set.	シャッターを半押しすると、露出を設定する	訳	説明	modules/autoexpo/autoexpo.c:480	
+Simulate minimum aperture value.	レンズの開放絞り値を仮に設定する	訳	説明	modules/autoexpo/autoexpo.c:488	
+Set minimum shutter value.	シャッター速度の下限を設定する	訳	説明	modules/autoexpo/autoexpo.c:496	
+Auto compensate minimum ISO & minimum AV & EC changes.	ISO と絞りの下限や露出補正を変えた分を、自動で補う	訳	説明	modules/autoexpo/autoexpo.c:503	
+Use left & right for minimum. Main dial for maximum.	左右ボタンで下限、メインダイヤルで上限を変える	訳	説明	modules/autoexpo/autoexpo.c:510 modules/autoexpo/autoexpo.c:524 modules/autoexpo/autoexpo.c:546	
+Main dial changes curve offset. Left & right sets EV steps per BV.	メインダイヤルで位置、左右ボタンで BV あたりの EV を変える	訳	説明	modules/autoexpo/autoexpo.c:517 modules/autoexpo/autoexpo.c:532 modules/autoexpo/autoexpo.c:553	
+Exposure compensation.	露出補正	訳	説明	modules/autoexpo/autoexpo.c:539	
+Second game for Magic Lantern. Try it in LiveView.	Magic Lantern の2つ目のゲーム。ライブビューで試そう	訳	説明	modules/arkanoid/arkanoid.c:762	
+Create sidecar files with exposure compensation,	露出補正を書いた補助ファイルを作り、	訳	説明	modules/deflick/deflick.c:213	
+Sidecar file format, for deflicker metadata.	デフリッカー情報を保存する補助ファイルの形式	訳	説明	modules/deflick/deflick.c:223	
+Where to meter for deflicking. Recommended: 50% (median).	明るさをどこで測るか。おすすめは 50%（中央値）	訳	説明	modules/deflick/deflick.c:231	
+Where to place the exposure level for processed pics	処理後の画像の露出をどの明るさにするか	訳	説明	modules/deflick/deflick.c:240	
+Customize image file naming for still pictures. Experimental.	静止画のファイル名のつけ方を変える（実験的）	訳	説明	modules/img_name/img_name.c:258	
+Custom image file prefix (e.g. IMG_1234.JPG -> ABCD1234.JPG).	ファイル名の先頭を変える（例: IMG_1234.JPG → ABCD1234.JPG）	訳	説明	modules/img_name/img_name.c:267	
+Custom image file number (e.g. IMG_1234.JPG -> IMG_5678.JPG).	画像の番号を変える（例: IMG_1234.JPG → IMG_5678.JPG）	訳	説明	modules/img_name/img_name.c:278	
+Custom image folder num. You must take a picture to apply this setting.	画像フォルダの番号を変える。反映するには1枚撮影が必要	訳	説明	modules/img_name/img_name.c:289	
+Check how fast is your camera. Card, CPU, graphics...	カメラの速さを調べる。カード、CPU、画面表示など	訳	説明	modules/bench/bench.c:31	
+CF or SD card benchmarks	CF や SD カードの速度を測る	訳	説明	modules/bench/bench.c:37	
+Check card read/write speed with a 16MB buffer. Uses a 1GB temp file.	16MB ずつカードの読み書きを測る。1GB の一時ファイルを使う	訳	説明	modules/bench/bench.c:43	
+Write speed on both CF and SD cards at the same time.	CF と SD の両方に同時に書き込む速さを測る	訳	説明	modules/bench/bench.c:50	
+Checks various buffer sizes. You don't need it for raw video benchmarks,	いろいろなバッファーの大きさで測る。RAW 動画用には不要だが、	訳	説明	modules/bench/bench.c:57	
+Experiment for finding optimal write buffer sizes.	書き込みに最適なバッファーの大きさを探す実験	訳	説明	modules/bench/bench.c:64	
+Memory or cache benchmarks	メモリーとキャッシュの速度を測る	訳	説明	modules/bench/bench.c:73	
+Check memcpy speed using different subsystems.	いろいろな方法で memcpy の速さを測る	訳	説明	modules/bench/bench.c:79	
+Check memory read/write speed using different methods.	いろいろな方法でメモリーの読み書きの速さを測る	訳	説明	modules/bench/bench.c:86	
+Detect RAM cache size by benchmarking (look for a sharp speed drop).	速さから RAM のキャッシュの大きさを調べる（急に遅くなる所）	訳	説明	modules/bench/bench.c:93	
+This checks if the speed drop is indeed caused by cache overflow.	遅くなる原因が、本当にキャッシュのあふれかどうかを確かめる	訳	説明	modules/bench/bench.c:100	
+Detect ROM cache size by benchmarking (look for a sharp speed drop).	速さから ROM のキャッシュの大きさを調べる（急に遅くなる所）	訳	説明	modules/bench/bench.c:107	
+Benchmarks for focus peaking and menu backend (for now)	今はピーキングとメニューの処理の速さを測る	訳	説明	modules/bench/bench.c:116	
+Check how fast peaking runs in PLAY mode (1000 iterations).	再生モードでのピーキングの速さを測る（1000回くり返す）	訳	説明	modules/bench/bench.c:122	
+Check speed of menu backend.	メニューの処理の速さを測る	訳	説明	modules/bench/bench.c:129	
+Tests to make sure Magic Lantern is stable and won't crash.	Magic Lantern が安定して動き、止まらないかを確かめるテスト	訳	説明	modules/selftest/selftest.c:2399	
+Tests Canon functions called by ML. SET=once, PLAY=100x.	ML が使う Canon の関数を試す。SET=1回、PLAY=100回	訳	説明	modules/selftest/selftest.c:2406	
+Tests various functions for thread safety. WIP.	いろいろな関数のスレッド安全性を試す（作りかけ）	訳	説明	modules/selftest/selftest.c:2412	
+Flood master with RPC requests and print delay. 	マスター側に RPC の要求を大量に送り、遅れを表示する	訳	説明	modules/selftest/selftest.c:2418	
+A quick test which covers basic functionality. 	基本の機能を確かめる簡単なテスト	訳	説明	modules/selftest/selftest.c:2425	
+A thorough test which randomly enables functions from menu. 	メニューの機能を無作為に ON にする、徹底的なテスト	訳	説明	modules/selftest/selftest.c:2431	
+Tests proper usage of Canon API calls in ML menu backend.	ML のメニュー処理が Canon の関数を正しく使うかを試す	訳	説明	modules/selftest/selftest.c:2437	
+Causes excessive redraws for testing the graphics backend	画面を何度も描き直して、表示の処理を試す	訳	説明	modules/selftest/selftest.c:2443	
+Stresses graphics bandwith. Run this while recording.	画面表示に大きな負担をかける。録画中に実行する	訳	説明	modules/selftest/selftest.c:2449	
+Switches INFO screens very quickly.	INFO の画面をとても速く切り替える	訳	説明	modules/selftest/selftest.c:2455	
+Tests SRM memory allocation routines.	SRM メモリーの確保の処理を試す	訳	説明	modules/selftest/selftest.c:2462	
+Allocate up to 50000 small blocks, 32K each, until memory gets full.	32K のブロックを、メモリーがなくなるまで最大 50000 個確保	訳	説明	modules/selftest/selftest.c:2468	
+Allocate and free a large block of RAM (16 MB); repeat 1000 times.	16 MB の大きなメモリーの確保と解放を 1000 回くり返す	訳	説明	modules/selftest/selftest.c:2474	
+Shift the entire display left and right with EDMAC routines.	EDMAC を使って、画面全体を左右に動かす	訳	説明	modules/selftest/selftest.c:2480	
+Writes 0xBAADBAAD to address 0 (simulating a null pointer error).	アドレス 0 に 0xBAADBAAD を書く（NULL ポインターの再現）	訳	説明	modules/selftest/selftest.c:2487	
+Causes intentionally wrong behavior to see DryOS reaction.	わざと誤った動作をさせて、DryOS の反応を見る	訳	説明	modules/selftest/selftest.c:2496	
+Creates a task which will become stuck in an infinite loop.	無限ループから抜けられないタスクを作る	訳	説明	modules/selftest/selftest.c:2503	
+Freezes main GUI task. Camera will stop reacting to buttons.	メインの GUI タスクを止める。ボタンが効かなくなる	訳	説明	modules/selftest/selftest.c:2509	
+Creates a task which will clear the interrupts and execute while(1).	割り込みを切って while(1) を実行するタスクを作る	訳	説明	modules/selftest/selftest.c:2515	
+Performs some math operations which will divide by zero.	0 で割る計算を実行する	訳	説明	modules/selftest/selftest.c:2522	
+Allocates 1MB RAM using AllocateMemory, without freeing it.	AllocateMemory で 1MB のメモリーを確保し、解放しない	訳	説明	modules/selftest/selftest.c:2528	
+Allocates 1MB RAM from any source, without freeing it.	10MB のメモリーを確保し、解放しない	訳	説明	modules/selftest/selftest.c:2535	元の英語の説明は 1MB だが、コードは 10MB を確保する (modules/selftest/selftest.c:2389)
+Dummy variables with various edit ranges.	いろいろな範囲の値を変えるための、試験用の項目	訳	説明	modules/selftest/selftest.c:2556	
+Advanced intervalometer ramping options.	インターバル撮影の設定を、時間とともに変える	訳	説明	modules/adv_int/adv_int.c:757	
+Enable advanced intervalometer ramping	インターバル撮影の連続変化を有効にする	訳	説明	modules/adv_int/adv_int.c:764	
+Set keyframes by global time (time of day)	キーフレームを時刻（時計の時間）で指定する	訳	説明	modules/adv_int/adv_int.c:770	
+Loops keyframe sequence after x frames	指定したコマ数のあと、キーフレームを最初からくり返す	訳	説明	modules/adv_int/adv_int.c:779	
+Use this module with an external intervalometer	外部のインターバルタイマーと一緒に使う	訳	説明	modules/adv_int/adv_int.c:786	
+Lists all keyframes	すべてのキーフレームを一覧で表示する	訳	説明	modules/adv_int/adv_int.c:792	
+Save current keyframes to file.	今のキーフレームをファイルに保存する	訳	説明	modules/adv_int/adv_int.c:800	
+Clears all keyframes.	すべてのキーフレームを消す	訳	説明	modules/adv_int/adv_int.c:806	
+Create a new keyframe from the current camera settings	今のカメラの設定からキーフレームを作る	訳	説明	modules/adv_int/adv_int.c:814 modules/adv_int/adv_int.c:820	
+The frame at which to apply this keyframe	このキーフレームを使うコマの番号	訳	説明	modules/adv_int/adv_int.c:829	
+Include current Shutter in Keyframe	今のシャッター速度をキーフレームに入れる	訳	説明	modules/adv_int/adv_int.c:840 modules/adv_int/adv_int.c:848	
+Include current Aperture in Keyframe	今の絞りをキーフレームに入れる	訳	説明	modules/adv_int/adv_int.c:869 modules/adv_int/adv_int.c:877	
+Include current ISO in Keyframe	今の ISO感度をキーフレームに入れる	訳	説明	modules/adv_int/adv_int.c:898 modules/adv_int/adv_int.c:906	
+The focus offset in steps	ピントを動かす量（ステップ数）	訳	説明	modules/adv_int/adv_int.c:924	
+Changes the interval between shots	撮影と撮影の間隔を変える	訳	説明	modules/adv_int/adv_int.c:934	
+Changes duration of the bulb timer	バルブタイマーの時間を変える	訳	説明	modules/adv_int/adv_int.c:944	
+Changes the Kelvin white balance	ホワイトバランスの色温度を変える	訳	説明	modules/adv_int/adv_int.c:951	
+Choose the available shutter speed range:	使えるシャッター速度の範囲を選ぶ:	訳	説明	modules/crop_rec/crop_rec.c:1517	
+Desired vertical resolution (only for presets with higher resolution).	目標の縦の解像度（解像度を上げるプリセットだけ）	訳	説明	modules/crop_rec/crop_rec.c:1527	
+ADTG 0x8178, 0x8196, 0x82F8		要確認	説明	modules/crop_rec/crop_rec.c:1536	レジスター番号の並び。訳すものが無く、このままでよいか確認
+ADTG 0x8179, 0x8197, 0x82F9		要確認	説明	modules/crop_rec/crop_rec.c:1546	レジスター番号の並び。訳すものが無く、このままでよいか確認
+Start scanline (very rough). Use for vertical positioning.	読み取りを始める走査線（大まか）。縦の位置合わせに使う	訳	説明	modules/crop_rec/crop_rec.c:1573	
+End scanline (very rough). Increase if white bar at bottom.	読み取りを終える走査線（大まか）。下に白い帯が出たら増やす	訳	説明	modules/crop_rec/crop_rec.c:1581	
+Horizontal position / binning.	横の位置とビニング（画素のまとめ方）	訳	説明	modules/crop_rec/crop_rec.c:1590	
+Useful for finding image buffers.	画像バッファーを探すのに便利	訳	説明	modules/dev_tools/edmac/edmac.c:746	
+Useful to find which channels can be used in LiveView.\n	ライブビューで使えるチャンネルを調べるのに便利\n	訳	説明	modules/dev_tools/edmac/edmac.c:761	
+Sample EDMAC activity on all channels and save a log file.	全チャンネルの EDMAC の動きを調べて、ログに保存する	訳	説明	modules/dev_tools/edmac/edmac.c:766	
+Start logging EDMAC activity.	EDMAC の動作の記録を始める	訳	説明	modules/dev_tools/edmac/edmac.c:773	
+Sampling interval (how often EDMAC channels are polled).	調べる間隔（EDMAC チャンネルを確認する頻度）	訳	説明	modules/dev_tools/edmac/edmac.c:784	
+Tests to confirm our hypothesis on how EDMAC works.	EDMAC の動きについての仮説を確かめるテスト	訳	説明	modules/dev_tools/edmac/edmac.c:794	
+Press SET to load/run this script.	SET でこのスクリプトを読み込む/実行する	訳	説明・警告(動的)	modules/lua/lua.c:1089 modules/lua/lua.c:891	
+Load this script in the text editor (EDITOR.LUA).	このスクリプトをテキストエディター（EDITOR.LUA）で開く	訳	説明	modules/lua/lua.c:1096	
+Select whether this script will be loaded at camera startup.	カメラの起動時に、このスクリプトを読み込むかを選ぶ	訳	説明	modules/lua/lua.c:1102	
+Show/hide script console.	スクリプトのコンソールを表示する/隠す	訳	説明	modules/lua/lua.c:1128	
+Press SET for detailed info.	SET でくわしい情報を表示	訳	説明2	src/mem.c:1639	
+The screenshot will contain BMP and YUV overlays.	BMP と YUV の両方の表示を保存する	訳	説明2	src/debug.c:952	
+Do not load ML if you start the camera with SET pressed (default)\nLoad ML only if SET is pressed at startup (optional)	SET を押しながら起動すると ML を読み込まない（標準）\nSET を押しながら起動したときだけ ML を読み込む	訳	説明2	src/config.c:888	
+ \n \n \n \n \nBoost on WB: increase saturation when you are adjusting WB.	 \n \n \n \n \nWB調整時に強調: WB の調整中だけ色を濃くする	訳	説明2	src/tweaks.c:3485	
+Tip: if it gets really dark, also enable FPS override.	ヒント: とても暗いときは FPS 変更も使う	訳	説明2	src/tweaks.c:3518	
+For LiveView preview only. Does not affect recording.\nSwap U-V: reverses red and blue components\nExtreme Chroma: highly saturated image showing WB direction\n	ライブビューの表示だけ。記録には影響しない\nU-V 入れ替え: 赤と青の成分を入れ替える\n色を極端に濃く: 色を強調して WB のずれの方向を見せる\n	訳	説明2	src/tweaks.c:3698	
+Read-only.	表示だけ	訳	説明2	src/lens.c:2223 src/lens.c:2247 src/lens.c:2253 src/lens.c:2259	
+Read-only. Zoom lenses are only updated in LiveView.	表示だけ。ズームレンズは LV のときだけ更新	訳	説明2	src/lens.c:2229	
+Read-only. Lenses from different manufacturers may have the same ID.	表示だけ。別のメーカーのレンズと ID が同じことがある	訳	説明2	src/lens.c:2235	
+Read-only. Should match exiftool TEST.CR2 -LensSerialNumber .	表示だけ。exiftool TEST.CR2 -LensSerialNumber と同じはず	訳	説明2	src/lens.c:2241	
+=> adjust ISO, shutter speed and aperture without large jumps.	→ ISO、シャッター速度、絞りを急な変化なしで変えられる	訳	説明2	src/movtweaks.c:1060	
+Tip: it prevents you from changing it by mistake.	ヒント: うっかり変えるのを防ぐ	訳	説明2	src/movtweaks.c:1141	
+Useful for long exposures, manual lenses, manual video ctl.	長時間露光、MF レンズ、動画のマニュアル露出に便利	訳	説明2	src/movtweaks.c:1173	
+Tip: press MENU to interrupt the stacking sequence.	ヒント: 途中でやめるには MENU を押す	訳	説明2	src/focus.c:1177	
+On some lenses, this may be reversed.	レンズによっては前後が逆になることがある	訳	説明2	src/focus.c:1185 src/focus.c:1193	
+Default value: 19 for APS-C and 29 for full-frame cameras.	初期値: APS-C は 19、フルサイズは 29	訳	説明2	src/focus.c:1303	
+Simple: only consider defocus blur, ignoring diffraction effects.\nDiffraction-aware: consider both defocus and diffraction blur.\n	簡易: ピントのボケだけを考え、回折の影響は無視する\n回折も考慮: ピントのボケと回折のボケの両方を考える\n	訳	説明2	src/focus.c:1311	
+Tip: in photo mode, it makes LiveView usable in darkness.	ヒント: 静止画モードでは、暗い所でも LV が見えるようになる	訳	説明2	src/fps-engio.c:1548	
+Low light: at low FPS, use 1/FPS (360 deg) shutter speeds.\nExact FPS: for 24.000 instead of 23.976 and similar.\nLow Jello, 180d: for 1/2fps shutter speed (1/20 at 10fps).\nHiJello, FastTv: jello effects and fast shutters (2-5 fps).\n	暗い場所: 低い FPS で、1/FPS（360度）のシャッター速度を使う\n正確な FPS: 23.976 でなく 24.000 にする、など\nゆがみ少、180度: シャッター速度は FPS の半分（10fps で 1/20）\nゆがみ大、高速Tv: ゆがみの効果と高速シャッター（2～5fps）\n	訳	説明2	src/fps-engio.c:1584	
+You can fine-tune this, but don't expect miracles.	細かく調整できますが、大きな効果は期待しないでください	訳	説明2	src/fps-engio.c:1602	
+This works by lowering ISO => you may get pink highlights.	ISO を下げて調整するので、明るい部分がピンクになることがある	訳	説明2	src/fps-engio.c:1653	
+To start ramping, press INFO or just start recording.	INFO を押すか、録画を始めると変化が始まる	訳	説明2	src/fps-engio.c:1687	
+Expo bracket. M: changes shutter. Others: changes AEcomp.\nFlash bracket: change flash exposure compensation.\nDOF bracket: keep exposure constant, change Av/Tv ratio.	露出: M ではシャッター速度、ほかのモードでは露出補正を変える\nストロボ: 調光補正を変える\n被写界深度: 露出を変えずに、絞りとシャッター速度の比を変える	訳	説明2	src/shoot.c:3367	
+Take darker images.\nTake dark, bright, even darker, even brigther images, in that order\nTake brighter images.\n	暗い画像を撮る\n暗い、明るい、もっと暗い、もっと明るい、の順に撮る\n明るい画像を撮る\n	訳	説明2	src/shoot.c:3400	
+Only used if you start bracketing by pressing the shutter.	シャッターボタンでブラケットを始めたときだけ有効	訳	説明2	src/shoot.c:3410	
+ \nFull: try ISO bracket first. If out of range, use main var.\nHalf: Bracket with both ISO (50%) and main variable (50%).\n	 \nすべて: 先に ISO でずらし、範囲を超えたら主な項目を使う\n半分: ISO（50%）と主な項目（50%）の両方でずらす\n	訳	説明2	src/shoot.c:3419	
+When you exit ML menu, or at camera startup.\nOn half-shutter press.\nAfter you take the first picture.	ML メニューを閉じたとき、またはカメラの起動時\nシャッターを半押ししたとき\n最初の1枚を撮影したあと	訳	説明2	src/shoot.c:3456	
+To trigger, hold shutter pressed halfway for 1 second.	始めるには、シャッターを1秒間半押しする	訳	説明2	src/shoot.c:3493	
+EXP: reacts to exposure changes (large movements).\nDIF: detects smaller movements that do not change exposure.\nSTDY: take pic if there's little or no motion (cam steady).	EXP: 露出の変化に反応する（大きな動き）\nDIF: 露出が変わらない小さな動きも検知する\nSTDY: 動きがほとんどないときに撮影する（カメラが安定）	訳	説明2	src/shoot.c:3568	
+Always ON: just the Canon mode, press shutter twice.\nSelf-Timer: MLU setting will be linked to Canon self-timer.\nHandheld: trick to reduce camera shake. Press shutter once.	常に ON: Canon の機能と同じ。シャッターを2回押す\nセルフタイマー: Canon のセルフタイマーと連動させる\n手持ち: ブレを減らす工夫。シャッターは1回押すだけ	訳	説明2	src/shoot.c:3636	
+For intervalometer, motion detect, trap focus, audio remote.	インターバル、動体検知、トラップフォーカス、音でレリーズ用	訳	説明2	src/shoot.c:3769	
+Be careful, won't take pics if it can't autofocus.	注意: ピントが合わないと撮影されません	訳	説明2	src/shoot.c:3778	
+This feature only works as long as you don't trigger autofocus.	オートフォーカスが動かない設定のときだけ使える	訳	説明2	src/shoot.c:3896	
+Advanced: WBShift, RGB multipliers, Push-button WB...	詳細: WB 補正、RGB 係数、プッシュ WB など	訳	説明2	src/shoot.c:3949	
+Advanced: digital ISO tweaks, HTP, ISO 50, ISO 800.000...	詳細: デジタル ISO の調整、高輝度側・階調優先、ISO 50 など	訳	説明2	src/shoot.c:4034	
+It may change the way you use M mode. Maybe I'm just crazy.	M モードの使い方が変わるかも。変な考えかもしれませんが	訳	説明2	src/shoot.c:4155	
+Tip: set this to -1 for a nice vignette effect.	ヒント: -1 にすると、周辺が暗くなる効果が出る	訳	説明2	src/lv-img-engio.c:925	
+Other ML features may use the options below (e.g. intervalometer in LV).	ほかの ML 機能も下の設定を使うことがある（LV でインターバルなど）	訳	説明2	src/powersave.c:595	
+LED will blink every 10s. WARNING: this limit is there for good reason!	10秒ごとにランプが点滅。警告: この制限には理由があります！	訳	説明2	src/powersave.c:647	
+(in EVs above the noise floor)	（ノイズの下限から何 EV 上か）	訳	説明2	src/zebra.c:2762	
+Strong edges: looks for edges, works best in low light.\nBalanced: tries to cover both strong edges and fine details.\nFine details: looks for microcontrast. Needs lots of light.\n	はっきりした輪郭: 輪郭を探す。暗い場所に向く\nバランス: はっきりした輪郭と細かい部分の両方を見る\n細かい部分: 小さな明暗の差を探す。十分な明るさが必要\n	訳	説明2	src/zebra.c:2792	
+Percentage of overall brightness level.\n8 bit RGB level.\nHTML like color codes.\nNegative value from clipping, in EV (RAW).\nRGB color in Percentage.\n	全体の明るさのパーセント\n8ビットの RGB 値\nHTML のような色コード\n白飛びから何 EV 下か（RAW）\nRGB の色のパーセント\n	訳	説明2	src/zebra.c:2965	
+If RAW data is not available, it will fall back to YUV-based.	RAW データが使えないときは YUV を使う	訳	説明2	src/zebra.c:3034	
+ \nDisplay the dynamic range at current ISO, from noise stdev.\nShow how many stops you can push the exposure to the right.\n	 \n今の ISO でのダイナミックレンジを、ノイズから計算して表示\n露出をあと何段明るくできるかを表示\n	訳	説明2	src/zebra.c:3044	
+Numbers represent the percentage of pixels clipped.	数字は飽和した画素の割合（％）	訳	説明2	src/zebra.c:3062	
+Also saves the list to ML/LOGS/BFNT.TXT	一覧を ML/LOGS/BFNT.TXT にも保存する	訳	説明2	platform/5D2.212/bfnt_test.c:517	
+Press LiveView to start recording.	ライブビューボタンで録画を始める	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4024	
+14-bit: native uncompressed format used in Canon firmware.\n12-bit: uncompressed, 2 LSB trimmed (nearly lossless on current sensor).\n10-bit: uncompressed, 4 LSB trimmed (small loss of detail in shadows).\n14-bit compressed with Canon's Lossless JPEG. Recommended ISO < 100.\nSignal divided by 4 before compression. Recommended ISO 100-1600.\nSignal divided by 8/16/32/64 before compression, depending on ISO.\n	14ビット: Canon の元の形式。圧縮なし\n12ビット: 圧縮なし、下位2ビットを省く（ほぼ劣化なし）\n10ビット: 圧縮なし、下位4ビットを省く（暗部が少し劣化）\n14ビットを Canon のロスレス JPEG で圧縮。ISO 100 未満向け\n信号を 1/4 にしてから圧縮。ISO 100～1600 におすすめ\nISO に応じて、信号を 1/8～1/64 にしてから圧縮\n	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4055	
+Auto: ML chooses what's best for each video mode\nPlain old LiveView (color and real-time). Framing is not always correct.\nSlow (not real-time) and low-resolution, but has correct framing.\nFreeze LiveView for more speed; uses 'Framing' preview if Global Draw ON.\n	オート: 動画モードごとに ML が適したものを選ぶ\n普通のライブビュー（カラー）。構図がずれることがある\n遅くて粗いが、構図は正しい\nLV を止めて速くする。ML の画面表示が ON なら構図優先を使う\n	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4068	
+Press REC twice: 1 - to start pre-recording, 2 - for normal recording.	録画ボタンを2回押す: 1回目でプリ記録、2回目で通常の録画	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4080	
+Disabled (press REC as usual).\nPress half-shutter to start/pause recording within the current clip.\nPress and hold the shutter halfway to record (e.g. for short events).\nHalf-shutter to save only the pre-recorded frames (at least 1 frame).\n	使わない（ふつうに録画ボタンを押す）\n半押しで、今の動画の録画を開始/一時停止する\n半押ししている間だけ録画する（短い場面など）\n半押しで、プリ記録したコマだけを保存する（最低1コマ）\n	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4088	
+Can increase write speed.	書き込みが速くなることがある	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4098	
+Use arrow keys (joystick) to move the window.	矢印ボタン（スティック）で範囲を動かす	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4105	
+For best performance, record H.264 on SD and RAW on CF.	速く書き込むには、H.264 を SD、RAW を CF に記録する	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4114	
+Some cards seem to get a bit faster after this.	こうすると少し速くなるカードがある	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4123	
+Side effect: will show BUSY on the screen and might affect other functions.	副作用: 画面に BUSY と出て、ほかの機能に影響することがある	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4131	
+If green (RD) is always above red (WR), it's safe to use single-buffering.	緑 (RD) がいつも赤 (WR) より上なら、バッファー1つでも安全	訳	説明2	modules/raw_video/mlv_lite/mlv_lite.c:4161	
+Always ON: when you take a pic, or continuously in LiveView\nAuto Snap: after u take a pic,trigger another pic if needed\nPress SET: meter for ETTR when you press SET (LiveView)\nHalfS DblClick: meter for ETTR when pressing halfshutter 2x\n	常に ON: 撮影したとき、またはライブビュー中はずっと\n自動で再撮影: 撮影後、必要ならもう1枚撮る\nSET を押す: SET を押したときに測光する（ライブビュー）\n半押し2回: シャッター半押しを2回したときに測光する\n	訳	説明2	modules/ettr/ettr.c:1632	
+Use this to allow spec(ta)cular highlights to be clipped.	光の反射などの、小さな白飛びを許すときに使う	訳	説明2	modules/ettr/ettr.c:1664	
+noisier than selected SNR => will clip more highlights.	それ以上は暗くしない → 明るい部分の白飛びが増える	訳	説明2	modules/ettr/ettr.c:1681 modules/ettr/ettr.c:1691	
+in mids & shadows. It will disable dual ISO if not needed.	設定を ETTR が変える。必要がなければデュアル ISO を切る	訳	説明2	modules/ettr/ettr.c:1706	
+(what exactly is considered highlight, midtone and shadow).	（明部、中間部、暗部とみなした場所がわかる）	訳	説明2	modules/ettr/ettr.c:1713	
+With some clever post, you get less shadow noise (more DR).	専用の後処理で、暗部のノイズが減る（DR が広がる）	訳	説明2	modules/dual_iso/dual_iso.c:956	
+Can be absolute or relative to primary ISO from Canon menu.	値で指定するか、Canon メニューの ISO感度との差で指定する	訳	説明2	modules/dual_iso/dual_iso.c:968	
+(upper theoretical limit, estimated from DxO measurements)	（理論上の上限。DxO の測定値からの推定）	訳	説明2	modules/dual_iso/dual_iso.c:975	
+Highlights/shadows will be half res, with aliasing/moire.	明部と暗部は解像度が半分になり、ジャギーやモアレが出る	訳	説明2	modules/dual_iso/dual_iso.c:982	
+Will not sync properly in burst mode or when taking pics quickly.	連写やすばやい撮影では、名前と画像が合わないことがある	訳	説明2	modules/dual_iso/dual_iso.c:996	
+Take a silent picture when you press the shutter halfway.\nTake pictures until memory gets full, then save to card.\nTake pictures continuously, save the last few pics to card.\nTake pictures continuously, save the images with best focus.\nDistorted pictures for funky effects.\nFull-resolution pictures (limited to long exposures).\nFull-resolution pictures (LiveView snapshots, with crop_rec).\n	シャッターを半押しすると1枚撮る\nメモリーがいっぱいになるまで撮り、カードに保存する\n撮り続けて、最後の数枚をカードに保存する\n撮り続けて、ピントがいちばん合った画像を保存する\nゆがんだ、おもしろい効果の画像を撮る\nフル解像度の画像（長時間露光だけ）\nフル解像度の画像（LV の画像を保存。crop_rec を使う）\n	訳	説明2	modules/silent/silent.c:1794	
+Scan from top to bottom as picture is taken.\nScan from bottom to top.\nScan from left to right.\nScan from right to left.\nKeep scan line in middle of frame, horizontally.\n	撮影中、上から下へ読み取る\n下から上へ読み取る\n左から右へ読み取る\n右から左へ読み取る\n読み取る線を画面の中央に水平に固定する\n	訳	説明2	modules/silent/silent.c:1815	
+Start image capture on half-shutter press (quick).\nStart image capture on half-shutter release (end trigger).\nStart image capture 2 seconds after half-shutter release.\n	半押しすると撮影を始める（速い）\n半押しを離すと撮影を始める（終了のきっかけ）\n半押しを離してから2秒後に撮影を始める\n	訳	説明2	modules/silent/silent.c:1833	
+DNG is slow, but needs no extra post-processing.\nMLV is fast, and will group all frames into a single video file.\nLossless DNG is fast and uses CR2 compression routines (experimental).\n	DNG は遅いが、余分な後処理がいらない\nMLV は速く、すべてのコマが1つの動画ファイルになる\nロスレス DNG は速く、CR2 の圧縮処理を使う（実験的）\n	訳	説明2	modules/silent/silent.c:1845	
+Before running, focus manually on a test target in LiveView.	始める前に、LV で目標に手動でピントを合わせる	訳	説明2	modules/dot_tune/dot_tune.c:667	
+Step 2: run this and leave the camera still for ~2 minutes.	手順2: これを実行し、約2分間カメラを動かさない	訳	説明2	modules/dot_tune/dot_tune.c:677	
+ \nAll lenses will be adjusted with the same amount.\nFor this zoom lens: adjust the wide end only (zoom out).\nFor this zoom lens: adjust the tele end only (zoom in).\nFor this lens (prime or zoom): adjust for the entire range.\n	 \nすべてのレンズを同じ値で調整する\nこのズームレンズ: 広角側だけを調整する\nこのズームレンズ: 望遠側だけを調整する\nこのレンズ（単焦点もズームも）: 全体を調整する\n	訳	説明2	modules/dot_tune/dot_tune.c:745	
+You have to press halfshutter for a while.	しばらく半押しを続ける必要があります	訳	説明2	modules/autoexpo/autoexpo.c:467	
+After release you previos exposure will be restored.	離すと、前の露出に戻る	訳	説明2	modules/autoexpo/autoexpo.c:481	
+Make sure that it corresponds to your extended ISO settings.	カメラの ISO感度拡張の設定と合わせてください	訳	説明2	modules/autoexpo/autoexpo.c:525	
+so all your pics look equally exposed, without flicker.	すべての画像の明るさをそろえて、ちらつきをなくす	訳	説明2	modules/deflick/deflick.c:214	
+Try 75% if you get black borders (e.g. Samyang 8mm on 5D).	黒い縁が出るときは 75% を試す（5D に Samyang 8mm など）	訳	説明2	modules/deflick/deflick.c:232	
+EV below overexposure.	露出オーバーになる点から何 EV 下か	訳	説明2	modules/deflick/deflick.c:241	
+Examples: IMG_1234.JPG -> ABCD1234.JPG, IMG_1234.JPG -> IMG_0001.JPG.	例: IMG_1234.JPG → ABCD1234.JPG、または IMG_0001.JPG	訳	説明2	modules/img_name/img_name.c:259	
+Might conflict with Dual ISO prefixes (to be tested).	デュアル ISO のファイル名変更とぶつかるかも（未確認）	訳	説明2	modules/img_name/img_name.c:268	
+You will need to restart the camera for the changes to take effect.	変更を反映するには、カメラの再起動が必要	訳	説明2	modules/img_name/img_name.c:279	
+DCIM/100CANON/IMG_1234.JPG -> DCIM/123CANON/IMG_1234.JPG	DCIM/100CANON/IMG_1234.JPG → DCIM/123CANON/IMG_1234.JPG	訳	説明2	modules/img_name/img_name.c:290	
+For raw video, you want to run it either in movie mode or in PLAY mode.	RAW 動画のためなら、動画モードか再生モードで測る	訳	説明2	modules/bench/bench.c:44	
+but if you want to optimize the video buffering algorithms, try it.	動画のバッファー処理を改良したいときに試す	訳	説明2	modules/bench/bench.c:58	
+Results saved in BENCH.LOG.	結果は BENCH.LOG に保存される	訳	説明2	modules/bench/bench.c:65	
+(memcpy, dma_memcpy, DMA unit, EDMAC unit)	（memcpy、dma_memcpy、DMA、EDMAC）	訳	説明2	modules/bench/bench.c:80	
+(cacheable, uncacheable, EDMAC, different data types...)	（キャッシュあり、なし、EDMAC、いろいろなデータ型など）	訳	説明2	modules/bench/bench.c:87	
+Tip: load the 'plot' module to get a nice graph.	ヒント: plot モジュールを読み込むと、グラフで見られる	訳	説明2	modules/bench/bench.c:94 modules/bench/bench.c:101 modules/bench/bench.c:108	
+You should have a valid image on the card.	カードに正しい画像が必要	訳	説明2	modules/bench/bench.c:123	
+This used to crash the 500D if the test was run while recording.	以前は、録画中に実行すると 500D が止まることがあった	訳	説明2	modules/selftest/selftest.c:2456	
+Fixme: this will lock up if you change the video mode during the test.	未解決: テスト中に動画モードを変えると、カメラが固まる	訳	説明2	modules/selftest/selftest.c:2481	
+ML should save a crash log about 0xBAADBAAD and should not crash.	ML が 0xBAADBAAD の記録を残し、止まらなければ正常	訳	説明2	modules/selftest/selftest.c:2488	
+You'll have to take the battery out after running most of these.	ほとんどの項目で、実行後に電池を抜く必要がある	訳	説明2	modules/selftest/selftest.c:2497	
+Low priority tasks (prio >= 0x1A) will no longer be able to run.	優先度の低いタスク（0x1A 以上）は動けなくなる	訳	説明2	modules/selftest/selftest.c:2504	
+Anything still running after that would be secondary CPUs or hardware.	そのあとも動いているものは、別の CPU かハードウェア	訳	説明2	modules/selftest/selftest.c:2516	
+After running this a few times, you'll get ERR70.	何回か実行すると ERR70 になる	訳	説明2	modules/selftest/selftest.c:2529	
+After running this a few times, you'll run out of memory.	何回か実行するとメモリーが足りなくなる	訳	説明2	modules/selftest/selftest.c:2536	
+You should clear all keyframes when switching this setting	切り替えるときは、キーフレームをすべて消してください	訳	説明2	modules/adv_int/adv_int.c:771	
+This sequence will be auto-loaded at startup.	次の起動から自動で読み込まれる	訳	説明2	modules/adv_int/adv_int.c:801	
+Note: this will not remove the saved sequence.	注意: 保存したファイルは消えない	訳	説明2	modules/adv_int/adv_int.c:807	
+* Computed time inacurate if ramping interval time	* 撮影間隔も変化させる場合、計算した時間は正確ではない	訳	説明2	modules/adv_int/adv_int.c:830	
+Original: default range used by Canon in selected video mode.\nFull range: from 1/FPS to minimum exposure time allowed by hardware.	元の範囲: 今の動画モードで Canon が使う範囲\nすべての範囲: 1/FPS から、カメラが出せる最短の露光時間まで	訳	説明2	modules/crop_rec/crop_rec.c:1518	
+Decrease if you get corrupted frames (dial the desired resolution here).	画像が乱れるときは下げる（ここで目標の解像度を設定する）	訳	説明2	modules/crop_rec/crop_rec.c:1528	
+May help pushing the resolution a little. Start with small increments.	解像度を少し上げられることがある。小さな値から試す	訳	説明2	modules/crop_rec/crop_rec.c:1537 modules/crop_rec/crop_rec.c:1547 modules/crop_rec/crop_rec.c:1556 modules/crop_rec/crop_rec.c:1565	
+Decrease if you get strange colors as you move the camera.	カメラを動かしたときに色が変になるなら減らす	訳	説明2	modules/crop_rec/crop_rec.c:1582	
+Use for horizontal centering.	横の位置合わせに使う	訳	説明2	modules/crop_rec/crop_rec.c:1591	
+Useful for figuring out how image capture/processing works.	画像の取り込みや処理のしくみを調べるのに便利	訳	説明2	modules/dev_tools/edmac/edmac.c:767	
+Press shutter halfway to choose the exact moment.	シャッター半押しで、記録する瞬間を選ぶ	訳	説明2	modules/dev_tools/edmac/edmac.c:774	
+The logging buffer size is fixed at 2048 samples.	記録用バッファーの大きさは 2048 回分で固定	訳	説明2	modules/dev_tools/edmac/edmac.c:785	
+Should be executed on both camera and QEMU.	カメラと QEMU の両方で実行してください	訳	説明2	modules/dev_tools/edmac/edmac.c:795	
+%s.	%s.	そのまま	説明(動的)・警告(動的)	src/module.c:1493 src/module.c:1523 src/patch.c:299 src/patch.c:311	書式指定つき
+You should never see this	この表示は出ないはずです	訳	説明(動的)	src/module.c:1533	
+%s%s	%s%s	そのまま	説明(動的)・値(動的)・短い値(動的)	src/module.c:1577 src/shoot.c:1935 src/shoot.c:2905 src/histogram.c:396 src/zebra.c:2136	書式指定つき
+.	.	そのまま	説明(動的)	src/module.c:1577	実行時につなぐ部品
+GREEN=shoot, CYAN=srm, BLUE=maybe free, RED=maybe used.	緑=shoot、水色=srm、青=たぶん空き、赤=たぶん使用中	訳	説明(動的)	src/mem.c:1458	
+Free & used memory from %s. %d blocks allocated.	%s の空きと使用量。%d ブロック確保中。	訳	説明(動的)	src/mem.c:1481	書式指定つき
+Memory used from %s. %d blocks allocated.	%s の使用量。%d ブロック確保中。	訳	説明(動的)	src/mem.c:1487	書式指定つき
+Back to 'beginner' mode.	かんたんな表示に戻す	訳	説明(動的)	src/menu.c:7150	
+Advanced options for experts. Use with care.	くわしい人向けの詳細設定。注意して使う	訳	説明(動的)	src/menu.c:7150	
+Only the current preset: %s	今のプリセットだけ: %s	訳	説明(動的)	src/config.c:537	書式指定つき
+Config preset is selected by startup mode (on the mode dial).	起動時のモードダイヤルの位置でプリセットを選ぶ	訳	説明(動的)	src/config.c:709	
+Camera was started in %s; restart to load the config for %s.	%s で起動中。再起動すると %s の設定を読み込む	訳	説明(動的)	src/config.c:719	書式指定つき
+Restart to load the config for %s mode.	再起動すると %s モードの設定を読み込む	訳	説明(動的)	src/config.c:723	書式指定つき
+At startup, press&hold MENU/PLAY/INFO to select the cfg preset.	起動時に MENU/PLAY/INFO を押し続けてプリセットを選ぶ	訳	説明(動的)	src/config.c:729	
+The new config preset will be used after you restart your camera.	新しいプリセットはカメラの再起動後に使われる	訳	説明(動的)	src/config.c:735	
++	+	そのまま	説明(動的)・値(動的)・右側の表示(動的)	src/focus.c:562 src/fps-engio.c:1281 src/hdr.c:387 src/lv-img-engio.c:97 src/lv-img-engio.c:134 src/bitrate.c:274 modules/dot_tune/dot_tune.c:610 modules/autoexpo/autoexpo.c:334 modules/autoexpo/autoexpo.c:412 modules/autoexpo/autoexpo.c:429 src/shoot.c:1576 modules/adv_int/adv_int.c:531 modules/autoexpo/autoexpo.c:441	実行時につなぐ部品
+-	-	そのまま	説明(動的)・警告(動的)・値(動的)・右側の表示(動的)	src/focus.c:562 src/fps-engio.c:1079 src/hdr.c:387 src/lv-img-engio.c:97 modules/autoexpo/autoexpo.c:322 modules/autoexpo/autoexpo.c:328 modules/autoexpo/autoexpo.c:334 modules/autoexpo/autoexpo.c:412 modules/autoexpo/autoexpo.c:429 modules/autoexpo/autoexpo.c:440 src/fps-engio.c:1089 modules/dev_tools/edmac/edmac.c:727 src/shoot.c:1561 src/shoot.c:1576 src/shoot.c:1741 src/shoot.c:1800 src/shoot.c:3083 modules/raw_video/mlv_lite/mlv_lite.c:1061 modules/raw_video/mlv_lite/mlv_lite.c:1103 modules/adv_int/adv_int.c:463 modules/adv_int/adv_int.c:487 modules/adv_int/adv_int.c:523 modules/adv_int/adv_int.c:531 modules/raw_video/mlv_lite/mlv_lite.c:1086 modules/autoexpo/autoexpo.c:441	実行時につなぐ部品
+NONE	なし	訳	説明(動的)・右側の表示(動的)	src/patch.c:311 src/patch.c:312	実行時につなぐ部品
+%dx%d (%s).	%dx%d (%s).	そのまま	説明(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1072	書式指定つき
+%dx%d. Stretch by %s%d.%02dx to get %dx%d (%s) in post.	%dx%d。後処理で %s%d.%02dx に伸ばすと %dx%d (%s) になる	訳	説明(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1086	書式指定つき
+%d is not possible in current video mode (max %d).	%d は今の動画モードでは使えません（最大 %d）。	訳	説明(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1115	書式指定つき
+ Fine-tune with LEFT/RIGHT or top scrollwheel.	 左右ボタンか上のダイヤルで微調整できます。	訳	説明(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1130	
+Could not get %s. Max vertical resolution: %d.	%s にできません。縦の解像度の最大: %d。	訳	説明(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1188	書式指定つき
+Press the shortcut key to optimize the exposure (ETTR).	ショートカットボタンを押すと、露出を最適にする（ETTR）	訳	説明(動的)	modules/ettr/ettr.c:1520	
+In LiveView, just wait for exposure to settle, then shoot.	ライブビューで露出が落ち着くのを待ってから撮影する	訳	説明(動的)	modules/ettr/ettr.c:1524	
+Take a test picture (underexposed). Next pic will be ETTR.	暗めに試し撮りをすると、次の1枚が ETTR になる	訳	説明(動的)	modules/ettr/ettr.c:1525	
+Press shutter once. ML will take a pic and retry if needed.	シャッターを1回押す。必要なら ML が撮り直す	訳	説明(動的)	modules/ettr/ettr.c:1529	
+File format: 14-bit MLV, group frames in a single file.	ファイル形式: 14ビット MLV。全コマを1つのファイルに	訳	説明(動的)	modules/silent/silent.c:152	
+File format: 14-bit uncompressed DNG, individual files.	ファイル形式: 14ビット 非圧縮 DNG。1コマ1ファイル	訳	説明(動的)	modules/silent/silent.c:157	
+File format: 14-bit lossless DNG, individual files.	ファイル形式: 14ビット ロスレス DNG。1コマ1ファイル	訳	説明(動的)	modules/silent/silent.c:162	
+%s \x81%d.%d   %d ISO   %s%d.%d EC	%s \x81%d.%d   %d ISO   %s%d.%d EC	そのまま	説明(動的)	modules/autoexpo/autoexpo.c:441	書式指定つき
+This module will no longer be loaded at next reboot.	次の起動からこのモジュールを読み込みません。	訳	警告(動的)	src/module.c:1484	
+%s. Press %s for more info.	%s。くわしくは %s を押す。	訳	警告(動的)	src/module.c:1497 src/module.c:1519	書式指定つき
+Pict.Style	ピクスタ	訳	警告(動的)	src/module.c:1497 src/module.c:1519	実行時につなぐ部品
+This module will be loaded at next reboot.	次の起動でこのモジュールを読み込みます。	訳	警告(動的)	src/module.c:1510	
+ML uses too much memory!!	ML のメモリー使用量が多すぎます！	訳	警告(動的)	src/mem.c:1437	
+Trying to guess how much RAM we have...	RAM の量を推測しています...	訳	警告(動的)	src/mem.c:1456	
+Max region: %s.	最大の連続領域: %s。	訳	警告(動的)	src/mem.c:1493	書式指定つき
+This allocator does not implement get_max_region.	このメモリー管理は get_max_region に未対応です。	訳	警告(動的)	src/mem.c:1498	
+Would be nice to have at least %s free here.	ここに %s 以上の空きがあると安心です。	訳	警告(動的)	src/mem.c:1503	書式指定つき
+Memcheck overhead: %d.%d%%.	メモリー検査の負担: %d.%d%%。	訳	警告(動的)	src/mem.c:1620	書式指定つき
+%s %s disabled.		要確認	警告(動的)	src/menu.c:2401	「（親の項目名） is/are disabled.」と組み立てる。is/are を消せないので、日本語にするならコードの直しが要る／書式指定つき
+are		要確認	警告(動的)	src/menu.c:2401	上の文の部品。日本語では要らない／実行時につなぐ部品
+is		要確認	警告(動的)	src/menu.c:2401	上の文の部品。日本語では要らない／実行時につなぐ部品
+Press INFO (outside ML menu) to turn Canon displays off.	Canon の表示を消すには、ML メニューの外で INFO を押します。	訳	警告(動的)	src/menu.c:2409 src/zebra.c:2058	
+GlobalDraw is disabled, check your settings.	ML の画面表示が使えません。設定を確認してください。	訳	警告(動的)	src/menu.c:2409	
+GlobalDraw is OFF.	ML の画面表示が OFF です。	訳	警告(動的)	src/menu.c:2409	
+This feature only works in movie mode.	この機能は動画モードでだけ使えます。	訳	警告(動的)	src/menu.c:2411	
+This feature only works in photo mode.	この機能は静止画モードでだけ使えます。	訳	警告(動的)	src/menu.c:2413	
+This feature only works in LiveView.	この機能はライブビューでだけ使えます。	訳	警告(動的)	src/menu.c:2415	
+This feature does not work in LiveView.	この機能はライブビューでは使えません。	訳	警告(動的)	src/menu.c:2417	
+This feature requires autofocus enabled.	この機能を使うには、オートフォーカスを ON にしてください。	訳	警告(動的)	src/menu.c:2419	
+This feature requires manual focus.	この機能を使うには、MF にしてください。	訳	警告(動的)	src/menu.c:2421 src/menu.c:2433	
+Set AF to Half-Shutter from Canon menu (CFn / custom ctrl), or use MF.	カスタム機能で AF を半押しに割り当てるか、MF にします。	訳	警告(動的)	src/menu.c:2423	
+ExpSim is OFF.	露出シミュレーションが OFF です。	訳	警告(動的)	src/menu.c:2429	
+Display Gain is active.	LV 表示ゲインが ON です。	訳	警告(動的)	src/menu.c:2429	
+This feature requires a chipped (electronic) lens.	この機能には、電子接点つきのレンズが必要です。	訳	警告(動的)	src/menu.c:2435	
+This feature requires Manual (M) mode.	この機能は M モードでだけ使えます。	訳	警告(動的)	src/menu.c:2437	
+This feature requires manual ISO.	この機能を使うには、ISO感度をオート以外にしてください。	訳	警告(動的)	src/menu.c:2439	
+Sound recording was disabled by FPS override.	FPS 変更のため、録音が無効になっています。	訳	警告(動的)	src/menu.c:2442	
+Sound recording is disabled. Enable it from Canon menu.	録音が OFF です。Canon のメニューで ON にしてください。	訳	警告(動的)	src/menu.c:2443	
+Disable sound recording from Canon menu!	Canon のメニューで録音を「しない」にしてください！	訳	警告(動的)	src/menu.c:2446	
+This feature requires %s AF enabled.	この機能を使うには、%s AF を ON にしてください。	訳	警告(動的)	src/menu.c:2448	書式指定つき
+movie servo	動画サーボ	訳	警告(動的)	src/menu.c:2448 src/menu.c:2450	実行時につなぐ部品
+continuous	コンティニュアス	訳	警告(動的)	src/menu.c:2448 src/menu.c:2450	実行時につなぐ部品
+This feature requires %s AF disabled.	この機能を使うには、%s AF を OFF にしてください。	訳	警告(動的)	src/menu.c:2450	書式指定つき
+This feature works best with GlobalDraw enabled.	ML の画面表示を ON にして使うのがおすすめです。	訳	警告(動的)	src/menu.c:2458	
+This feature works best in movie mode.	この機能は動画モードで使うのがおすすめです。	訳	警告(動的)	src/menu.c:2460	
+This feature works best in photo mode.	この機能は静止画モードで使うのがおすすめです。	訳	警告(動的)	src/menu.c:2462	
+This feature works best in LiveView.	この機能はライブビューで使うのがおすすめです。	訳	警告(動的)	src/menu.c:2464	
+This feature works best outside LiveView.	この機能はライブビュー以外で使うのがおすすめです。	訳	警告(動的)	src/menu.c:2466	
+This feature works best with autofocus enabled.	オートフォーカスを ON にして使うのがおすすめです。	訳	警告(動的)	src/menu.c:2468	
+This feature works best with manual focus.	MF で使うのがおすすめです。	訳	警告(動的)	src/menu.c:2470	
+Set AF to Half-Shutter from Canon menu (CFn / custom ctrl).	カスタム機能で AF をシャッター半押しに割り当ててください。	訳	警告(動的)	src/menu.c:2472	
+This feature works best in Manual (M) mode.	この機能は M モードで使うのがおすすめです。	訳	警告(動的)	src/menu.c:2484	
+This feature works best with manual ISO.	ISO感度をオート以外にして使うのがおすすめです。	訳	警告(動的)	src/menu.c:2486	
+Lets break Guiness World Records (rated lifespan %d).	世界記録をめざしましょう（設計寿命 %d 回）。	訳	警告(動的)	src/debug.c:707	書式指定つき
+Lifespans are for wimps (rated lifespan %d).	寿命なんて気にしない（設計寿命 %d 回）。	訳	警告(動的)	src/debug.c:711	書式指定つき
+I hope I get to rated lifespan (rated lifespan %d).	設計寿命まで持ちますように（設計寿命 %d 回）。	訳	警告(動的)	src/debug.c:715	書式指定つき
+You may get around %d.	%d 回くらいは使えそうです。	訳	警告(動的)	src/debug.c:719	書式指定つき
+Restart your camera to complete the process.	カメラを再起動すると完了します。	訳	警告(動的)	src/config.c:534	
+Usable in complete darkness; try with FPS Override or Bulb Timer.	真っ暗でも使えます。FPS 変更やバルブタイマーもお試しを。	訳	警告(動的)	src/tweaks.c:205	
+Expo Override is active, LiveView exposure may be incorrect.	露出の直接制御が ON です。LV の露出が正しくないことがあります。	訳	警告(動的)	src/tweaks.c:209	
+LiveView exposure may be incorrect. Enable expo override to fix it.	LV の露出が正しくないことがあります。露出の直接制御で直せます。	訳	警告(動的)	src/tweaks.c:214	
+, 	, 	そのまま	警告(動的)・右側の表示(動的)	src/tweaks.c:1990 src/patch.c:433 src/patch.c:434	実行時につなぐ部品
+Focus peaking with grayscale preview is enabled.	白黒表示のピーキングが ON です。	訳	警告(動的)	src/tweaks.c:2579	
+Does not work on external monitors.	外部モニターでは使えません。	訳	警告(動的)	src/tweaks.c:2595 src/tweaks.c:2604	
+Too much for this lil' cam... both defishing and anamorphic	魚眼補正とアナモルフィックの同時使用は、負担が大きすぎます。	訳	警告(動的)	src/tweaks.c:2886	
+Temporarily disabled (auto exposure on zoom).	一時的に無効（拡大時の自動露出）。	訳	警告(動的)	src/movtweaks.c:626	
+Temporarily disabled (display gain active).	一時的に無効（表示ゲインが ON）。	訳	警告(動的)	src/movtweaks.c:626	
+Temporarily disabled.	一時的に無効。	訳	警告(動的)	src/movtweaks.c:626	
+Focus stacking not configured.	フォーカスブラケットが設定されていません。	訳	警告(動的)	src/focus.c:640	
+Trap focus outside LiveView requires a chipped lens	LV 以外でのトラップフォーカスには、電子接点つきレンズが必要	訳	警告(動的)	src/focus.c:1061	
+Assign AF button to half-shutter from CFn!	カスタム機能で、AF をシャッター半押しに割り当ててください！	訳	警告(動的)	src/focus.c:1063	
+Sound recording must be disabled from Canon menu.	Canon のメニューで録音を「しない」にしてください。	訳	警告(動的)	src/fps-engio.c:954	
+FPS value is computed from photo shutter speed.	FPS は静止画のシャッター速度から計算されます。	訳	警告(動的)	src/fps-engio.c:1015	
+Rolling shutter: %s%d.%d ms (%d%%) at %dx%d.	ローリングシャッター: %s%d.%d ms (%d%%)、%dx%d	訳	警告(動的)	src/fps-engio.c:1089	書式指定つき
+Start recording to find out the vertical resolution.	縦の解像度を調べるには、録画を始めてください。	訳	警告(動的)	src/fps-engio.c:1097	
+Internal error - please report to ML devs.	内部エラーです。ML の開発者に報告してください。	訳	警告(動的)	src/fps-engio.c:1290	
+FPS ramping disabled.	FPS の連続変化が無効です。	訳	警告(動的)	src/fps-engio.c:1531	
+You need to disable gradual exposure.	なめらか露出を無効にする必要があります。	訳	警告(動的)	src/fps-engio.c:1536	
+Timelapse: %dh%02dm, %d shots, %d fps => %02dm%02ds.	タイムラプス: %d時間%02d分、%d枚、%d fps → %02d分%02d秒	訳	警告(動的)	src/shoot.c:455	書式指定つき
+Check auto power off setting (currently %ds).	オートパワーオフの設定を確認してください（今は %d秒）。	訳	警告(動的)	src/shoot.c:477 src/shoot.c:487 src/shoot.c:531	書式指定つき
+Has no effect when trigger is set to take a pic	きっかけが「1枚撮影」のときは効果がありません	訳	警告(動的)	src/shoot.c:490	
+Not enough space for %d shots (only for %d).	%d枚分の空きがありません（あと %d枚だけ）。	訳	警告(動的)	src/shoot.c:503	書式指定つき
+Also useful to trigger off of motion or trap focus	動体検知やトラップフォーカスを始めるときにも使えます	訳	警告(動的)	src/shoot.c:511	
+Use M mode to avoid exposure flicker.	露出のちらつきを防ぐには、M モードを使ってください。	訳	警告(動的)	src/shoot.c:543	
+Shoot wide-open or unscrew lens to avoid aperture flicker.	絞りのちらつきを防ぐには、開放で撮るかレンズをゆるめます。	訳	警告(動的)	src/shoot.c:545	
+Use slow shutter speeds to avoid shutter flicker.	シャッターのちらつきを防ぐには、シャッター速度を遅くします。	訳	警告(動的)	src/shoot.c:547	
+Use manual white balance to avoid WB flicker.	WB のちらつきを防ぐには、WB を固定してください。	訳	警告(動的)	src/shoot.c:549	
+Disable autofocus.	オートフォーカスを切ってください。	訳	警告(動的)	src/shoot.c:551	
+Disable image stabilization.	手ブレ補正を切ってください。	訳	警告(動的)	src/shoot.c:553	
+Press shutter halfway and be careful (tricky feature).	シャッターを半押しします。扱いが難しいので注意してください。	訳	警告(動的)	src/shoot.c:589	
+With current settings, motion detect only works in LiveView.	今の設定では、動体検知はライブビューでだけ使えます。	訳	警告(動的)	src/shoot.c:592	
+Shutter speed is automatic - cannot adjust manually.	シャッター速度は自動です。手動では変えられません。	訳	警告(動的)	src/shoot.c:1753 modules/adv_int/adv_int.c:472	
+Aperture is automatic - cannot adjust manually.	絞りは自動です。手動では変えられません。	訳	警告(動的)	src/shoot.c:1807 modules/adv_int/adv_int.c:445 modules/adv_int/adv_int.c:491	
+Manual lens - cannot adjust aperture.	マニュアルレンズなので、絞りは変えられません。	訳	警告(動的)	src/shoot.c:1807 modules/adv_int/adv_int.c:445 modules/adv_int/adv_int.c:491	
+Extended WB values are only applied to movies, not photos.	拡張した WB の値は動画だけに使われ、静止画には使われません。	訳	警告(動的)	src/shoot.c:1895	
+Custom white balance is not active => not used.	マニュアルホワイトバランスでないため、使われません。	訳	警告(動的)	src/shoot.c:1978	
+%s unnecessary and may cause excessive shutter wear.	%s は不要です。シャッターの寿命を縮めるおそれがあります。	訳	警告(動的)	src/shoot.c:2507	書式指定つき
+Turn off Canon bracketing (AEB)!	Canon の AEB（ブラケット）を切ってください！	訳	警告(動的)	src/shoot.c:2544	
+Long exposure tools may use bulb timer value, even if BT is disabled.	バルブタイマーが OFF でも、長時間露光にはこの値を使います。	訳	警告(動的)	src/shoot.c:2910	
+Bulb timer only works in BULB mode	バルブタイマーは BULB モードでだけ使えます	訳	警告(動的)	src/shoot.c:2915	
+This feature does not work with HDR bracketing.	HDR ブラケットと同時には使えません。	訳	警告(動的)	src/shoot.c:3090	
+No burst bracketing series, please.	連写でのブラケットはできません。	訳	警告(動的)	src/shoot.c:3332	
+Autofocus and bracketing don't mix.	オートフォーカスとブラケットは一緒に使えません。	訳	警告(動的)	src/shoot.c:3340	
+Will use Histobar in LiveView, RAW histogram after taking a pic.	LV では RAW 棒グラフ、撮影後は RAW ヒストグラムを使う	訳	警告(動的)	src/histogram.c:138	
+Will use RAW histogram in LiveView and after taking a pic.	ライブビューでも撮影後でも RAW ヒストグラムを使う	訳	警告(動的)	src/histogram.c:142	
+Beeps disabled to prevent interference with audio recording.	録音に入るのを防ぐため、電子音は無効です。	訳	警告(動的)	src/beep.c:999	
+LCD brightness is auto in Canon menu. It won't work.	Canon の設定で液晶の明るさが自動のため、使えません。	訳	警告(動的)	src/powersave.c:540	
+Only works when 'Auto power off' is disabled in Canon menu.	Canon のオートパワーオフが「しない」のときだけ使えます。	訳	警告(動的)	src/powersave.c:574	
+[MOVIE] This feature requires you shooting RAW.	[動画] この機能は RAW 動画の撮影時だけ使えます。	訳	警告(動的)	src/raw.c:2836	
+[PHOTO] Set picture quality to RAW in Canon menu.	[静止画] Canon のメニューで記録画質を RAW にしてください。	訳	警告(動的)	src/raw.c:2836	
+0x%X: 0x%X -> 0x%X.	0x%X: 0x%X -> 0x%X.	そのまま	警告(動的)	src/patch.c:347	書式指定つき
+Patch %x overwritten (expected %x, got %x).	書き換え %x が上書きされました（予定 %x、実際 %x）。	訳	警告(動的)	src/patch.c:363	書式指定つき
+Cache is locked down (not exactly clean).	キャッシュを固定しています（あまりよい方法ではありません）。	訳	警告(動的)	src/patch.c:447	
+N/A	N/A	そのまま	警告(動的)・値(動的)	src/picstyle.c:551 src/picstyle.c:570 src/cropmarks.c:135 modules/raw_video/mlv_lite/mlv_lite.c:1095 modules/raw_video/mlv_lite/mlv_lite.c:1174 modules/dual_iso/dual_iso.c:898 modules/dual_iso/dual_iso.c:918 src/picstyle.c:554 src/picstyle.c:573 src/cropmarks.c:150	実行時につなぐ部品
+Restart your camera.	カメラを再起動してください。	訳	警告(動的)	src/bitrate.c:248	
+Be careful, high bitrates and sound recording don't mix.	注意: 高いビットレートと録音は、相性がよくありません。	訳	警告(動的)	src/bitrate.c:265	
+Be careful, recording may stop.	注意: 録画が止まることがあります。	訳	警告(動的)	src/bitrate.c:267	
+Be careful, image quality may be bad.	注意: 画質が悪くなることがあります。	訳	警告(動的)	src/bitrate.c:269	
+Be careful, bitrate is not constant, recording may stop.	注意: ビットレートが一定でなく、録画が止まることがあります。	訳	警告(動的)	src/bitrate.c:277	
+CBR mode inactive => CBR setting not used.	CBR モードでないため、CBR の設定は使われません。	訳	警告(動的)	src/bitrate.c:300	
+This is only an upper limit for the bitrate.	これはビットレートの上限にすぎません。	訳	警告(動的)	src/bitrate.c:301	
+VBR mode inactive => QScale setting not used.	VBR モードでないため、QScale の設定は使われません。	訳	警告(動的)	src/bitrate.c:308	
+Bitrate may vary a lot (several orders of magnitude!)	ビットレートが大きく変わることがあります（何桁も！）	訳	警告(動的)	src/bitrate.c:309	
+AGC is enabled.	自動ゲイン (AGC) が ON です。	訳	警告(動的)	src/audio-ak.c:422	
+Headphone monitoring is disabled	ヘッドホンでの確認が OFF です	訳	警告(動的)	src/audio-ak.c:431	
+Mic power is required by internal mic, can't turn off.	内蔵マイクにはマイク電源が必要なため、切れません。	訳	警告(動的)	src/audio-ak.c:445	
+Cropmarks are configured only for movie mode	枠線は動画モードだけで表示する設定です	訳	警告(動的)	src/cropmarks.c:139	
+Will use RAW RGB zebras %safter taking a pic.	%s撮影後に RAW RGB ゼブラを使います。	訳	警告(動的)	src/zebra.c:864	書式指定つき
+in LiveView and 	ライブビューと、	訳	警告(動的)	src/zebra.c:864	実行時につなぐ部品
+Not used for RAW zebras.	RAW ゼブラでは使いません。	訳	警告(動的)	src/zebra.c:1977	
+Magic Zoom does not work with SD monitors	マジックズームは SD 画質のモニターでは使えません	訳	警告(動的)	src/zebra.c:2112	
+Magic Zoom does not work in HDMI 1080i.	マジックズームは HDMI 1080i では使えません。	訳	警告(動的)	src/zebra.c:2114	
+After using display filters, go outside LiveView and back.	表示フィルターを使ったあとは、一度ライブビューを出てください。	訳	警告(動的)	src/zebra.c:2118	
+Magic Zoom does not work well in current video mode	今の動画モードでは、マジックズームがうまく動きません	訳	警告(動的)	src/zebra.c:2122	
+Full-screen Magic Zoom does not work in crop mode	全画面のマジックズームは、クロップモードでは使えません	訳	警告(動的)	src/zebra.c:2125	
+Magic Zoom is not available in this mode	このモードではマジックズームを使えません	訳	警告(動的)	src/zebra.c:2127	
+Frame size not multiple of 512 bytes!	コマの大きさが 512 バイトの倍数ではありません！	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:895	
+%d.%d MB/s, %dx%s, %d.%03dp%s. %s	%d.%d MB/s, %dx%s, %d.%03dp%s. %s	そのまま	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:906	書式指定つき
+Enable RAW video first.	先に RAW 動画を ON にしてください。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1094 modules/raw_video/mlv_lite/mlv_lite.c:1173	
+Lossless 8...12-bit not working in video modes with increased resolution.	8...12ビットのロスレスは、解像度を上げたモードでは使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1222	
+Half-shutter trigger uses pre-recording internally.	半押しのきっかけは、内部でプリ記録を使います。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1274	
+Using %d.%ds (%d frames) out of %d.%ds (%d frames) for pre-recording.	%d.%d秒（%dコマ）をプリ記録に使用。全体 %d.%d秒（%dコマ）。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1290	書式指定つき
+Not compatible with x5 zoom.	x5 拡大と同時には使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1308	
+Not working in video modes with broken preview.	プレビューが乱れる動画モードでは使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1317	
+Framing in H.264 is not accurate in modes with higher vertical resolution.	縦の解像度が高いモードでは、H.264 の構図は不正確です。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1322	
+For best performance, record H.264 on SD. RAW is always saved on CF.	速く書き込むには H.264 を SD に。RAW はいつも CF に入ります。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1327	
+You need to load the mlv_play module.	mlv_play モジュールを読み込む必要があります。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:4005	
+Record a video clip first.	先に動画を撮影してください。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:4011	
+Auto ETTR Does not work in LV on this camera.	このカメラでは、自動 ETTR をライブビューで使えません。	訳	警告(動的)	modules/ettr/ettr.c:1483	
+Auto ETTR only works in M, BULB and RAW MOVIE modes.	自動 ETTR は M、BULB、RAW 動画のモードでだけ使えます。	訳	警告(動的)	modules/ettr/ettr.c:1486	
+Auto ETTR requires manual ISO.	自動 ETTR を使うには、ISO感度をオート以外にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1489	
+Photo RAW data not available, try in LiveView.	静止画の RAW データがありません。LV で試してください。	訳	警告(動的)	modules/ettr/ettr.c:1492	
+Enable image review from Canon menu.	Canon のメニューで撮影画像の確認を ON にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1497 modules/deflick/deflick.c:183	
+Not compatible with HDR bracketing. Use trigger mode SET.	HDR ブラケットとは使えません。きっかけを SET にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1500	
+In LiveView, this requires ExpSim enabled.	ライブビューでは、露出シミュレーションが必要です。	訳	警告(動的)	modules/ettr/ettr.c:1503	
+Not fully compatible with continuous drive.	連続撮影では、正しく動かないことがあります。	訳	警告(動的)	modules/ettr/ettr.c:1506 modules/deflick/deflick.c:186	
+For long exposures, enable bulb timer (maybe also intervalometer).	長時間露光にはバルブタイマーを使います（インターバルも）。	訳	警告(動的)	modules/ettr/ettr.c:1546	
+Slowest shutter will be limited by interval time minus 2 seconds.	最も遅い速度は、撮影間隔から2秒引いた時間までになります。	訳	警告(動的)	modules/ettr/ettr.c:1551	
+Adjust shutter speed from top scrollwheel, outside menu.	シャッター速度は、メニューの外で上のダイヤルで変えます。	訳	警告(動的)	modules/ettr/ettr.c:1556	
+Auto ETTR: enable image review from Canon menu.	自動 ETTR: Canon の撮影画像の確認を ON にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1583	
+Auto ISO => cannot estimate dynamic range.	ISOオートのため、ダイナミックレンジを推定できません。	訳	警告(動的)	modules/dual_iso/dual_iso.c:867	
+Auto ISO => cannot use relative alternate ISO.	ISOオートのため、ISO の差での指定は使えません。	訳	警告(動的)	modules/dual_iso/dual_iso.c:870	
+Both ISOs are identical, nothing to do.	2つの ISO が同じなので、何も変わりません。	訳	警告(動的)	modules/dual_iso/dual_iso.c:873	
+Consider using a less aggressive setting (e.g. 100/800).	もう少し差の小さい設定をおすすめします（例: 100/800）。	訳	警告(動的)	modules/dual_iso/dual_iso.c:876	
+No dynamic range info available.	ダイナミックレンジの情報がありません。	訳	警告(動的)	modules/dual_iso/dual_iso.c:879	
+Dual ISO does not work in movie mode on your camera.	このカメラでは、デュアル ISO を動画モードで使えません。	訳	警告(動的)	modules/dual_iso/dual_iso.c:887	
+To use the MLV file format, you must load the mlv_rec module.	MLV 形式を使うには、mlv_rec モジュールを読み込んでください。	訳	警告(動的)	modules/silent/silent.c:102	
+Full-res pictures only work in Manual (M) photo mode.	フル解像度の撮影は、静止画の M モードでだけ使えます。	訳	警告(動的)	modules/silent/silent.c:169	
+Full-res LV requires the crop_rec module loaded.	フル解像度 LV には crop_rec モジュールが必要です。	訳	警告(動的)	modules/silent/silent.c:174	
+AFMA is disabled.	AF マイクロ調整は無効です。	訳	警告(動的)	modules/dot_tune/dot_tune.c:570	
+Photo RAW data not available.	静止画の RAW データがありません。	訳	警告(動的)	modules/deflick/deflick.c:177	
+Not compatible with HDR bracketing.	HDR ブラケットと同時には使えません。	訳	警告(動的)	modules/deflick/deflick.c:180	
+You must rename *.UFR to *.ufraw: rename 's/UFR$/ufraw/' *	*.UFR を *.ufraw に変えてください: rename 's/UFR$/ufraw/' *	訳	警告(動的)	modules/deflick/deflick.c:195	
+Please load the IME modules (ime_base.mo and one ime_*.mo)	IME モジュール（ime_base.mo と ime_*.mo）を読み込んでください	訳	警告(動的)	modules/img_name/img_name.c:103	
+Please restart your camera to apply the changes.	変更を反映するには、カメラを再起動してください。	訳	警告(動的)	modules/img_name/img_name.c:182 modules/img_name/img_name.c:241	
+Please take a picture to apply the changes.	変更を反映するには、1枚撮影してください。	訳	警告(動的)	modules/img_name/img_name.c:223 modules/img_name/img_name.c:246	
+This keyframe already exists, will be overwritten	このキーフレームはすでにあります。上書きされます	訳	警告(動的)	modules/adv_int/adv_int.c:415	
+This feature does not work in BULB mode (use Bulb Duration)	BULB モードでは使えません（「バルブの時間」を使います）	訳	警告(動的)	modules/adv_int/adv_int.c:431	
+This feature does not work with global time keyframes	時刻で指定したキーフレームでは使えません	訳	警告(動的)	modules/adv_int/adv_int.c:584	
+This feature only works in BULB mode	この機能は BULB モードでだけ使えます	訳	警告(動的)	modules/adv_int/adv_int.c:601	
+To use this mode, exit ML menu & press the zoom button (set to x5/x10).	使うには、ML メニューを閉じて拡大ボタンを押す（x5/x10）。	訳	警告(動的)	modules/crop_rec/crop_rec.c:1472	
+This preset only works in 1080p and 720p video modes.	このプリセットは、1080p と 720p の動画モードでだけ使えます。	訳	警告(動的)	modules/crop_rec/crop_rec.c:1479	
+To use this mode, exit ML menu and press the zoom button (set to x1).	使うには、ML メニューを閉じて拡大ボタンを押す（x1）。	訳	警告(動的)	modules/crop_rec/crop_rec.c:1483	
+This preset only works in the 720p 50/60 fps modes from Canon menu.	このプリセットは、Canon の 720p 50/60 fps でだけ使えます。	訳	警告(動的)	modules/crop_rec/crop_rec.c:1491	
+Will log %d samples = %s%d.%02d seconds.	%d回分を記録します = %s%d.%02d秒。	訳	警告(動的)	modules/dev_tools/edmac/edmac.c:727	書式指定つき
+Script is running.	スクリプトを実行中です。	訳	警告(動的)	modules/lua/lua.c:895	
+Running in background. Menu: %s -> %s.	裏で実行中です。メニュー: %s → %s。	訳	警告(動的)	modules/lua/lua.c:901	書式指定つき
+Running in background. Complex script%s%s%s%s%s.	裏で実行中です。複合スクリプト%s%s%s%s%s。	訳	警告(動的)	modules/lua/lua.c:908	書式指定つき
+; task running	; タスク実行中	訳	警告(動的)	modules/lua/lua.c:908	実行時につなぐ部品
+; LVInfo item	; LVInfo の項目	訳	警告(動的)	modules/lua/lua.c:908	実行時につなぐ部品
+; property handler	; プロパティ処理	訳	警告(動的)	modules/lua/lua.c:908	実行時につなぐ部品
+; event handler	; イベント処理	訳	警告(動的)	modules/lua/lua.c:908	実行時につなぐ部品
+; menu item	; メニュー項目	訳	警告(動的)	modules/lua/lua.c:908	実行時につなぐ部品
+Please wait for Lua to finish loading...	Lua の読み込みが終わるまで待ってください...	訳	警告(動的)	modules/lua/lua.c:925	
+This script will autorun on next boot.	このスクリプトは、次の起動時に自動で実行されます。	訳	警告(動的)	modules/lua/lua.c:938	
+OFF, will not load	OFF、読み込まない	訳	値(動的)	src/module.c:1483	
+ON, will load	ON、読み込む	訳	値(動的)	src/module.c:1509	
+(nonexistent)	（存在しない）	訳	値(動的)	src/module.c:1532	
+%dK + %dK	%dK + %dK	そのまま	値(動的)	src/mem.c:1338	書式指定つき
+%d\x88%s	%d\x88%s	そのまま	値(動的)	src/mem.c:1416	書式指定つき
+%s of 		要確認	値(動的)	src/mem.c:1431	「%s of 」は「使用量 of 全体」で、後ろに全体の量をつなげて表示する。語順を変えるならコードの直しが要る (src/mem.c:1431)／書式指定つき
+, %s used	、%s 使用中	訳	値(動的)	src/mem.c:1480	書式指定つき
+%s used	%s 使用中	訳	値(動的)	src/mem.c:1486	書式指定つき
+, peak %s	、最大 %s	訳	値(動的)	src/mem.c:1618	書式指定つき
+%dx%d, %dx%d	%dx%d, %dx%d	そのまま	値(動的)	src/debug.c:684	書式指定つき
+%dK = %d+%d	%dK = %d+%d	そのまま	値(動的)	src/debug.c:698	書式指定つき
+%d C, %d F, %d raw	%d C, %d F, %d raw	そのまま	値(動的)	src/debug.c:752	書式指定つき
+Auto (normal)	オート（標準）	訳	値(動的)	src/tweaks.c:2589	
+Auto (low)	オート（低）	訳	値(動的)	src/tweaks.c:2589	
+Auto (very low)	オート（とても低）	訳	値(動的)	src/tweaks.c:2589	
+err	エラー	訳	値(動的)	src/tweaks.c:2589 modules/raw_video/mlv_lite/mlv_lite.c:1054 modules/ettr/ettr.c:1510 src/zebra.c:2009 src/zebra.c:2073	実行時につなぐ部品
+(no lens)	（レンズなし）	訳	値(動的)	src/lens.c:2076 src/lens.c:2086 src/lens.c:2098 src/lens.c:2120 src/lens.c:2134 src/lens.c:2152 src/lens.c:2165	
+0x%04X (%d)	0x%04X (%d)	そのまま	値(動的)	src/lens.c:2091	書式指定つき
+%02x%08X	%02x%08X	そのまま	値(動的)	src/lens.c:2104	書式指定つき
+(none)	（なし）	訳	値(動的)	src/lens.c:2112 src/lens.c:2144	
+0x%02X	0x%02X	そのまま	値(動的)	src/lens.c:2123 src/lens.c:2155	書式指定つき
+v%d.%d.%d	v%d.%d.%d	そのまま	値(動的)	src/lens.c:2140	書式指定つき
+%d %s	%d %s	そのまま	値(動的)	src/lens.c:2177	書式指定つき
+%d-%d %s	%d-%d %s	そのまま	値(動的)	src/lens.c:2181	書式指定つき
+%d \x84m	%d \x84m	そのまま	値(動的)	src/focus.c:345	書式指定つき
+%s%d %s	%s%d %s	そのまま	値(動的)	src/focus.c:562	書式指定つき
+steps from here	ステップ（ここから）	訳	値(動的)	src/focus.c:562	実行時につなぐ部品
+(here)	（ここ）	訳	値(動的)	src/focus.c:562	実行時につなぐ部品
+(%d pics)	（%d枚）	訳	値(動的)	src/focus.c:644	書式指定つき
+Arrows	矢印	訳	値(動的)	src/focus.c:814	
+LCD sensor	液晶センサー	訳	値(動的)	src/focus.c:814	
+%dms	%dms	そのまま	値(動的)	src/focus.c:821	書式指定つき
+%d.%03d	%d.%03d	そのまま	値(動的)・右側の表示(動的)	src/fps-engio.c:942 src/fps-engio.c:993 src/shoot.c:1972 src/fps-engio.c:968	書式指定つき
+%d.%03d (from %d)	%d.%03d（元 %d）	訳	値(動的)	src/fps-engio.c:1004	書式指定つき
+%d (from %d)	%d（元 %d）	訳	値(動的)	src/fps-engio.c:1009	書式指定つき
+%s%d.%d \x84s / line	%s%d.%d \x84s / line	そのまま	値(動的)	src/fps-engio.c:1079	書式指定つき
+1/%d	1/%d	そのまま	値(動的)	src/fps-engio.c:1254 src/fps-engio.c:1259	書式指定つき
+%d.%02d\"	%d.%02d\"	そのまま	値(動的)	src/fps-engio.c:1255 src/fps-engio.c:1260	書式指定つき
+..	..	そのまま	値(動的)	src/fps-engio.c:1257	
+%d (%s%d%s)	%d (%s%d%s)	そのまま	値(動的)	src/fps-engio.c:1281	書式指定つき
+FT+	FT+	そのまま	値(動的)	src/fps-engio.c:1281	実行時につなぐ部品
+FT	FT	そのまま	値(動的)	src/fps-engio.c:1281	実行時につなぐ部品
+x	x	そのまま	値(動的)	src/fps-engio.c:1281	実行時につなぐ部品
+%d.%02d MHz	%d.%02d MHz	そのまま	値(動的)	src/fps-engio.c:1297	書式指定つき
+like crazy	休みなく撮る	訳	値(動的)	src/shoot.c:471	
+%d shots	%d枚	訳	値(動的)	src/shoot.c:496	書式指定つき
+ON, %s	ON, %s	そのまま	値(動的)	src/shoot.c:525	書式指定つき
+ON, level=%d	ON、レベル=%d	訳	値(動的)	src/shoot.c:564	書式指定つき
+%d	%d	そのまま	値(動的)・短い値(動的)	src/shoot.c:565 src/shoot.c:1554 src/shoot.c:1572 src/shoot.c:2558 src/hdr.c:391 src/picstyle.c:482 src/picstyle.c:534 src/bitrate.c:307 modules/dot_tune/dot_tune.c:585 modules/adv_int/adv_int.c:518 modules/adv_int/adv_int.c:530	書式指定つき
+%s, level=%d	%s、レベル=%d	訳	値(動的)	src/shoot.c:576	書式指定つき
+EXP	EXP	そのまま	値(動的)・短い値(動的)	src/shoot.c:576 src/shoot.c:581	実行時につなぐ部品
+DIF	DIF	そのまま	値(動的)・短い値(動的)	src/shoot.c:576 src/shoot.c:581	実行時につなぐ部品
+STDY	STDY	そのまま	値(動的)・短い値(動的)	src/shoot.c:576 src/shoot.c:581	実行時につなぐ部品
+%s, %d\x83	%s, %d\x83	そのまま	値(動的)	src/shoot.c:1715	書式指定つき
+\x81%d.%d	\x81%d.%d	そのまま	値(動的)・右側の表示(動的)	src/shoot.c:1790 modules/autoexpo/autoexpo.c:371 modules/adv_int/adv_int.c:483 modules/adv_int/adv_int.c:441	書式指定つき
+%dK	%dK	そのまま	値(動的)	src/shoot.c:1889 modules/adv_int/adv_int.c:568	書式指定つき
+UniWB	UniWB	そのまま	値(動的)	src/shoot.c:1899	
+Sunny	太陽光	訳	値(動的)	src/shoot.c:1899	
+Cloudy	くもり	訳	値(動的)	src/shoot.c:1899	
+Tungsten	白熱電球	訳	値(動的)	src/shoot.c:1899	
+Fluor.	蛍光灯	訳	値(動的)	src/shoot.c:1899	
+Flash	ストロボ	訳	値(動的)	src/shoot.c:1899	
+Custom	マニュアル	訳	値(動的)	src/shoot.c:1899	
+Shade	日陰	訳	値(動的)	src/shoot.c:1899	
+unknown	不明	訳	値(動的)	src/shoot.c:1899	
+M	M	そのまま	値(動的)・右側の表示(動的)	src/shoot.c:1921 src/zebra.c:2009	実行時につなぐ部品
+%s%d	%s%d	そのまま	値(動的)	src/shoot.c:2068 src/shoot.c:2091 src/lv-img-engio.c:134 modules/dot_tune/dot_tune.c:610	書式指定つき
+Green 	グリーン 	訳	値(動的)	src/shoot.c:2068	実行時につなぐ部品
+Magenta 	マゼンタ 	訳	値(動的)	src/shoot.c:2068	実行時につなぐ部品
+Amber 	アンバー 	訳	値(動的)	src/shoot.c:2091	実行時につなぐ部品
+Blue 	ブルー 	訳	値(動的)	src/shoot.c:2091	実行時につなぐ部品
+%s%sx%d%sEV	%s%sx%d%sEV	そのまま	値(動的)	src/shoot.c:2529	書式指定つき
+F 	F 	そのまま	値(動的)	src/shoot.c:2529	実行時につなぐ部品
+DOF 	深度 	訳	値(動的)	src/shoot.c:2529	実行時につなぐ部品
+.5	.5	そのまま	値(動的)	src/shoot.c:2529	実行時につなぐ部品
+%s%s%s	%s%s%s	そのまま	値(動的)・右側の表示(動的)	src/shoot.c:2535 src/shoot.c:3066	書式指定つき
+ (OFF)	 (OFF)	そのまま	値(動的)	src/shoot.c:2905	実行時につなぐ部品
+SelfTimer (ON)	セルフタイマー (ON)	訳	値(動的)	src/shoot.c:2970	
+SelfTimer (OFF)	セルフタイマー (OFF)	訳	値(動的)	src/shoot.c:2970	
+HandH,1/2-1/125	手持ち、1/2-1/125	訳	値(動的)	src/shoot.c:2970	
+Tv,	Tv,	そのまま	値(動的)	src/shoot.c:3066	実行時につなぐ部品
+Av,	Av,	そのまま	値(動的)	src/shoot.c:3066	実行時につなぐ部品
+ISO,	ISO,	そのまま	値(動的)	src/shoot.c:3066	実行時につなぐ部品
+ISO %d/%d,%d.%dEV	ISO %d/%d,%d.%dEV	そのまま	値(動的)	src/hdr.c:336	書式指定つき
+%d/%d	%d/%d	そのまま	値(動的)・短い値(動的)	src/hdr.c:337 modules/dual_iso/dual_iso.c:937	書式指定つき
+%d (%d, %s%d.%d EV)	%d (%d, %s%d.%d EV)	そのまま	値(動的)	src/hdr.c:387	書式指定つき
+%s%d.%d EV	%s%d.%d EV	そのまま	値(動的)	src/lv-img-engio.c:97 modules/autoexpo/autoexpo.c:412	書式指定つき
+%d%%, %dh%02dm, %d%%/h	%d%%、%d時間%02d分、%d%%/時	訳	値(動的)	src/battery.c:132	書式指定つき
+RAW HistoBar	RAW 棒グラフ	訳	値(動的)	src/histogram.c:396	実行時につなぐ部品
+RAW RGB	RAW RGB	そのまま	値(動的)	src/histogram.c:396 src/zebra.c:1968	実行時につなぐ部品
+Luma (YUV)	輝度 (YUV)	訳	値(動的)	src/histogram.c:396	実行時につなぐ部品
+RGB (YUV)	RGB (YUV)	そのまま	値(動的)	src/histogram.c:396	実行時につなぐ部品
+RAW N/A	RAW なし	訳	値(動的)	src/histogram.c:396	実行時につなぐ部品
+, Log	、対数	訳	値(動的)	src/histogram.c:396	実行時につなぐ部品
+, Linear	、直線	訳	値(動的)	src/histogram.c:396	実行時につなぐ部品
+Clip warning  : %s	白飛び警告: %s	訳	値(動的)	src/histogram.c:412	書式指定つき
+0.001% px	0.001% px	そのまま	値(動的)	src/histogram.c:412	実行時につなぐ部品
+0.01% px	0.01% px	そのまま	値(動的)	src/histogram.c:412	実行時につなぐ部品
+0.1% px	0.1% px	そのまま	値(動的)	src/histogram.c:412	実行時につなぐ部品
+1% px	1% px	そのまま	値(動的)	src/histogram.c:412	実行時につなぐ部品
+Gradual	段階的	訳	値(動的)	src/histogram.c:412	実行時につなぐ部品
+%X -> %X	%X -> %X	そのまま	値(動的)	src/patch.c:338	書式指定つき
+%X	%X	そのまま	値(動的)	src/patch.c:342	書式指定つき
+%d 	%d 	そのまま	値(動的)	src/picstyle.c:551 src/picstyle.c:570	書式指定つき
+FW default%s	Canon の標準%s	訳	値(動的)	src/bitrate.c:245	書式指定つき
+(reboot)	（再起動）	訳	値(動的)	src/bitrate.c:245	実行時につなぐ部品
+%s%d.%dx%s	%s%d.%dx%s	そのまま	値(動的)	src/bitrate.c:253	書式指定つき
+up to 	最大 	訳	値(動的)	src/bitrate.c:253	実行時につなぐ部品
+ (default)	 (標準)	訳	値(動的)	src/bitrate.c:253	実行時につなぐ部品
+QScale %s%d	QScale %s%d	そのまま	値(動的)	src/bitrate.c:274	書式指定つき
+%d.%dx	%d.%dx	そのまま	値(動的)	src/bitrate.c:299	書式指定つき
+%s, 	%s, 	そのまま	値(動的)	src/zebra.c:1935	書式指定つき
+LumaFast	輝度（高速）	訳	値(動的)	src/zebra.c:1935	実行時につなぐ部品
+under %d%%	%d%% 未満	訳	値(動的)	src/zebra.c:1943	書式指定つき
+over %d%%	%d%% 超	訳	値(動的)	src/zebra.c:1950	書式指定つき
+%d..%d%%	%d..%d%%	そのまま	値(動的)	src/zebra.c:1957	書式指定つき
+%d%% (%d)	%d%% (%d)	そのまま	値(動的)	src/zebra.c:1992	書式指定つき
+ON,%d.%d,%s%s	ON,%d.%d,%s%s	そのまま	値(動的)	src/zebra.c:2009	書式指定つき
+C	C	そのまま	値(動的)	src/zebra.c:2009	実行時につなぐ部品
+Y	Y	そのまま	値(動的)	src/zebra.c:2009	実行時につなぐ部品
+global	全体	訳	値(動的)	src/zebra.c:2009	実行時につなぐ部品
+local	部分	訳	値(動的)	src/zebra.c:2009	実行時につなぐ部品
+,Gray	,白黒	訳	値(動的)	src/zebra.c:2009	実行時につなぐ部品
+%s%s%s%s%s	%s%s%s%s%s	そのまま	値(動的)	src/zebra.c:2073	書式指定つき
+HalfS, 	半押し, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+Focus, 	リング, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+F+HS, 	リング+半押し, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+ALW, 	常に, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+Small, 	小, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+Med, 	中, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+Large, 	大, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+AFbox, 	AF枠, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+TL, 	左上, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+TR, 	右上, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+BR, 	右下, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+BL, 	左下, 	訳	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+, Ss	, Ss	そのまま	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+, Sz	, Sz	そのまま	値(動的)	src/zebra.c:2073	実行時につなぐ部品
+RAW	RAW	そのまま	値(動的)	src/zebra.c:2136	実行時につなぐ部品
+Percent RGB	RGB の％	訳	値(動的)	src/zebra.c:2136	実行時につなぐ部品
+, AFbox	, AF枠	訳	値(動的)	src/zebra.c:2136	実行時につなぐ部品
+ON, dx=%d, dy=%d	ON, dx=%d, dy=%d	そのまま	値(動的)	src/zebra.c:2597	書式指定つき
+ON, 2x	ON, 2x	そのまま	値(動的)	src/vectorscope.c:257	
+Recording...	録画中...	訳	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1054	
+Starting...	開始中...	訳	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1054	
+Stopping...	停止中...	訳	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1054	
+ON, %dx%d	ON, %dx%d	そのまま	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1059	書式指定つき
+%dx%d	%dx%d	そのまま	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1101	書式指定つき
+%d-bit lossless	%dビット ロスレス	訳	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1218	書式指定つき
+%d second%s		要確認	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1265	英語の複数形の s を %s で付けている。書式指定を消さずに「秒」と訳せないので、コードの直しか、置き換えの決まりが要る／書式指定つき
+s	s	そのまま	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1265	実行時につなぐ部品
+1 frame	1コマ	訳	値(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1272	
+HalfS DBC	半押し2回	訳	値(動的)	modules/ettr/ettr.c:1510	
+%d.%d EV	%d.%d EV	そのまま	値(動的)	modules/dual_iso/dual_iso.c:904 modules/dual_iso/dual_iso.c:926	書式指定つき
+End Trigger	離して終了	訳	値(動的)	modules/silent/silent.c:129	
+Best Shots	ピント最良	訳	値(動的)	modules/silent/silent.c:133	
+, MLV	, MLV	そのまま	値(動的)	modules/silent/silent.c:153	
+, DNG	, DNG	そのまま	値(動的)	modules/silent/silent.c:158	
+, L-DNG	, L-DNG	そのまま	値(動的)	modules/silent/silent.c:163	
+W:%d T:%d	W:%d T:%d	そのまま	値(動的)	modules/dot_tune/dot_tune.c:622	書式指定つき
+at %s%d.%d BV -%d.%d EVpBV	at %s%d.%d BV -%d.%d EVpBV	そのまま	値(動的)	modules/autoexpo/autoexpo.c:322	書式指定つき
+at %s%d.%d BV +%d.%d EVpBV	at %s%d.%d BV +%d.%d EVpBV	そのまま	値(動的)	modules/autoexpo/autoexpo.c:328	書式指定つき
+at %s%d.%d BV %s%d.%d EVpBV	at %s%d.%d BV %s%d.%d EVpBV	そのまま	値(動的)	modules/autoexpo/autoexpo.c:334	書式指定つき
+\x81%d.%d - \x81%d.%d	\x81%d.%d - \x81%d.%d	そのまま	値(動的)	modules/autoexpo/autoexpo.c:342	書式指定つき
+this lens \x81%d.%d	このレンズ \x81%d.%d	訳	値(動的)	modules/autoexpo/autoexpo.c:365	書式指定つき
+%d - %d	%d - %d	そのまま	値(動的)	modules/autoexpo/autoexpo.c:385	書式指定つき
+%s%d.%d EV - %s%d.%d EV	%s%d.%d EV - %s%d.%d EV	そのまま	値(動的)	modules/autoexpo/autoexpo.c:429	書式指定つき
+%s%d.%d BV	%s%d.%d BV	そのまま	値(動的)	modules/autoexpo/autoexpo.c:440	書式指定つき
+XMP	XMP	そのまま	値(動的)	modules/deflick/deflick.c:190	
+FAILED	失敗	訳	値(動的)	modules/img_name/img_name.c:89	
+%04d	%04d	そのまま	値(動的)	modules/img_name/img_name.c:177	書式指定つき
+%02d:%02d:%02d 	%02d:%02d:%02d 	そのまま	値(動的)	modules/adv_int/adv_int.c:404	書式指定つき
+Restart	再起動	訳	右側の表示(動的)	src/config.c:533 src/config.c:736 modules/img_name/img_name.c:181 modules/img_name/img_name.c:240	
+Undo	取り消し	訳	右側の表示(動的)	src/config.c:544	
+%s->%s	%s->%s	そのまま	右側の表示(動的)	src/config.c:715	書式指定つき
+via Expo.Override	露出の直接制御で	訳	右側の表示(動的)	src/tweaks.c:204	
+Roll.sh.%d%%	ゆがみ%d%%	訳	右側の表示(動的)	src/fps-engio.c:948	書式指定つき
+, Rs.%d%%	、ゆがみ%d%%	訳	右側の表示(動的)	src/fps-engio.c:974	書式指定つき
+Sv%s%d.%d	Sv%s%d.%d	そのまま	右側の表示(動的)	src/shoot.c:1561 modules/adv_int/adv_int.c:523	書式指定つき
+%d,%s%d.%dEV	%d,%s%d.%dEV	そのまま	右側の表示(動的)	src/shoot.c:1576 modules/adv_int/adv_int.c:531	書式指定つき
+Tv%s%d.%d	Tv%s%d.%d	そのまま	右側の表示(動的)	src/shoot.c:1741 modules/adv_int/adv_int.c:463	書式指定つき
+Av%s%d.%d	Av%s%d.%d	そのまま	右側の表示(動的)	src/shoot.c:1800 modules/adv_int/adv_int.c:487	書式指定つき
+ %s%d	 %s%d	そのまま	右側の表示(動的)	src/shoot.c:1921 src/shoot.c:1928	書式指定つき
+0--	0--	そのまま	右側の表示(動的)	src/shoot.c:2535	実行時につなぐ部品
+0-+	0-+	そのまま	右側の表示(動的)	src/shoot.c:2535	実行時につなぐ部品
+0++	0++	そのまま	右側の表示(動的)	src/shoot.c:2535	実行時につなぐ部品
+, 2s	, 2s	そのまま	右側の表示(動的)	src/shoot.c:2535	実行時につなぐ部品
+, ISO	, ISO	そのまま	右側の表示(動的)	src/shoot.c:2535	実行時につなぐ部品
+, iso	, iso	そのまま	右側の表示(動的)	src/shoot.c:2535	実行時につなぐ部品
+%s ... %sE	%s ... %sE	そのまま	右側の表示(動的)	src/shoot.c:2623	書式指定つき
+%s ... %s	%s ... %s	そのまま	右側の表示(動的)	src/shoot.c:2627	書式指定つき
+\x8C	\x8C	そのまま	右側の表示(動的)	src/shoot.c:2911	
+Bv%s%d.%d	Bv%s%d.%d	そのまま	右側の表示(動的)	src/shoot.c:3083	書式指定つき
+None	なし	訳	右側の表示(動的)	src/patch.c:426	
+%d ERR	エラー %d	訳	右側の表示(動的)	src/patch.c:432	書式指定つき
+%s%d ROM	%s%d ROM	そのまま	右側の表示(動的)	src/patch.c:433	書式指定つき
+%s%d RAM	%s%d RAM	そのまま	右側の表示(動的)	src/patch.c:434	書式指定つき
+REC:%s	録画:%s	訳	右側の表示(動的)	src/picstyle.c:595	書式指定つき
+%d,%d,%d,%d	%d,%d,%d,%d	そのまま	右側の表示(動的)	src/picstyle.c:601 src/picstyle.c:639	書式指定つき
+(dB)	(dB)	そのまま	右側の表示(動的)	src/audio-ak.c:420	
+Low Z	低 Z	訳	右側の表示(動的)	src/audio-ak.c:439	
+High Z	高 Z	訳	右側の表示(動的)	src/audio-ak.c:439	
+DISP %d	DISP %d	そのまま	右側の表示(動的)	src/zebra.c:2049	書式指定つき
+%s%d.%02dx	%s%d.%02dx	そのまま	右側の表示(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1061 modules/raw_video/mlv_lite/mlv_lite.c:1103	書式指定つき
+85%%	85%%	そのまま	右側の表示(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1206	書式指定つき
+70%%	70%%	そのまま	右側の表示(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1209	書式指定つき
+~%d%%	~%d%%	そのまま	右側の表示(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1212	書式指定つき
+max %d.%d	最大 %d.%d	訳	右側の表示(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1289	書式指定つき
+Type: %s	種類: %s	訳	右側の表示(動的)	modules/file_man/file_man.c:804	書式指定つき
+Press SET to confirm	SET で決定	訳	右側の表示(動的)	modules/file_man/file_man.c:853	
+BULB	BULB	そのまま	右側の表示(動的)	modules/ettr/ettr.c:1545	
+DR+%d.%d	DR+%d.%d	そのまま	右側の表示(動的)	modules/dual_iso/dual_iso.c:945	書式指定つき
+%dEV/%d%%	%dEV/%d%%	そのまま	右側の表示(動的)	modules/deflick/deflick.c:191	書式指定つき
+Take pic	1枚撮影	訳	右側の表示(動的)	modules/img_name/img_name.c:222 modules/img_name/img_name.c:245	
+Tv=%s 	Tv=%s 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:75	書式指定つき
+Av=%d 	Av=%d 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:77	書式指定つき
+ISO=%d 	ISO=%d 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:81	書式指定つき
+fcs=%d 	fcs=%d 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:83	書式指定つき
+int=%d 	int=%d 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:85	書式指定つき
+wb=%d 	wb=%d 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:87	書式指定つき
+bulb=%d 	bulb=%d 	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:89	書式指定つき
+%02d:%02d:%02d	%02d:%02d:%02d	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:406	書式指定つき
+ISO%d	ISO%d	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:451	書式指定つき
+from %d	元 %d	訳	右側の表示(動的)	modules/crop_rec/crop_rec.c:1501	書式指定つき
+%s,%d	%s,%d	そのまま	短い値(動的)	src/shoot.c:581	書式指定つき
+ 	 	そのまま	短い名前(動的)	src/shoot.c:1586 src/shoot.c:1755 src/shoot.c:1816 src/shoot.c:1934 modules/adv_int/adv_int.c:474 modules/adv_int/adv_int.c:500 modules/adv_int/adv_int.c:535	
