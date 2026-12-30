@@ -27,6 +27,7 @@
 #include "bmp.h"
 #include <property.h>
 #include <boot-hack.h>
+#include "bfnt_test.h"
 
 struct semaphore * gui_sem;
 
@@ -42,6 +43,7 @@ static int handle_buttons(struct event * event)
 	extern int ml_started;
 	if (!ml_started) return 1;
 
+	if (handle_bfnt_test_keys(event) == 0) return 0;
 	if (handle_common_events_by_feature(event) == 0) return 0;
 
 	if (event->param == BGMT_LV)// && !IS_FAKE(event))
