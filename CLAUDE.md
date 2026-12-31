@@ -1,7 +1,9 @@
 # magiclantern-ja
 
 Canon EOS 5D Mark II（ファームウェア **2.1.2**）の Magic Lantern を日本語化する。対象は `platform/5D2.212` だけ。
-いまは第1段階: 内蔵フォント (BFNT) に日本語があるかを実機で確かめるテスト版（`platform/5D2.212/bfnt_test.c`、手順は `docs/ja/テスト版の手順.md`）。
+いまは第2段階: 自前のフォント（M+ FONTS から作る）で日本語を出す試作（Debug > Japanese test、`platform/5D2.212/ja_test.c`）。
+内蔵フォントは訳に使う字が201字足りないので使わない。メニューの日本語化（`T()`）は、試作を実機で見てから。
+導入は `docs/ja/テスト版の手順.md`、導入済みのカードの更新は `docs/ja/更新の手順.md`。
 
 ## ビルド（macOS / Apple Silicon）
 
@@ -22,7 +24,9 @@ zip には、ビルドした人のユーザー名とホスト名が入る（`ver
 ## 日本語化の資料
 
 - 対訳表: `docs/ja/対訳表.tsv`（元はこのファイル。直したら `tools/ja/check_translation.py` で検査）
-- 用語集: `docs/ja/用語集.md`、設計: `docs/ja/日本語表示の設計.md`（表示の実装はまだ）
+- 用語集: `docs/ja/用語集.md`、設計: `docs/ja/日本語表示の設計.md`
+- フォント: 訳を直したら `.toolchain/venv/bin/python tools/ja/make_font.py` で `data/fonts/mplus*.mjf` を作り直す（Pillow が要る。`.toolchain/venv/bin/pip install pillow`）。OFL 1.1 なので `MPLUSOFL.TXT` を必ず一緒に配る
+- 描画・読み込みを直したら `.toolchain/venv/bin/python tools/ja/test/run.py`（英字の表示が前と同じか、壊れたファイルでも止まらないか）
 - 英語の抜き出し: `tools/ja/extract_menu.py`、届いた BFNT.TXT の判定: `tools/ja/check_bfnt.py`
 
 ## 決まり
