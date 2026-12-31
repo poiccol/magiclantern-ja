@@ -250,6 +250,11 @@ int ja_lang_active(void)
     return g_drawing && menu_lang && g_loaded && g_dict;
 }
 
+int ja_lang_ui_active(void)
+{
+    return menu_lang && g_loaded && g_dict;
+}
+
 int ja_lang_get_enabled(void)
 {
     return menu_lang ? 1 : 0;
@@ -281,11 +286,8 @@ static uint64_t fnv1a_64(const char *s)
     return h;
 }
 
-const char *ja_translate(const char *en)
+static const char *ja_dict_lookup(const char *en)
 {
-    if (!en || !en[0] || !ja_lang_active())
-        return en;
-
     uint64_t h = fnv1a_64(en);
     uint32_t hi = (uint32_t)(h >> 32);
     uint32_t lo = (uint32_t)h;
@@ -317,6 +319,20 @@ const char *ja_translate(const char *en)
         }
     }
     return en;
+}
+
+const char *ja_translate(const char *en)
+{
+    if (!en || !en[0] || !ja_lang_active())
+        return en;
+    return ja_dict_lookup(en);
+}
+
+const char *ja_translate_ui(const char *en)
+{
+    if (!en || !en[0] || !ja_lang_ui_active())
+        return en;
+    return ja_dict_lookup(en);
 }
 
 int ja_has_non_ascii(const char *s)

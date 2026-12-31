@@ -1995,3 +1995,81 @@ Module disabled	モジュールは無効です	訳	警告(動的)	src/module.c:6
 Module not loaded	モジュール未読込	訳	警告(動的)	src/module.c:616	実行時につなぐ部品
 Module loaded successfully	モジュール読込完了	訳	警告(動的)	src/module.c:887	実行時につなぐ部品
 Module init failed	モジュール初期化失敗	訳	警告(動的)	src/module.c:840	実行時につなぐ部品
+Soup Film	Soup フィルム	訳	モジュール名・項目名	modules/soup/soup.c modules/soup/README.rst:1	Soup Engine
+Film looks for every new shot, developed in camera	撮影ごとにフィルム調の画像をカメラ内で現像する	訳	モジュール説明	modules/soup/README.rst:20	Soup Engine
+SET: film picker (also SET on the shooting screen). Pict.Style: options.	SET: フィルム選択（撮影画面も可）。PicStyle: 設定	訳	説明	modules/soup/soup.c	Soup Engine
+Writes FILM/xxxCANON/FLM_nnnn.JPG. Originals are not touched.	FILM フォルダーに保存。元の画像は変更しない	訳	説明2	modules/soup/soup.c	Soup Engine
+Paused in movie mode.	動画モード中は一時停止します。	訳	警告(動的)	modules/soup/soup.c	Soup Engine
+ON, %s%s	ON, %s%s	そのまま	値(動的)	modules/soup/soup.c	書式指定つき
+, FULL	、フル	訳	値(動的)	modules/soup/soup.c	Soup Engine
+Film	フィルム現像	訳	項目名	modules/soup/soup.c	Soup Engine
+OFF leaves every file alone.	OFF では撮影画像をそのまま残す	訳	説明	modules/soup/soup.c	Soup Engine
+Stock	フィルム種類	訳	項目名	modules/soup/soup.c	Soup Engine
+Look applied to new shots. From ML/FILM on the card.	新しく撮る写真に適用するフィルム（ML/FILM から読込）	訳	説明	modules/soup/soup.c	Soup Engine
+HALF	ハーフ	訳	選択肢	modules/soup/soup.c	Soup Engine
+FULL	フル	訳	選択肢	modules/soup/soup.c	Soup Engine
+HALF: 2800x1872, about 45 s a frame.	ハーフ: 2800x1872、1枚あたり約 45 秒	訳	説明	modules/soup/soup.c	Soup Engine
+FULL: 5616x3744 like Canon's JPEG L, quality 95, minutes.	フル: 5616x3744（JPEG L 相当・画質95・約2分）	訳	説明2	modules/soup/soup.c	Soup Engine
+Film sets ISO	フィルム ISO 連動	訳	項目名	modules/soup/soup.c	Soup Engine
+ON: loading a film sets its box speed, like a roll (Tri-X: 400).	ON: フィルム選択時に標準 ISO を自動設定（Tri-X: 400）	訳	説明	modules/soup/soup.c	Soup Engine
+Only when you load it, only in P/Tv/Av/M. ISO set after stays.	選択時のみ P/Tv/Av/M で適用。後から手動変更も可	訳	説明2	modules/soup/soup.c	Soup Engine
+this film: leaves ISO	ISO 変更なし	訳	右側の表示(動的)	modules/soup/soup.c	Soup Engine
+this film: ISO %d	ISO %d	訳	右側の表示(動的)	modules/soup/soup.c	書式指定つき
+Older photos	既存写真の対象	訳	項目名	modules/soup/soup.c	Soup Engine
+LAST 1	直近 1 枚	訳	選択肢	modules/soup/soup.c	Soup Engine
+LAST 5	直近 5 枚	訳	選択肢	modules/soup/soup.c	Soup Engine
+LAST 20	直近 20 枚	訳	選択肢	modules/soup/soup.c	Soup Engine
+WHOLE FOLDER	フォルダー全体	訳	選択肢	modules/soup/soup.c	Soup Engine
+Photos already on the card, in the camera's current folder,	現在のフォルダーにある撮影済みの写真を対象にする	訳	説明	modules/soup/soup.c	Soup Engine
+for Develop older. Uses the Stock and Size above.	上のフィルム種類と大きさで「既存写真を現像」する	訳	説明2	modules/soup/soup.c	Soup Engine
+Replace existing	現像済みを上書き	訳	項目名	modules/soup/soup.c	Soup Engine
+OFF: skip photos that already have a film version.	OFF: 現像済みの写真はスキップする	訳	説明	modules/soup/soup.c	Soup Engine
+ON: develop them again, replacing the film file.	ON: 再現像してフィルム画像を置き換える	訳	説明2	modules/soup/soup.c	Soup Engine
+Develop older	既存写真を現像	訳	項目名	modules/soup/soup.c	Soup Engine
+SET: start, SET again: stop. New shots go first.	SET で開始、もう一度 SET で停止。新規撮影を優先	訳	説明	modules/soup/soup.c	Soup Engine
+Your photos are never changed. Log: ML/LOGS/SOUP.LOG.	元の写真は変更しない。記録: ML/LOGS/SOUP.LOG	訳	説明2	modules/soup/soup.c	Soup Engine
+SET to start	SET で開始	訳	値(動的)	modules/soup/soup.c	Soup Engine
+no photos found	写真が見つかりません	訳	値(動的)	modules/soup/soup.c	Soup Engine
+%d of %d	%d / %d 枚	訳	値(動的)	modules/soup/soup.c	書式指定つき
+done: %d new, %d skipped%s	完了: %d件 / スキップ%d%s	訳	値(動的)	modules/soup/soup.c	書式指定つき
+stopped: %d new, %d skipped%s	停止: %d件 / スキップ%d%s	訳	値(動的)	modules/soup/soup.c	書式指定つき
+, some failed	 (失敗あり)	訳	値(動的)	modules/soup/soup.c	Soup Engine
+SET: stop	SET: 停止	訳	右側の表示(動的)	modules/soup/soup.c	Soup Engine
+Status	状態	訳	項目名	modules/soup/soup.c	Soup Engine
+Last develop. Details in ML/LOGS/SOUP.LOG.	直前の現像状態。詳細は ML/LOGS/SOUP.LOG	訳	説明	modules/soup/soup.c	Soup Engine
+idle	待機中	訳	値(動的)	modules/soup/soup.c	Soup Engine
+off	OFF	訳	値(動的)	modules/soup/soup.c	Soup Engine
+%s %d%s	%s %d%s	そのまま	値(動的)	modules/soup/soup.c	書式指定つき
+FLM_%04d done, %ds	FLM_%04d 完了 (%d秒)	訳	値(動的)	modules/soup/soup.c	書式指定つき
+%04d failed: %s	%04d 失敗: %s	訳	値(動的)	modules/soup/soup.c	書式指定つき
+idle, %d done	待機 (%d枚)	訳	値(動的)	modules/soup/soup.c	書式指定つき
+%d ok / %d failed	%d成功 / %d失敗	訳	右側の表示(動的)	modules/soup/soup.c	書式指定つき
+SOUP - FILM OFF	SOUP - フィルム OFF	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+DIAL FILM  SET CHOOSE  INFO FAV  DEL CLOSE	ダイヤル 切替  SET 決定  INFO お気に入り  ゴミ箱 閉じる	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+DEVELOPING	現像中	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+Developing  %d%s	現像中  %d%s	訳	画面表示(動的)	modules/soup/soup_ui.c	Soup Engine ピッカー・書式指定つき
+Frame %d of %d	%d / %d 枚目	訳	画面表示(動的)	modules/soup/soup_ui.c	Soup Engine ピッカー・書式指定つき
+DIAL FILM LIST   DEL CLOSE	ダイヤル フィルム一覧   ゴミ箱 閉じる	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+DEVELOPED	現像完了	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+%d frame(s) in %d s	%d 枚を %d 秒で現像	訳	画面表示(動的)	modules/soup/soup_ui.c	Soup Engine ピッカー・書式指定つき
+SAVED IN THE FILM FOLDER ON THE CARD	カードの FILM フォルダーに保存しました	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+ANY KEY TO CONTINUE	いずれかのボタンで戻る	訳	画面表示	modules/soup/soup_ui.c	Soup Engine ピッカー
+ FILM 100% +99 	 現像 100% +99 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 進捗バッジ
+ FILM FAILED 	 現像失敗 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 進捗バッジ
+ FILM DONE 	 現像完了 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 進捗バッジ
+ FILM %d%s +%d 	 現像 %d%s +%d 	訳	画面表示(動的)	modules/soup/soup_ui.c	Soup Engine 進捗バッジ・書式指定つき
+ FILM %d%s 	 現像 %d%s 	訳	画面表示(動的)	modules/soup/soup_ui.c	Soup Engine 進捗バッジ・書式指定つき
+ FILM  LOADING 	 フィルム 読込中 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM   SET: ORIGINAL 	 フィルム  SET: 元画像 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM: STILL DEVELOPING 	 フィルム: 現像中です 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM: NO FILM VERSION OF THIS PHOTO 	 フィルム: 現像済み画像がありません 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM: SCREEN NOT READY 	 フィルム: 画面の準備中です 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM: NOT ENOUGH MEMORY 	 フィルム: メモリー不足です 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM: COULDN'T SHOW THE FILM VERSION 	 フィルム: フィルム画像を表示できません 	訳	画面表示	modules/soup/soup_ui.c	Soup Engine 再生切替
+ FILM: CAN'T TELL WHICH PHOTO THIS IS 	 フィルム: 表示中の写真を判別できません 	訳	画面表示	modules/soup/soup.c	Soup Engine 再生学習
+ FILM: START ON YOUR NEWEST PHOTO 	 フィルム: 最新の写真で SET を押してください 	訳	画面表示	modules/soup/soup.c	Soup Engine 再生学習
+ FILM: LEARNING 1 - OLDER PHOTO, THEN SET 	 フィルム: 学習 1 - 前の写真へ移り SET 	訳	画面表示	modules/soup/soup.c	Soup Engine 再生学習
+ FILM: LEARNING %d - OLDER PHOTO, THEN SET 	 フィルム: 学習 %d - 前の写真へ移り SET 	訳	画面表示(動的)	modules/soup/soup.c	Soup Engine 再生学習・書式指定つき
+ FILM: LEARNED 	 フィルム: 学習完了 	訳	画面表示	modules/soup/soup.c	Soup Engine 再生学習
+ FILM: COULDN'T LEARN - START ON NEWEST PHOTO 	 フィルム: 学習失敗 - 最新の写真からやり直し 	訳	画面表示	modules/soup/soup.c	Soup Engine 再生学習
+ FILM: COULDN'T LEARN - SEE ML/LOGS/SOUP.LOG 	 フィルム: 学習失敗 - SOUP.LOG を確認 	訳	画面表示	modules/soup/soup.c	Soup Engine 再生学習

@@ -360,15 +360,22 @@ static void test_dict_and_lang()
 
     /* 英語へ切替 → 即英語に戻る */
     ja_lang_set_enabled(0);
-    assert(!ja_lang_active());
+    assert(!ja_lang_active() && !ja_lang_ui_active());
     assert(!strcmp(T("Audio"), "Audio"));
     assert(!strcmp(T("Language"), "Language"));
+    assert(!strcmp(ja_translate_ui("Audio"), "Audio"));
 
     /* 日本語へ戻す → 即日本語に戻る */
     ja_lang_set_enabled(1);
-    assert(ja_lang_active());
+    assert(ja_lang_active() && ja_lang_ui_active());
     assert(!strcmp(T("Audio"), "音声"));
     ja_lang_set_drawing(0);
+    /* 描画中フラグが 0 でも ja_translate_ui は日本語を返し、T() は英語を返す */
+    assert(!ja_lang_active() && ja_lang_ui_active());
+    assert(!strcmp(T("Audio"), "Audio"));
+    assert(!strcmp(ja_translate_ui("Audio"), "音声"));
+    assert(!strcmp(ja_translate_ui("Soup Film"), "Soup フィルム"));
+    assert(ja_translate_ui(unk) == unk && ja_translate_ui(0) == 0 && !strcmp(ja_translate_ui(""), ""));
 
     /* Prefs メニュー登録と警告更新 */
     ja_lang_menu_init();

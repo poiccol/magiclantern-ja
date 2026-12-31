@@ -9,6 +9,10 @@
  * それ以外のとき (スクリプトからの値取得、英語設定、読み込み失敗時) は en をそのまま返す。 */
 const char *ja_translate(const char *en);
 
+/* メニュー外の直接画面描画向け (モジュールの進捗バッジ・ピッカー等)。
+ * 描画中フラグによらず、日本語が有効でフォント・辞書が読み込み済みのときだけ訳を返す。 */
+const char *ja_translate_ui(const char *en);
+
 #ifndef T
 #define T(s) ja_translate(s)
 #endif
@@ -22,8 +26,11 @@ void ja_utf8_trim(char *s);
 /* メニュー描画中フラグの切替 (menu_sem 保持中のみ 1 にする) */
 void ja_lang_set_drawing(int drawing);
 
-/* いま実際に日本語訳を返す状態か */
+/* いま実際に日本語訳を返す状態か (メニュー描画中) */
 int ja_lang_active(void);
+
+/* メニュー外の画面描画で日本語表示が使える状態か (日本語有効かつ読み込み済み) */
+int ja_lang_ui_active(void);
 
 /* 言語設定の取得・変更 (1 = 日本語, 0 = 英語) */
 int ja_lang_get_enabled(void);
