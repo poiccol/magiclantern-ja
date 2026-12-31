@@ -228,8 +228,67 @@ static inline int rbf_font_height(font *rbf_font) {
     return rbf_font->hdr.height;
 }
 //-------------------------------------------------------------------
+int utf8_next(const char **str)
+{
+    const uint8_t *p = (const uint8_t *) *str;
+    int c = *p++;
+
+    if (c >= 0xC2 && c <= 0xF4)
+    {
+        int len = c < 0xE0 ? 2 : c < 0xF0 ? 3 : 4;
+        int u = c & (0x7F >> len);
+        int i;
+        for (i = 1; i < len && (*p & 0xC0) == 0x80; i++)
+            u = u << 6 | (*p++ & 0x3F);
+
+        /* 長すぎる書き方は、続くバイトも一緒に捨てる (ML の記号に化けないように)。
+         * U+FFFF より上の字はフォントに入れられないので、同じ扱い */
+        int valid = i == len && len < 4 && !(len == 3 && u < 0x800) && !(u >= 0xD800 && u <= 0xDFFF);
+        c = valid ? JA_CHAR | u : JA_BAD_CHAR;
+    }
+
+    *str = (const char *) p;
+    return c;
+}
+
+static const uint8_t *ja_widths(const struct ja_font *ja)
+{
+    return (const uint8_t *) &ja->codes[ja->count];
+}
+
+/* 字の番号。無ければ -1 */
+static int ja_find(const struct ja_font *ja, int ch)
+{
+    int lo = 0, hi = ja ? ja->count - 1 : -1;
+    int code = ch & 0xFFFF;
+    while (lo <= hi)
+    {
+        int mid = (lo + hi) / 2;
+        if (ja->codes[mid] == code)
+            return mid;
+        if (ja->codes[mid] < code)
+            lo = mid + 1;
+        else
+            hi = mid - 1;
+    }
+    return -1;
+}
+
+static int ja_char_width(font *f, int ch)
+{
+    int i = ja_find(f->ja, ch);
+    return i < 0 ? f->hdr.height : ja_widths(f->ja)[i];
+}
+
 static inline int rbf_char_width(font *rbf_font, int ch) {
+    if (ch >= JA_CHAR)
+        return ja_char_width(rbf_font, ch);
     return rbf_font->wTable[ch];
+}
+
+/* 次の字の幅 (*str は進めない) */
+static inline int rbf_next_width(font *rbf_font, const char *str) {
+    return rbf_char_width(rbf_font, utf8_next(&str));
 }
 
 //-------------------------------------------------------------------
@@ -241,16 +300,16 @@ int rbf_str_width(font *rbf_font, const char *str) {
     // and return the length of the longest line
     while (*str)
     {
-        if (*str == '\n')
+        int ch = utf8_next(&str);
+        if (ch == '\n')
         {
             maxl = MAX(l, maxl);
             l = 0;
         }
         else
         {
-            l += rbf_char_width(rbf_font, *str);
+            l += rbf_char_width(rbf_font, ch);
         }
-        str++;
     }
     maxl = MAX(l, maxl);
 
@@ -260,18 +319,19 @@ int rbf_str_width(font *rbf_font, const char *str) {
 int rbf_str_clipped_width(font *rbf_font, const char *str, int maxlen) {
     int l = 0;
     // Calculate how long the string is in pixels (possibly clipped to 'maxlen')
-    while (*str && l+rbf_char_width(rbf_font, *str)<=maxlen)
-        l+=rbf_char_width(rbf_font, *str++);
+    while (*str && l+rbf_next_width(rbf_font, str)<=maxlen)
+        l+=rbf_char_width(rbf_font, utf8_next(&str));
 
     return l;
 }
 
 int rbf_strlen_clipped(font *rbf_font, const char *str, int maxlen) {
     int l = 0;
-    // Calculate how long the string is in characters (possibly clipped to 'maxlen')
+    // Calculate how long the string is in bytes (possibly clipped to 'maxlen')
+    // 字の途中では切らない
     char* str0 = (char*) str;
-    while (*str && l+rbf_char_width(rbf_font, *str)<=maxlen)
-        l+=rbf_char_width(rbf_font, *str++);
+    while (*str && l+rbf_next_width(rbf_font, str)<=maxlen)
+        l+=rbf_char_width(rbf_font, utf8_next(&str));
 
     return str - str0;
 }
@@ -351,7 +411,44 @@ static void FAST font_draw_char_shadow(font *rbf_font, int x, int y, char *cdata
 }
 
 //-------------------------------------------------------------------
+/* 日本語の字を描く。フォントに無い字は四角い印。文字送りを返す */
+static int ja_draw_char(font *rbf_font, int x, int y, int ch, int fontspec)
+{
+    const struct ja_font *ja = rbf_font->ja;
+    int height = rbf_font->hdr.height;
+    int i = ja_find(ja, ch);
+    int width = i < 0 ? height : ja_widths(ja)[i];
+
+    /* 下の関数は横の範囲を調べず、影は下に1行はみ出すことがある。
+     * 描けるメモリの外にかかる字は描かない (見える画面はその内側にある) */
+    if (x < BMP_W_MINUS || x + width > BMP_W_PLUS || y < BMP_H_MINUS || y + height > BMP_H_PLUS)
+        return width;
+
+    if (i >= 0)
+    {
+        char *cdata = (char *) &ja_widths(ja)[ja->count + i * ja->stride * height];
+        if (fontspec & SHADOW_MASK)
+            font_draw_char_shadow(rbf_font, x, y, cdata, ja->stride * 8, height, width, fontspec);
+        else
+            font_draw_char(rbf_font, x, y, cdata, ja->stride * 8, height, width, fontspec);
+    }
+    else
+    {
+        int bg = BG_COLOR(fontspec);
+        if (bg != NO_BG_ERASE && !(fontspec & SHADOW_MASK))
+            bmp_fill(bg, x, y, width, height);
+        int m = height / 8 + 1;
+        bmp_draw_rect(FG_COLOR(fontspec), x + m, y + m, width - 2 * m, height - 2 * m);
+    }
+    ml_refresh_display_needed = 1;
+    return width;
+}
+
+//-------------------------------------------------------------------
 static int FAST rbf_draw_char(font *rbf_font, int x, int y, int ch, int fontspec) {
+    if (ch >= JA_CHAR)
+        return ja_draw_char(rbf_font, x, y, ch, fontspec);
+
     // Get char data pointer
     char* cdata = rbf_font_char(rbf_font, ch);
     
@@ -388,7 +485,7 @@ static int rbf_draw_string_c(font *rbf_font, int x, int y, const char *str, int 
               i++;
               continue;
           }
-          l+=rbf_draw_char(rbf_font, x+l, y, *str++, (i==c)?fontspec1:fontspec2);
+          l+=rbf_draw_char(rbf_font, x+l, y, utf8_next(&str), (i==c)?fontspec1:fontspec2);
           ++i;
      }
      return l;
@@ -419,13 +516,14 @@ static int rbf_draw_clipped_string(font *rbf_font, int x, int y, const char *str
         /* first non-letter (indent) can't be stretched (to render bullet points correctly) */
         /* monospaced fonts are condensed uniformly */
         int bins = 0;
-        char* c = (char*) str;
+        const char* c = str;
+        const char* next = str;
         int indent = 1;
-        while (*c && *(c+1))    /* note: last char should not be stretched */
+        while (*c && (utf8_next(&next), *next))    /* note: last char should not be stretched */
         {
             if (*c != ' ' && *c != '*') indent = 0;
             bins += is_mono ? 3 : indent ? 0 : space < 0 ? 1 : *c == ' ' ? 10 : 2;
-            c++;
+            c = next;
         }
         
         /* use Bresenham line-drawing algorithm to divide space with integer-only math */
@@ -443,12 +541,13 @@ static int rbf_draw_clipped_string(font *rbf_font, int x, int y, const char *str
         // Draw chars from string up to max pixel length
         indent = 1;
         int condensed = 0;
-        while (*str && l+rbf_char_width(rbf_font, *str)<=maxlen)
+        while (*str && l+rbf_next_width(rbf_font, str)<=maxlen)
         {
-            l += rbf_draw_char(rbf_font, x+l, y, *str, fontspec | (condensed ? FONT_CONDENSED : 0) );
+            next = str;
+            l += rbf_draw_char(rbf_font, x+l, y, utf8_next(&next), fontspec | (condensed ? FONT_CONDENSED : 0) );
             int l0 = l;
 
-            if (*(str+1))
+            if (*next)
             {
                 /* Bresenham step */
                 if (*str != ' ' && *str != '*') indent = 0;
@@ -474,15 +573,15 @@ static int rbf_draw_clipped_string(font *rbf_font, int x, int y, const char *str
                 bmp_fill(bg, x+l0, y, l-l0, rbf_font->hdr.height);
             }
             
-            i++; str++;
+            i++; str = next;
         }
     }
     else
     {
         // Draw chars from string up to max pixel length
-        while (*str && l+rbf_char_width(rbf_font, *str)<=maxlen)
+        while (*str && l+rbf_next_width(rbf_font, str)<=maxlen)
         {
-            l+=rbf_draw_char(rbf_font, x+l, y, *str++, fontspec);
+            l+=rbf_draw_char(rbf_font, x+l, y, utf8_next(&str), fontspec);
             i++;
         }
     }

@@ -65,6 +65,19 @@ typedef struct {
     int intline;                // interline spacing (not used)
 } font_hdr;
 
+/* 日本語フォント (ML/FONTS/MPLUS??.MJF) のファイルの先頭。形式は tools/ja/make_font.py */
+struct ja_font {
+    char magic[4];              // "MLJF"
+    uint8_t version;
+    uint8_t height;             // 組み合わせる RBF フォントと同じ高さ
+    uint8_t stride;             // 絵の1行のバイト数
+    uint8_t zero;
+    uint16_t count;             // 字の数
+    uint16_t zero2;
+    uint32_t crc;
+    uint16_t codes[];           // Unicode (小さい順)。続けて uint8_t 文字送り[count]、字の絵
+};
+
 typedef struct _font {
     font_hdr hdr;
 
@@ -83,6 +96,9 @@ typedef struct _font {
     // Current size of the cTable data
     int cTableSize;
     int cTableSizeMax;                // max size of cTable (max size currently allocated)
+
+    // 日本語の字。読み込んでいなければ 0 で、日本語は四角い印になる
+    const struct ja_font *ja;
 } font;
 
 //-------------------------------------------------------------------
@@ -92,6 +108,13 @@ extern int rbf_str_clipped_width(font *rbf_font, const char *str, int maxlen);
 extern int rbf_strlen_clipped(font *rbf_font, const char *str, int maxlen);
 extern int rbf_draw_string(font *rbf_font, int x, int y, const char *str, int cl);
 //-------------------------------------------------------------------
+
+/* 文字列から次の1字を取り出して *str を進める。*str が終端の 0 を指すときは呼ばない。
+ * 1バイトの字 (ASCII と 0x7F〜0x9F の ML の記号) はその値、UTF-8 の字は JA_CHAR | Unicode を返す。
+ * 途中で切れた・壊れた UTF-8 はまとめて1字の JA_BAD_CHAR になる。終端の 0 より先は読まない。 */
+#define JA_CHAR     0x10000
+#define JA_BAD_CHAR (JA_CHAR | 0xFFFD)
+extern int utf8_next(const char **str);
 
 /* to be called at startup, before init funcs */
 void _load_fonts();
