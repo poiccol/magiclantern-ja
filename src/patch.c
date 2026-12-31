@@ -308,8 +308,8 @@ static MENU_UPDATE_FUNC(patch_update)
     }
     else
     {
-        MENU_SET_HELP("%s.", "NONE");
-        MENU_SET_RINFO("%s", "NONE");
+        MENU_SET_HELP("%s.", T("NONE"));
+        MENU_SET_RINFO("%s", T("NONE"));
     }
 
     /* ROM patches are considered invasive, display them with orange icon */

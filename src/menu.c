@@ -2299,6 +2299,7 @@ static char* menu_help_get_line(const char* help, int line, char buf[MENU_MAX_HE
     // return the substring from "start" to "end"
     int len = MIN(MENU_MAX_HELP_LEN, end - start + 1);
     snprintf(buf, len, "%s", start);
+    ja_utf8_trim(buf);
     return buf;
 }
 
@@ -2330,7 +2331,7 @@ static void pickbox_draw(struct menu_entry * entry, int x0, int y0)
     int w = 100;
     for (int i = lo; i <= hi; i++)
     {
-        w = MAX(w, font_large.width * strlen(pickbox_string(entry, i)));
+        w = MAX(w, bmp_string_width(FONT_LARGE, T(pickbox_string(entry, i))));
     }
 
     // don't draw the pickbox out of the screen
@@ -2358,7 +2359,7 @@ static void pickbox_draw(struct menu_entry * entry, int x0, int y0)
         int y = y0 + (i-lo) * 32;
         if (i == sel)
             selection_bar_backend(MENU_BAR_COLOR, 45, x0-16, y, w, 32);
-        bmp_printf(fnt, x0, y, pickbox_string(entry, i));
+        bmp_printf(fnt, x0, y, "%s", T(pickbox_string(entry, i)));
     }
     
     /*
@@ -2397,8 +2398,16 @@ static int check_default_warnings(struct menu_entry * entry, char* warning)
         {
             if (!MENU_INT(entry->parent))   /* is the master menu entry disabled? if so, gray out the entire submenu */
             {
-                int is_plural = entry->parent->name[strlen(entry->parent->name)-1] == 's';
-                snprintf(warning, MENU_MAX_WARNING_LEN, "%s %s disabled.", entry->parent->name, is_plural ? "are" : "is");
+                if (ja_lang_active())
+                {
+                    snprintf(warning, MENU_MAX_WARNING_LEN, T("%s is disabled."), T(entry->parent->name));
+                    ja_utf8_trim(warning);
+                }
+                else
+                {
+                    int is_plural = entry->parent->name[strlen(entry->parent->name)-1] == 's';
+                    snprintf(warning, MENU_MAX_WARNING_LEN, "%s %s disabled.", entry->parent->name, is_plural ? "are" : "is");
+                }
                 return MENU_WARN_NOT_WORKING;
             }
         }
@@ -2406,73 +2415,76 @@ static int check_default_warnings(struct menu_entry * entry, char* warning)
     
     // default warnings
          if (DEPENDS_ON(DEP_GLOBAL_DRAW) && !get_global_draw())
-        snprintf(warning, MENU_MAX_WARNING_LEN, GDR_WARNING_MSG);
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T(GDR_WARNING_MSG));
     else if (DEPENDS_ON(DEP_MOVIE_MODE) && !is_movie_mode())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature only works in movie mode.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature only works in movie mode."));
     else if (DEPENDS_ON(DEP_PHOTO_MODE) && is_movie_mode())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature only works in photo mode.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature only works in photo mode."));
     else if (DEPENDS_ON(DEP_LIVEVIEW) && !lv)
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature only works in LiveView.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature only works in LiveView."));
     else if (DEPENDS_ON(DEP_NOT_LIVEVIEW) && lv)
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature does not work in LiveView.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature does not work in LiveView."));
     else if (DEPENDS_ON(DEP_AUTOFOCUS) && is_manual_focus())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires autofocus enabled.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature requires autofocus enabled."));
     else if (DEPENDS_ON(DEP_MANUAL_FOCUS) && !is_manual_focus())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires manual focus.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature requires manual focus."));
     else if (DEPENDS_ON(DEP_CFN_AF_HALFSHUTTER) && cfn_get_af_button_assignment() != AF_BTN_HALFSHUTTER && !is_manual_focus())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "Set AF to Half-Shutter from Canon menu (CFn / custom ctrl), or use MF.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("Set AF to Half-Shutter from Canon menu (CFn / custom ctrl), or use MF."));
 #if !defined(CONFIG_NO_HALFSHUTTER_AF_IN_LIVEVIEW)
     else if (DEPENDS_ON(DEP_CFN_AF_BACK_BUTTON) && cfn_get_af_button_assignment() == AF_BTN_HALFSHUTTER && !is_manual_focus())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "Set AF to back btn (*) from Canon menu (CFn / custom ctrl), or use MF.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("Set AF to back btn (*) from Canon menu (CFn / custom ctrl), or use MF."));
 #endif
     else if (DEPENDS_ON(DEP_EXPSIM) && lv && !lv_luma_is_accurate())
-        snprintf(warning, MENU_MAX_WARNING_LEN, EXPSIM_WARNING_MSG);
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T(EXPSIM_WARNING_MSG));
     //~ else if (DEPENDS_ON(DEP_NOT_EXPSIM) && lv && lv_luma_is_accurate())
         //~ snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires ExpSim disabled.");
     else if (DEPENDS_ON(DEP_MANUAL_FOCUS) && !is_manual_focus())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires manual focus.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature requires manual focus."));
     else if (DEPENDS_ON(DEP_CHIPPED_LENS) && !lens_info.lens_exists)
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires a chipped (electronic) lens.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature requires a chipped (electronic) lens."));
     else if (DEPENDS_ON(DEP_M_MODE) && shooting_mode != SHOOTMODE_M)
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires Manual (M) mode.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature requires Manual (M) mode."));
     else if (DEPENDS_ON(DEP_MANUAL_ISO) && !lens_info.raw_iso)
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires manual ISO.");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature requires manual ISO."));
     else if (DEPENDS_ON(DEP_SOUND_RECORDING) && !sound_recording_enabled())
-        snprintf(warning, MENU_MAX_WARNING_LEN, (was_sound_recording_disabled_by_fps_override() && !fps_should_record_wav()) ? 
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T((was_sound_recording_disabled_by_fps_override() && !fps_should_record_wav()) ? 
             "Sound recording was disabled by FPS override." :
             "Sound recording is disabled. Enable it from Canon menu."
-        );
+        ));
     else if (DEPENDS_ON(DEP_NOT_SOUND_RECORDING) && sound_recording_enabled())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "Disable sound recording from Canon menu!");
+        snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("Disable sound recording from Canon menu!"));
     else if (DEPENDS_ON(DEP_CONTINUOUS_AF) && !is_continuous_af())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires %s AF enabled.", is_movie_mode() ? "movie servo" : "continuous");
+        snprintf(warning, MENU_MAX_WARNING_LEN, T("This feature requires %s AF enabled."), T(is_movie_mode() ? "movie servo" : "continuous"));
     else if (DEPENDS_ON(DEP_NOT_CONTINUOUS_AF) && is_continuous_af())
-        snprintf(warning, MENU_MAX_WARNING_LEN, "This feature requires %s AF disabled.", is_movie_mode() ? "movie servo" : "continuous");
+        snprintf(warning, MENU_MAX_WARNING_LEN, T("This feature requires %s AF disabled."), T(is_movie_mode() ? "movie servo" : "continuous"));
     
     if (warning[0]) 
+    {
+        ja_utf8_trim(warning);
         return MENU_WARN_NOT_WORKING;
+    }
     
     if (entry->selected) // check recommendations
     {
              if (WORKS_BEST_IN(DEP_GLOBAL_DRAW) && !get_global_draw())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with GlobalDraw enabled.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best with GlobalDraw enabled."));
         else if (WORKS_BEST_IN(DEP_MOVIE_MODE) && !is_movie_mode())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best in movie mode.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best in movie mode."));
         else if (WORKS_BEST_IN(DEP_PHOTO_MODE) && is_movie_mode())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best in photo mode.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best in photo mode."));
         else if (WORKS_BEST_IN(DEP_LIVEVIEW) && !lv)
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best in LiveView.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best in LiveView."));
         else if (WORKS_BEST_IN(DEP_NOT_LIVEVIEW) && lv)
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best outside LiveView.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best outside LiveView."));
         else if (WORKS_BEST_IN(DEP_AUTOFOCUS) && is_manual_focus())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with autofocus enabled.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best with autofocus enabled."));
         else if (WORKS_BEST_IN(DEP_MANUAL_FOCUS) && !is_manual_focus())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with manual focus.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best with manual focus."));
         else if (WORKS_BEST_IN(DEP_CFN_AF_HALFSHUTTER) && cfn_get_af_button_assignment() != AF_BTN_HALFSHUTTER && !is_manual_focus())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "Set AF to Half-Shutter from Canon menu (CFn / custom ctrl).");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("Set AF to Half-Shutter from Canon menu (CFn / custom ctrl)."));
 #if !defined(CONFIG_NO_HALFSHUTTER_AF_IN_LIVEVIEW)
         else if (WORKS_BEST_IN(DEP_CFN_AF_BACK_BUTTON) && cfn_get_af_button_assignment() == AF_BTN_HALFSHUTTER && !is_manual_focus())
-            snprintf(warning, MENU_MAX_WARNING_LEN, "Set AF to back btn (*) from Canon menu (CFn / custom ctrl).");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("Set AF to back btn (*) from Canon menu (CFn / custom ctrl)."));
 #endif
         //~ else if (WORKS_BEST_IN(DEP_EXPSIM) && lv && !lv_luma_is_accurate())
             //~ snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with ExpSim enabled.");
@@ -2481,9 +2493,9 @@ static int check_default_warnings(struct menu_entry * entry, char* warning)
         //~ else if (WORKS_BEST_IN(DEP_CHIPPED_LENS) && !lens_info.name[0])
             //~ snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with a chipped (electronic) lens.");
         else if (WORKS_BEST_IN(DEP_M_MODE) && shooting_mode != SHOOTMODE_M)
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best in Manual (M) mode.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best in Manual (M) mode."));
         else if (WORKS_BEST_IN(DEP_MANUAL_ISO) && !lens_info.raw_iso)
-            snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with manual ISO.");
+            snprintf(warning, MENU_MAX_WARNING_LEN, "%s", T("This feature works best with manual ISO."));
         //~ else if (WORKS_BEST_IN(DEP_SOUND_RECORDING) && !sound_recording_enabled())
             //~ snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with sound recording enabled.");
         //~ else if (WORKS_BEST_IN(DEP_NOT_SOUND_RECORDING) && sound_recording_enabled())
@@ -2494,7 +2506,10 @@ static int check_default_warnings(struct menu_entry * entry, char* warning)
             //~ snprintf(warning, MENU_MAX_WARNING_LEN, "This feature works best with %s AF disabled.", is_movie_mode() ? "movie servo" : "continuous");
 
         if (warning[0]) 
+        {
+            ja_utf8_trim(warning);
             return MENU_WARN_ADVICE;
+        }
     }
     
     return MENU_WARN_NONE;
@@ -2537,11 +2552,13 @@ entry_default_display_info(
     info->enabled = entry_guess_enabled(entry);
     info->warning_level = check_default_warnings(entry, warning);
     
-    snprintf(name, sizeof(name), "%s", entry->name);
+    snprintf(name, sizeof(name), "%s", T(entry->name));
+    ja_utf8_trim(name);
 
     if (entry->choices && SELECTED_INDEX(entry) >= 0 && SELECTED_INDEX(entry) < NUM_CHOICES(entry))
     {
-        STR_APPEND(value, "%s", entry->choices[SELECTED_INDEX(entry)]);
+        STR_APPEND(value, "%s", T(entry->choices[SELECTED_INDEX(entry)]));
+        ja_utf8_trim(value);
     }
 
     else if (IS_ML_PTR(entry->priv) &&
@@ -2578,7 +2595,7 @@ entry_default_display_info(
                 }
                 case UNIT_ISO:
                 {
-                    if (!MEM(entry->priv)) { STR_APPEND(value, "Auto"); }
+                    if (!MEM(entry->priv)) { STR_APPEND(value, "%s", T("Auto")); }
                     else { STR_APPEND(value, "%d", raw2iso(MEM(entry->priv))); }
                     break;
                 }
@@ -2734,46 +2751,54 @@ entry_print(
             !edit_mode &&                        /* show unmodified entry when editing */
        1)
     {
-        /* use a smaller font */
+        /* use a smaller font (28px has no Japanese glyphs, so use 23px when Japanese is active) */
         use_small_font = 1;
         x_font_offset = 28;
-        fnt = (fnt & ~FONT_MASK) | FONT_MED_LARGE;
+        fnt = (fnt & ~FONT_MASK) | (ja_lang_active() ? FONT_MED : FONT_MED_LARGE);
         y_font_offset = (h - (int)fontspec_font(fnt)->height) / 2;
 
         /* in My Menu and Recent menu, we will include the submenu name in the original entry */
         if (my_menu->selected)// || mru_menu->selected)
         {
             /* how much space we have to print our stuff? (we got some extra because of the smaller font) */
+            const char *parent_name = T(entry->parent_menu->name);
             int max_len = w;
             int current_len = bmp_string_width(fnt, info->name);
-            int extra_len = bmp_strlen_clipped(fnt, entry->parent_menu->name, max_len - current_len - 50);
+            int extra_len = bmp_strlen_clipped(fnt, parent_name, MAX(0, max_len - current_len - 50));
 
             /* try to modify the name to show where it's coming from */
-            char new_name[100];
+            char new_name[160];
             new_name[0] = 0;
             
-            if (extra_len >= 5)
+            if (extra_len >= 3)
             {
                 /* we have some space to show the menu where the original entry is coming from */
                 /* (or at least some part of it) */
-                snprintf(new_name, MIN(extra_len + 1, sizeof(new_name)), "%s", entry->parent_menu->name);
+                snprintf(new_name, MIN(extra_len + 1, (int)sizeof(new_name)), "%s", parent_name);
+                ja_utf8_trim(new_name);
                 STR_APPEND(new_name, " - ");
             }
 
             /* print the original name */
             STR_APPEND(new_name, "%s", info->name);
+            ja_utf8_trim(new_name);
 
-            /* if it's too long, add some dots */
-            if ((int)strlen(new_name) > max_len)
+            /* if it's too wide, clip safely at UTF-8 boundary and add dots */
+            if (bmp_string_width(fnt, new_name) > max_len)
             {
-                new_name[max_len-1] = new_name[max_len-2] = new_name[max_len-3] = '.';
-                new_name[max_len] = 0;
+                int dots_w = bmp_string_width(fnt, "...");
+                int cut = bmp_strlen_clipped(fnt, new_name, MAX(0, max_len - dots_w));
+                if (cut > (int)sizeof(new_name) - 4)
+                    cut = (int)sizeof(new_name) - 4;
+                new_name[cut] = 0;
+                ja_utf8_trim(new_name);
+                STR_APPEND(new_name, "...");
             }
 
             bmp_printf(
                 fnt,
                 x, y + y_font_offset,
-                new_name
+                "%s", new_name
             );
             
             /* don't indent */
@@ -2787,7 +2812,7 @@ entry_print(
     bmp_printf(
         fnt,
         x + x_font_offset, y + y_font_offset,
-        info->name
+        "%s", info->name
     );
 
 skip_name:
@@ -2800,7 +2825,7 @@ skip_name:
         fnt = MENU_FONT_GRAY;
     
     if (use_small_font)
-        fnt = (fnt & ~FONT_MASK) | FONT_MED_LARGE;
+        fnt = (fnt & ~FONT_MASK) | (ja_lang_active() ? FONT_MED : FONT_MED_LARGE);
     
     // far right end
     int x_end = in_submenu ? x + g_submenu_width - SUBMENU_OFFSET : 717;
@@ -2947,7 +2972,7 @@ skip_name:
         if (entry->help)
         {
             /* if there are multiple help lines, pick the one that matches current choice */
-            help1 = menu_help_get_line(entry->help, SELECTED_INDEX(entry), help1_buf);
+            help1 = menu_help_get_line(T(entry->help), SELECTED_INDEX(entry), help1_buf);
         }
         else
         {
@@ -2972,7 +2997,7 @@ skip_name:
         else if (entry->help2)
         {
             /* pick help line according to selected choice */
-            help2 = menu_help_get_line(entry->help2, SELECTED_INDEX(entry), help2_buf);
+            help2 = menu_help_get_line(T(entry->help2), SELECTED_INDEX(entry), help2_buf);
         }
         
         if (!help2 || !help2[0]) // default help just list the choices
@@ -2985,7 +3010,8 @@ skip_name:
                 {
                     int len = bmp_string_width(FONT_MED, help2_buf);
                     if (len > 700) break;
-                    STR_APPEND(help2_buf, "%s%s", pickbox_string(entry, i), i < entry->max ? " / " : ".");
+                    STR_APPEND(help2_buf, "%s%s", T(pickbox_string(entry, i)), i < entry->max ? " / " : (ja_lang_active() ? "" : "."));
+                    ja_utf8_trim(help2_buf);
                 }
                 help_color = 50;
                 help2 = help2_buf;
@@ -3075,7 +3101,7 @@ menu_post_display()
              5,  MENU_HELP_Y_POS_2, 
                 //~ CUSTOMIZE_MODE_HIDING ? "Press SET to show/hide items you don't use.                 " :
                 //~ CUSTOMIZE_MODE_MYMENU ? "Press SET to choose your favorite items for MyMenu.         " : ""
-                "Press SET to choose MyMenu items or hide what you don't use."
+                "%s", T("Press SET to choose MyMenu items or hide what you don't use.")
         );
     }
 }
@@ -3447,6 +3473,23 @@ menu_display(
 )
 {
     struct menu_entry * entry = menu->children;
+
+    /* 言語切替時にも項目名と値の境界位置を合わせる */
+    int saved_split_pos = menu->split_pos;
+    if (menu->split_pos < 0)
+    {
+        int sp = (menu == my_menu || menu == mod_menu) ? -20
+               : streq(menu->name, "Modules") ? -11 : -16;
+        for (struct menu_entry * e = menu->children; e; e = e->next)
+        {
+            if (is_visible(e) && e->name)
+            {
+                sp = -MAX(-sp, bmp_string_width(FONT_LARGE, T(e->name)) / 20 + 2);
+                if (-sp > 28) sp = -28;
+            }
+        }
+        menu->split_pos = sp;
+    }
     
     //hide upper menu for vscroll
     int pos = get_menu_selected_pos(menu);
@@ -3560,6 +3603,7 @@ menu_display(
     }
 
 end:
+    menu->split_pos = saved_split_pos;
     // all menus displayed, now some extra stuff
     menu_post_display();
 }
@@ -3946,8 +3990,8 @@ show_hidden_items(struct menu * menu, int force_clear)
     // show any items that may be hidden
     if (!menu_lv_transparent_mode)
     {
-        char hidden_msg[100];
-        snprintf(hidden_msg, sizeof(hidden_msg), "Hidden: ");
+        char hidden_msg[160];
+        snprintf(hidden_msg, sizeof(hidden_msg), "%s", T("Hidden: "));
         int hidden_count = 0;
 
         for (struct menu_entry * entry = menu->children; entry; entry = entry->next)
@@ -3956,21 +4000,30 @@ show_hidden_items(struct menu * menu, int force_clear)
             if (HAS_HIDDEN_FLAG(entry) && !streq(entry->name, "(empty)"))
             {
                 if (hidden_count) { STR_APPEND(hidden_msg, ", "); }
-                int len = strlen(hidden_msg);
-                STR_APPEND(hidden_msg, "%s", entry->name);
-                while (isspace(hidden_msg[strlen(hidden_msg)-1])) hidden_msg[strlen(hidden_msg)-1] = '\0';
-                while (ispunct(hidden_msg[strlen(hidden_msg)-1])) hidden_msg[strlen(hidden_msg)-1] = '\0';
-                hidden_msg[MIN(len+15, (int)sizeof(hidden_msg)-1)] = '\0';
+                int len = (int)strlen(hidden_msg);
+                STR_APPEND(hidden_msg, "%s", T(entry->name));
+                ja_utf8_trim(hidden_msg);
+                while (strlen(hidden_msg) > 0 && isspace((uint8_t)hidden_msg[strlen(hidden_msg)-1])) hidden_msg[strlen(hidden_msg)-1] = '\0';
+                while (strlen(hidden_msg) > 0 && ispunct((uint8_t)hidden_msg[strlen(hidden_msg)-1])) hidden_msg[strlen(hidden_msg)-1] = '\0';
+                if ((int)strlen(hidden_msg) > len + 30)
+                {
+                    hidden_msg[MIN(len + 30, (int)sizeof(hidden_msg) - 1)] = '\0';
+                    ja_utf8_trim(hidden_msg);
+                }
                 hidden_count++;
             }
         }
-        STR_APPEND(hidden_msg, customize_mode ? "." : " (Prefs->Customize).");
+        STR_APPEND(hidden_msg, "%s", customize_mode ? "." : T(" (Prefs->Customize)."));
+        ja_utf8_trim(hidden_msg);
         
-        unsigned maxlen = bmp_strlen_clipped(FONT_MED, hidden_msg, 700);
-        if (strlen(hidden_msg) > maxlen)
+        if (bmp_string_width(FONT_MED, hidden_msg) > 700)
         {
-            hidden_msg[maxlen-1] = hidden_msg[maxlen-2] = hidden_msg[maxlen-3] = '.';
+            int dots_w = bmp_string_width(FONT_MED, "...");
+            unsigned maxlen = bmp_strlen_clipped(FONT_MED, hidden_msg, MAX(0, 700 - dots_w));
+            if (maxlen > sizeof(hidden_msg) - 4) maxlen = sizeof(hidden_msg) - 4;
             hidden_msg[maxlen] = '\0';
+            ja_utf8_trim(hidden_msg);
+            STR_APPEND(hidden_msg, "...");
         }
 
         int hidden_pos_y = 410;
@@ -3981,7 +4034,7 @@ show_hidden_items(struct menu * menu, int force_clear)
             bmp_printf(
                 SHADOW_FONT(FONT(FONT_MED, customize_mode ? MENU_WARNING_COLOR : COLOR_ORANGE , MENU_BG_COLOR_HEADER_FOOTER)), 
                  10, hidden_pos_y, 
-                 hidden_msg
+                 "%s", hidden_msg
             );
         }
     }
@@ -4063,7 +4116,11 @@ void menus_display(
     }
     #endif
 
+    ja_lang_ensure_loaded();
+
     take_semaphore( menu_sem, 0 );
+    /* ジャンキーモードは英字の省略処理を使うため、通常メニュー描画時のみ翻訳を有効にする */
+    ja_lang_set_drawing(!junkie_mode);
 
     // will override them only if rack focus items are selected
     reset_override_zoom_buttons();
@@ -4117,7 +4174,20 @@ void menus_display(
                     //~ bmp_printf(FONT_MED, 720 - strlen(menu->name)*font_med.width, 50, menu->name);
                 //~ else
                 if (!junkie_mode)
-                    bmp_printf(FONT(FONT_CANON, fg, NO_BG_ERASE), 5, y, "%s", menu->name);
+                {
+                    const char *tname = T(menu->name);
+                    if (ja_has_non_ascii(tname))
+                    {
+                        if (bmp_string_width(FONT_LARGE, tname) <= 142)
+                            bmp_printf(FONT(FONT_LARGE, fg, NO_BG_ERASE), 5, y + 5, "%s", tname);
+                        else
+                            bmp_printf(FONT(FONT_MED, fg, NO_BG_ERASE) | FONT_TEXT_WIDTH(142), 5, y + 9, "%s", tname);
+                    }
+                    else
+                    {
+                        bmp_printf(FONT(FONT_CANON, fg, NO_BG_ERASE), 5, y, "%s", tname);
+                    }
+                }
                 
                 int x1 = x - 1;
                 int x2 = x1 + icon_spacing + 2;
@@ -4197,6 +4267,7 @@ void menus_display(
         show_vscroll(submenu);
     }
     
+    ja_lang_set_drawing(0);
     give_semaphore( menu_sem );
 }
 
@@ -4258,7 +4329,11 @@ submenu_display(struct menu *submenu)
         w = 720 - 2 * bx;
         bmp_fill(MENU_BG_COLOR_HEADER_FOOTER,  bx,  by, w, 40);
         bmp_fill(COLOR_BLACK,  bx,  by + 40, w, h-40);
-        bmp_printf(FONT(FONT_CANON, COLOR_WHITE, NO_BG_ERASE),  bx + 15,  by + 2, "%s", submenu->name);
+        const char *stname = T(submenu->name);
+        if (ja_has_non_ascii(stname))
+            bmp_printf(FONT(FONT_LARGE, COLOR_WHITE, NO_BG_ERASE) | FONT_TEXT_WIDTH(MAX(100, w - 65)), bx + 15, by + 4, "%s", stname);
+        else
+            bmp_printf(FONT(FONT_CANON, COLOR_WHITE, NO_BG_ERASE),  bx + 15,  by + 2, "%s", stname);
 
         for (int i = 0; i < 5; i++)
             bmp_draw_rect(45,  bx - i,  by - i, w + i * 2, h + i * 2);
@@ -5532,6 +5607,8 @@ menu_init( void )
     m = menu_find_by_name( "Help", 0 );
     ASSERT(m);
     m->no_name_lookup = 1;
+
+    ja_lang_menu_init();
 }
 
 /*

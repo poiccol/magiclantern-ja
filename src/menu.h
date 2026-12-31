@@ -35,6 +35,7 @@
 
 #include <stdint.h>
 #include <stdbool.h>
+#include "ja_lang.h"
 
 #define MENU_FONT           FONT(FONT_LARGE,COLOR_WHITE,COLOR_BLACK)
 #define MENU_FONT_SEL       MENU_FONT
@@ -72,37 +73,54 @@ struct menu_display_info
     // etc
 };
 
-#define MENU_MAX_NAME_LEN 35
-#define MENU_MAX_VALUE_LEN 35
-#define MENU_MAX_SHORT_NAME_LEN 15
-#define MENU_MAX_SHORT_VALUE_LEN 15
-#define MENU_MAX_HELP_LEN 100
-#define MENU_MAX_WARNING_LEN 100
-#define MENU_MAX_RINFO_LEN 30
+#define MENU_MAX_NAME_LEN 64
+#define MENU_MAX_VALUE_LEN 64
+#define MENU_MAX_SHORT_NAME_LEN 24
+#define MENU_MAX_SHORT_VALUE_LEN 24
+#define MENU_MAX_HELP_LEN 160
+#define MENU_MAX_WARNING_LEN 160
+#define MENU_MAX_RINFO_LEN 48
 
-#define MENU_SET_NAME(fmt, ...)        snprintf(info->name,        MENU_MAX_NAME_LEN,        fmt, ## __VA_ARGS__)
-#define MENU_SET_VALUE(fmt, ...)       snprintf(info->value,       MENU_MAX_VALUE_LEN,       fmt, ## __VA_ARGS__)
-#define MENU_SET_SHORT_NAME(fmt, ...)  snprintf(info->short_name,  MENU_MAX_SHORT_NAME_LEN,  fmt, ## __VA_ARGS__)
-#define MENU_SET_SHORT_VALUE(fmt, ...) snprintf(info->short_value, MENU_MAX_SHORT_VALUE_LEN, fmt, ## __VA_ARGS__)
-#define MENU_SET_RINFO(fmt, ...)       snprintf(info->rinfo,       MENU_MAX_RINFO_LEN,       fmt, ## __VA_ARGS__)
+#define MENU_SET_NAME(fmt, ...)        do { snprintf(info->name,        MENU_MAX_NAME_LEN,        T(fmt), ## __VA_ARGS__); ja_utf8_trim(info->name); } while (0)
+#define MENU_SET_VALUE(fmt, ...)       do { snprintf(info->value,       MENU_MAX_VALUE_LEN,       T(fmt), ## __VA_ARGS__); ja_utf8_trim(info->value); } while (0)
+#define MENU_SET_SHORT_NAME(fmt, ...)  do { snprintf(info->short_name,  MENU_MAX_SHORT_NAME_LEN,  T(fmt), ## __VA_ARGS__); ja_utf8_trim(info->short_name); } while (0)
+#define MENU_SET_SHORT_VALUE(fmt, ...) do { snprintf(info->short_value, MENU_MAX_SHORT_VALUE_LEN, T(fmt), ## __VA_ARGS__); ja_utf8_trim(info->short_value); } while (0)
+#define MENU_SET_RINFO(fmt, ...)       do { snprintf(info->rinfo,       MENU_MAX_RINFO_LEN,       T(fmt), ## __VA_ARGS__); ja_utf8_trim(info->rinfo); } while (0)
 #define MENU_SET_SHIDDEN(state)        entry->shidden=state
 
-#define MENU_APPEND_VALUE(fmt, ...)    snprintf(info->value + strlen(info->value),   MENU_MAX_VALUE_LEN - strlen(info->value),     fmt,    ## __VA_ARGS__)
-#define MENU_APPEND_RINFO(fmt, ...)    snprintf(info->rinfo + strlen(info->rinfo),   MENU_MAX_RINFO_LEN - strlen(info->rinfo),     fmt,    ## __VA_ARGS__)
+#define MENU_APPEND_VALUE(fmt, ...)    do { \
+                                           size_t _ml = strlen(info->value); \
+                                           if (_ml < MENU_MAX_VALUE_LEN - 1) { \
+                                               snprintf(info->value + _ml, MENU_MAX_VALUE_LEN - _ml, T(fmt), ## __VA_ARGS__); \
+                                               ja_utf8_trim(info->value); \
+                                           } \
+                                       } while (0)
+#define MENU_APPEND_RINFO(fmt, ...)    do { \
+                                           size_t _ml = strlen(info->rinfo); \
+                                           if (_ml < MENU_MAX_RINFO_LEN - 1) { \
+                                               snprintf(info->rinfo + _ml, MENU_MAX_RINFO_LEN - _ml, T(fmt), ## __VA_ARGS__); \
+                                               ja_utf8_trim(info->rinfo); \
+                                           } \
+                                       } while (0)
 
 /* when the item is not selected, the help and warning overrides will not be parsed */
 /* warning level is still considered, for graying out menu items */
 
 #define MENU_SET_HELP(fmt, ...) do { \
-                                    if (entry->selected) \
-                                        snprintf(info->help,    MENU_MAX_HELP_LEN,      fmt,    ## __VA_ARGS__); \
+                                    if (entry->selected) { \
+                                        snprintf(info->help,    MENU_MAX_HELP_LEN,      T(fmt), ## __VA_ARGS__); \
+                                        ja_utf8_trim(info->help); \
+                                    } \
                                 } while(0)
 
 // only show the highest-level warning
 #define MENU_SET_WARNING(level, fmt, ...) do { \
                                     if ((level) > info->warning_level) { \
                                         info->warning_level = (level); \
-                                        if (entry->selected) { snprintf(info->warning, MENU_MAX_WARNING_LEN,   fmt,    ## __VA_ARGS__); } \
+                                        if (entry->selected) { \
+                                            snprintf(info->warning, MENU_MAX_WARNING_LEN, T(fmt), ## __VA_ARGS__); \
+                                            ja_utf8_trim(info->warning); \
+                                        } \
                                     } \
                                 } while(0)
 

@@ -861,7 +861,7 @@ static MENU_UPDATE_FUNC(raw_zebra_update)
     menu_checkdep_raw(entry, info);
 
     if (raw_zebra_enable)
-        MENU_SET_WARNING(MENU_WARN_INFO, "Will use RAW RGB zebras %safter taking a pic.", raw_zebra_enable == 1 ? "in LiveView and " : "");
+        MENU_SET_WARNING(MENU_WARN_INFO, "Will use RAW RGB zebras %safter taking a pic.", raw_zebra_enable == 1 ? T("in LiveView and ") : "");
 }
 #endif // FEATURE_RAW_ZEBRAS
 
@@ -1934,8 +1934,8 @@ static MENU_UPDATE_FUNC(zebra_draw_display)
     {
         MENU_SET_VALUE(
             "%s, ",
-            zebra_colorspace == 0 ? "Luma" :
-            zebra_colorspace == 1 ? "RGB" : "LumaFast"
+            T(zebra_colorspace == 0 ? "Luma" :
+              zebra_colorspace == 1 ? "RGB" : "LumaFast")
         );
     
         if (over_disabled)
@@ -2009,15 +2009,15 @@ static MENU_UPDATE_FUNC(focus_peaking_display)
         MENU_SET_VALUE(
             "ON,%d.%d,%s%s",
             focus_peaking_pthr / 10, focus_peaking_pthr % 10, 
-            focus_peaking_color == 0 ? "R" :
-            focus_peaking_color == 1 ? "G" :
-            focus_peaking_color == 2 ? "B" :
-            focus_peaking_color == 3 ? "C" :
-            focus_peaking_color == 4 ? "M" :
-            focus_peaking_color == 5 ? "Y" :
-            focus_peaking_color == 6 ? "global" :
-            focus_peaking_color == 7 ? "local" : "err",
-            focus_peaking_grayscale ? ",Gray" : ""
+            T(focus_peaking_color == 0 ? "R" :
+              focus_peaking_color == 1 ? "G" :
+              focus_peaking_color == 2 ? "B" :
+              focus_peaking_color == 3 ? "C" :
+              focus_peaking_color == 4 ? "M" :
+              focus_peaking_color == 5 ? "Y" :
+              focus_peaking_color == 6 ? "global" :
+              focus_peaking_color == 7 ? "local" : "err"),
+            T(focus_peaking_grayscale ? ",Gray" : "")
         );
 }
 
@@ -2072,39 +2072,39 @@ static MENU_UPDATE_FUNC(zoom_overlay_display)
 {
     if (zoom_overlay_enabled) MENU_SET_VALUE(
         "%s%s%s%s%s",
-        zoom_overlay_trigger_mode == 0 ? "err" :
+        T(zoom_overlay_trigger_mode == 0 ? "err" :
 #ifdef CONFIG_ZOOM_BTN_NOT_WORKING_WHILE_RECORDING
-        zoom_overlay_trigger_mode == 1 ? "HalfS, " :
-        zoom_overlay_trigger_mode == 2 ? "Focus, " :
-        zoom_overlay_trigger_mode == 3 ? "F+HS, " : "ALW, ",
+          zoom_overlay_trigger_mode == 1 ? "HalfS, " :
+          zoom_overlay_trigger_mode == 2 ? "Focus, " :
+          zoom_overlay_trigger_mode == 3 ? "F+HS, " : "ALW, "),
 #else
-        zoom_overlay_trigger_mode == 1 ? "Zrec, " :
-        zoom_overlay_trigger_mode == 2 ? "F+Zr, " :
-        zoom_overlay_trigger_mode == 3 ? "(+), " : "ALW, ",
+          zoom_overlay_trigger_mode == 1 ? "Zrec, " :
+          zoom_overlay_trigger_mode == 2 ? "F+Zr, " :
+          zoom_overlay_trigger_mode == 3 ? "(+), " : "ALW, "),
 #endif
 
-        zoom_overlay_trigger_mode == 0 ? "" :
+        T(zoom_overlay_trigger_mode == 0 ? "" :
             zoom_overlay_size == 0 ? "Small, " :
             zoom_overlay_size == 1 ? "Med, " :
-            zoom_overlay_size == 2 ? "Large, " : "FullScreen",
+            zoom_overlay_size == 2 ? "Large, " : "FullScreen"),
 
-        zoom_overlay_trigger_mode == 0 || zoom_overlay_size == 3 ? "" :
+        T(zoom_overlay_trigger_mode == 0 || zoom_overlay_size == 3 ? "" :
             zoom_overlay_pos == 0 ? "AFbox, " :
             zoom_overlay_pos == 1 ? "TL, " :
             zoom_overlay_pos == 2 ? "TR, " :
             zoom_overlay_pos == 3 ? "BR, " :
-            zoom_overlay_pos == 4 ? "BL, " : "err",
+            zoom_overlay_pos == 4 ? "BL, " : "err"),
 
-        zoom_overlay_trigger_mode == 0 || zoom_overlay_size == 3 ? "" :
+        T(zoom_overlay_trigger_mode == 0 || zoom_overlay_size == 3 ? "" :
             zoom_overlay_x == 0 ? "1:1" :
             zoom_overlay_x == 1 ? "2:1" :
             zoom_overlay_x == 2 ? "3:1" :
-            zoom_overlay_x == 3 ? "4:1" : "err",
+            zoom_overlay_x == 3 ? "4:1" : "err"),
 
-        zoom_overlay_trigger_mode == 0 || zoom_overlay_size == 3 ? "" :
+        T(zoom_overlay_trigger_mode == 0 || zoom_overlay_size == 3 ? "" :
             zoom_overlay_split == 0 ? "" :
             zoom_overlay_split == 1 ? ", Ss" :
-            zoom_overlay_split == 2 ? ", Sz" : "err"
+            zoom_overlay_split == 2 ? ", Sz" : "err")
 
     );
 
@@ -2136,12 +2136,12 @@ static MENU_UPDATE_FUNC(spotmeter_menu_display)
         MENU_SET_VALUE(
             "%s%s",
             
-            spotmeter_formula == 0 ? "Percent" :
-            spotmeter_formula == 1 ? "0..255" :
-            spotmeter_formula == 2 ? "RGB" :          
-            spotmeter_formula == 3 ? "RAW" : "Percent RGB",
+            T(spotmeter_formula == 0 ? "Percent" :
+              spotmeter_formula == 1 ? "0..255" :
+              spotmeter_formula == 2 ? "RGB" :          
+              spotmeter_formula == 3 ? "RAW" : "Percent RGB"),
 
-            spotmeter_draw && spotmeter_position ? ", AFbox" : ""
+            T(spotmeter_draw && spotmeter_position ? ", AFbox" : "")
         );
         
         #ifdef FEATURE_RAW_SPOTMETER

@@ -1127,8 +1127,9 @@ static MENU_UPDATE_FUNC(resolution_update)
         if (len < 20)
         {
             snprintf(info->help + len, MENU_MAX_HELP_LEN - len,
-                " Fine-tune with LEFT/RIGHT or top scrollwheel."
+                "%s", T(" Fine-tune with LEFT/RIGHT or top scrollwheel.")
             );
+            ja_utf8_trim(info->help);
         }
     }
 }

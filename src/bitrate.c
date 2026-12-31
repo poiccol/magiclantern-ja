@@ -242,7 +242,7 @@ static MENU_UPDATE_FUNC(bitrate_print)
 {
     if (bitrate_mode == 0)
     {
-        MENU_SET_VALUE("FW default%s", bitrate_dirty ? "(reboot)" : "");
+        MENU_SET_VALUE("FW default%s", bitrate_dirty ? T("(reboot)") : "");
         MENU_SET_ENABLED(0);
         if (bitrate_dirty)
             MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "Restart your camera.");
@@ -250,7 +250,7 @@ static MENU_UPDATE_FUNC(bitrate_print)
     else if (bitrate_mode == 1)
     {
         MENU_SET_NAME("Bit Rate (CBR)");
-        MENU_SET_VALUE("%s%d.%dx%s", bitrate_factor>10 ? "up to " : "", bitrate_factor/10, bitrate_factor%10, bitrate_factor != 10 ? "" : " (default)");
+        MENU_SET_VALUE("%s%d.%dx%s", bitrate_factor>10 ? T("up to ") : "", bitrate_factor/10, bitrate_factor%10, bitrate_factor != 10 ? "" : T(" (default)"));
         if (bitrate_factor != 10)
         {
             MENU_SET_ICON(MNI_PERCENT_ALLOW_OFF, bitrate_factor * 100 / 30);

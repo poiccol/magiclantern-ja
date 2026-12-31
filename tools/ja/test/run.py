@@ -27,7 +27,7 @@ def defines(path, pattern):
 
 
 def strip(text):
-    return re.sub(r'^#include "(?!ja_font\.h).*\n', "", text, flags=re.M)
+    return re.sub(r'^#include "(?!ja_font\.h|ja_lang\.h).*\n', "", text, flags=re.M)
 
 
 def prepare(d, rbf_c, rbf_h):
@@ -60,6 +60,9 @@ def main():
         # _load_fonts は "term12.RBF" の形で開く。大文字と小文字を区別するディスクでも動くように
         for f in (ROOT / "data/fonts").glob("*.rbf"):
             shutil.copy(f, fonts / (f.stem + ".RBF"))
+        lang = t / "ML/LANG"
+        lang.mkdir(parents=True)
+        shutil.copy(ROOT / "data/lang/ja.mjl", lang / "JA.MJL")
 
         new_c, new_h = ((ROOT / f"src/rbf_font.{x}").read_text() for x in "ch")
         prepare(t / "new", new_c, new_h)
@@ -68,6 +71,8 @@ def main():
         n = t / "ja"
         (n / "ja_font.h").write_text((ROOT / "src/ja_font.h").read_text())
         (n / "ja_font.c").write_text('#include "host.h"\n' + strip((ROOT / "src/ja_font.c").read_text()))
+        (n / "ja_lang.h").write_text((ROOT / "src/ja_lang.h").read_text())
+        (n / "ja_lang.c").write_text(strip((ROOT / "src/ja_lang.c").read_text()))
         test = strip((ROOT / "platform/5D2.212/ja_test.c").read_text())
         (n / "ja_test.c").write_text(test)
         (n / "samples.h").write_text(re.search(r"static void draw_samples\(\)\n(\{.*?\n\})", test, re.S)[1])

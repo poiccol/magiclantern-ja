@@ -1490,11 +1490,11 @@ static MENU_UPDATE_FUNC(module_menu_update_entry)
             MENU_SET_VALUE(module_list[mod_number].status);
             if (module_list[mod_number].error)
             {
-                MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "%s.", module_list[mod_number].long_status);
+                MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "%s.", T(module_list[mod_number].long_status));
             }
             else
             {
-                MENU_SET_WARNING(MENU_WARN_INFO, "%s. Press %s for more info.", module_list[mod_number].long_status, Q_BTN_NAME);
+                MENU_SET_WARNING(MENU_WARN_INFO, "%s. Press %s for more info.", T(module_list[mod_number].long_status), T(Q_BTN_NAME));
             }
         }
     }
@@ -1516,11 +1516,11 @@ static MENU_UPDATE_FUNC(module_menu_update_entry)
             MENU_SET_VALUE(module_list[mod_number].status);
             if (module_list[mod_number].strings && module_list[mod_number].strings != module_default_strings)
             {
-                MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "%s. Press %s for more info.", module_list[mod_number].long_status, Q_BTN_NAME);
+                MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "%s. Press %s for more info.", T(module_list[mod_number].long_status), T(Q_BTN_NAME));
             }
             else
             {
-                MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "%s.", module_list[mod_number].long_status);
+                MENU_SET_WARNING(MENU_WARN_NOT_WORKING, "%s.", T(module_list[mod_number].long_status));
             }
         }
     }
@@ -1573,8 +1573,9 @@ static MENU_UPDATE_FUNC(module_menu_update_entry)
         const char* summary = module_get_string(mod_number, "Summary");
         if (summary)
         {
-            int has_dot = summary[strlen(summary)-1] == '.';
-            MENU_SET_HELP("%s%s", summary, has_dot ? "" : ".");
+            const char* t_summary = T(summary);
+            int has_dot = (t_summary != summary) || (t_summary[strlen(t_summary)-1] == '.');
+            MENU_SET_HELP("%s%s", t_summary, has_dot ? "" : ".");
         }
 
         if (module_list[mod_number].valid == module_list[mod_number].enabled)
@@ -1584,8 +1585,9 @@ static MENU_UPDATE_FUNC(module_menu_update_entry)
             {
                 int fg = COLOR_GRAY(40);
                 int bg = COLOR_BLACK;
-                int fnt = SHADOW_FONT(FONT(FONT_MED_LARGE, fg, bg));
-                bmp_printf(fnt | FONT_ALIGN_RIGHT | FONT_TEXT_WIDTH(340), 680, info->y+2, "%s", name);
+                const char* t_name = T(name);
+                int fnt = SHADOW_FONT(FONT(ja_has_non_ascii(t_name) ? FONT_MED : FONT_MED_LARGE, fg, bg));
+                bmp_printf(fnt | FONT_ALIGN_RIGHT | FONT_TEXT_WIDTH(340), 680, info->y+2, "%s", t_name);
             }
         }
     }

@@ -1544,7 +1544,7 @@ static MENU_UPDATE_FUNC(iso_display)
 {
     MENU_SET_VALUE(
         "%s", 
-        lens_info.iso ? "" : "Auto"
+        lens_info.iso ? "" : T("Auto")
     );
 
     if (lens_info.iso)
@@ -2067,7 +2067,7 @@ static MENU_UPDATE_FUNC(wbs_gm_display)
     int gm = lens_info.wbs_gm;
     MENU_SET_VALUE(
         "%s%d", 
-        gm > 0 ? "Green " : (gm < 0 ? "Magenta " : ""), 
+        T(gm > 0 ? "Green " : (gm < 0 ? "Magenta " : "")), 
         ABS(gm)
     );
     MENU_SET_ENABLED(gm);
@@ -2090,7 +2090,7 @@ static MENU_UPDATE_FUNC(wbs_ba_display)
     int ba = lens_info.wbs_ba;
     MENU_SET_VALUE(
         "%s%d", 
-        ba > 0 ? "Amber " : (ba < 0 ? "Blue " : ""), 
+        T(ba > 0 ? "Amber " : (ba < 0 ? "Blue " : "")), 
         ABS(ba)
     );
     MENU_SET_ENABLED(ba);
@@ -2527,7 +2527,7 @@ static MENU_UPDATE_FUNC(hdr_display)
             snprintf(hdr_steps_str, 10, "%d", hdr_steps);
         }
         MENU_SET_VALUE("%s%sx%d%sEV",
-            hdr_type == 0 ? "" : hdr_type == 1 ? "F " : "DOF ",
+            T(hdr_type == 0 ? "" : hdr_type == 1 ? "F " : "DOF "),
             hdr_steps_str, 
             hdr_stepsize / 8,
             ((hdr_stepsize/4) % 2) ? ".5" : ""

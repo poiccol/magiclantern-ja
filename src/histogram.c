@@ -395,10 +395,10 @@ MENU_UPDATE_FUNC(hist_print)
         
         MENU_SET_VALUE(
             "%s%s",
-            raw ? (RAW_HISTOBAR_ENABLED ? "RAW HistoBar" : "RAW RGB") :
-            hist_type == 0 ? "Luma (YUV)" :
-            hist_type == 1 ? "RGB (YUV)" : "RAW N/A",
-            hist_log ? ", Log" : (raw && RAW_HISTOBAR_ENABLED) ? "" : ", Linear"
+            T(raw ? (RAW_HISTOBAR_ENABLED ? "RAW HistoBar" : "RAW RGB") :
+              hist_type == 0 ? "Luma (YUV)" :
+              hist_type == 1 ? "RGB (YUV)" : "RAW N/A"),
+            T(hist_log ? ", Log" : (raw && RAW_HISTOBAR_ENABLED) ? "" : ", Linear")
         );
     }
 #endif
@@ -411,12 +411,12 @@ MENU_UPDATE_FUNC(hist_warn_display)
 #if defined(FEATURE_HISTOGRAM)
     MENU_SET_VALUE(
         "Clip warning  : %s",
-        hist_warn == 0 ? "OFF" :
-        hist_warn == 1 ? "0.001% px" :
-        hist_warn == 2 ? "0.01% px" :
-        hist_warn == 3 ? "0.1% px" :
-        hist_warn == 4 ? "1% px" :
-                         "Gradual"
+        T(hist_warn == 0 ? "OFF" :
+          hist_warn == 1 ? "0.001% px" :
+          hist_warn == 2 ? "0.01% px" :
+          hist_warn == 3 ? "0.1% px" :
+          hist_warn == 4 ? "1% px" :
+                           "Gradual")
     );
 #endif /* defined(FEATURE_HISTOGRAM) */
 }

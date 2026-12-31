@@ -1,14 +1,22 @@
-/* 日本語の描画・読み込み・テスト画面を、壊れたデータも含めて確かめる */
+/* 日本語の描画・読み込み・辞書翻訳・テスト画面を、壊れたデータも含めて確かめる */
 #include "host.h"
 #include "ja_font.h"
+#include "ja_lang.h"
 
-/* ja_test.c に要る ML の部品 */
+/* ja_test.c / ja_lang.c に要る ML の部品 */
 #define IT_ACTION 0
+#define MENU_WARN_NOT_WORKING 3
+#define CHOICES(...) (const char *[]) { __VA_ARGS__ }
+#define CONFIG_INT(name, var, val) int var = (val)
 #define MENU_SELECT_FUNC(f) void f(void *priv, int delta)
+#define MENU_UPDATE_FUNC(f) void f(struct menu_entry *entry, struct menu_display_info *info)
+#define MENU_SET_WARNING(level, fmt, ...) do { snprintf(last_warn, sizeof(last_warn), fmt, ## __VA_ARGS__); } while (0)
 #define INIT_FUNC(n, f) void init_(void) { f(); }
-struct menu_entry { const char *name; void (*select)(void *, int); int icon_type; const char *help, *help2; };
+struct menu_display_info { char *warning; };
+struct menu_entry { const char *name; void *priv; int min, max; const char **choices; void (*select)(void *, int); void (*update)(struct menu_entry *, struct menu_display_info *); int icon_type; const char *help, *help2; };
 struct event { int param; };
 #include "bgmt_defs.h"
+static char last_warn[160];
 static int free_malloc = 700 * 1024, free_shared = 3000 * 1024, max_region = 2000 * 1024, region_err;
 static int loaded_bytes();
 int GetFreeMemForMalloc() { return free_malloc - loaded_bytes(); }
@@ -19,22 +27,30 @@ int menu_redraw_blocked;
 static int gui_menu_shown() { return menu; }
 static void menu_redraw() { menu_redrawn++; }
 static void redraw() { canon_redrawn++; }
-static void menu_add(const char *tab, struct menu_entry *e, int n) { assert(!strcmp(tab, "Debug") && n == 1); }
+static int menu_added_debug, menu_added_prefs;
+static void menu_add(const char *tab, struct menu_entry *e, int n)
+{
+    if (!strcmp(tab, "Debug")) { assert(n == 1); menu_added_debug++; }
+    else if (!strcmp(tab, "Prefs")) { assert(n == 1); menu_added_prefs++; }
+    else abort();
+}
 static int get_ms_clock() { return clock_ms += 7; }
 static void (*task)();
 static uint32_t task_create(const char *n, int prio, int stack, void (*f)(), int a) { task = f; return task_fail ? 9 : 0x246; }
 #define TASK_LOOP for (int k = 0; k < 100 && !ml_shutdown_requested; k++)
 static void tick();
 static void msleep(int ms) { tick(); }
+#include "ja_lang.c"
 #include "ja_test.c"
 
 #define F23 ((font *) font_dynamic[2].bitmap)
 #define F32 ((font *) font_dynamic[4].bitmap)
 static int loaded_bytes()
 {
-    int n, a, b;
+    int n, a, b, de, db;
     ja_font_info(FONT_MED, &n, &a), ja_font_info(FONT_LARGE, &n, &b);
-    return a + b;
+    ja_lang_info(&de, &db, 0);
+    return a + b + db;
 }
 static char dir_[200];
 int ja_find_test(font *f, int ch);     /* run.py が rbf_font.c に足す */
@@ -200,8 +216,182 @@ static void test_loading()
     assert(open_files == 0);
 }
 
-/* テスト画面 */
+static void write_dict(const uint8_t *d, int n)
+{
+    FILE *f = fopen("ML/LANG/JA.MJL", "wb");
+    fwrite(d, 1, n, f);
+    fclose(f);
+}
+
+static uint32_t dict_crc(const uint8_t *d, int n)
+{
+    uint32_t c = ~0u;
+    for (int i = 0; i < n; i++)
+    {
+        if (i >= 16 && i < 20) continue;
+        c ^= d[i];
+        for (int k = 0; k < 8; k++) c = c >> 1 ^ (c & 1 ? 0xEDB88320u : 0u);
+    }
+    return ~c;
+}
+
+static void expect_dict_error(const char *want)
+{
+    int blocks = live_blocks;
+    const char *e = ja_dict_load();
+    if (!e || strcmp(e, want)) { printf("dict expected '%s', got '%s'\n", want, e ? e : "OK"); abort(); }
+    assert(live_blocks == blocks && open_files == 0 && !g_dict);
+}
+
+static void test_utf8_helpers()
+{
+    char buf[32];
+    /* 空・ASCII・ML 記号 */
+    strcpy(buf, ""); ja_utf8_trim(buf); assert(!strcmp(buf, ""));
+    strcpy(buf, "ISO 100"); ja_utf8_trim(buf); assert(!strcmp(buf, "ISO 100"));
+    strcpy(buf, "100" SYM_ISO); ja_utf8_trim(buf); assert(!strcmp(buf, "100" SYM_ISO));
+    strcpy(buf, "日" SYM_ISO); ja_utf8_trim(buf); assert(!strcmp(buf, "日" SYM_ISO));
+    strcpy(buf, "°" SYM_ISO); ja_utf8_trim(buf); assert(!strcmp(buf, "°" SYM_ISO));
+    /* UTF-8 の途中で切れた末尾を安全に削る */
+    strcpy(buf, "A\xE6\x97"); ja_utf8_trim(buf); assert(!strcmp(buf, "A"));
+    strcpy(buf, "A\xE6"); ja_utf8_trim(buf); assert(!strcmp(buf, "A"));
+    strcpy(buf, "日本語\xE6\x97"); ja_utf8_trim(buf); assert(!strcmp(buf, "日本語"));
+    strcpy(buf, "A\xC2"); ja_utf8_trim(buf); assert(!strcmp(buf, "A"));
+    strcpy(buf, "A\xF0\x9F\x98"); ja_utf8_trim(buf); assert(!strcmp(buf, "A"));
+    /* 完全な UTF-8 はそのまま */
+    strcpy(buf, "日本語"); ja_utf8_trim(buf); assert(!strcmp(buf, "日本語"));
+    assert(!ja_has_non_ascii(0) && !ja_has_non_ascii("Audio") && !ja_has_non_ascii(SYM_ISO "100"));
+    assert(ja_has_non_ascii("音声") && ja_has_non_ascii("RAW 動画"));
+}
+
 static int act, ticks;
+static void test_dict_and_lang()
+{
+    static uint8_t d[400000], b[400000];
+    FILE *f = fopen("ML/LANG/JA.MJL", "rb");
+    assert(f);
+    int n = (int)fread(d, 1, sizeof(d), f);
+    fclose(f);
+    assert(n > 20);
+    uint32_t count = d[8] | (d[9] << 8) | (d[10] << 16) | (d[11] << 24);
+
+    /* 破損・サイズ異常・CRC 不正・メタデータ異常 */
+    remove("ML/LANG/JA.MJL"); expect_dict_error("dict not found");
+    write_dict(d, 0);         expect_dict_error("bad dict size");
+    write_dict(d, 20);        expect_dict_error("bad dict size");
+    write_dict(d, 21);        expect_dict_error("dict is damaged");
+    write_dict(d, n - 1);     expect_dict_error("dict is damaged");
+    write_dict(d, n / 2);     expect_dict_error("dict is damaged");
+    memset(b, 0, sizeof(b)); memcpy(b, d, n);
+    write_dict(b, n + 1);     expect_dict_error("dict is damaged");
+    write_dict(b, 350000);    expect_dict_error("bad dict size");
+
+    /* 1ビット反転 */
+    for (int i = 0; i < n; i += i < 64 ? 1 : 1993)
+    {
+        memcpy(b, d, n); b[i] ^= 1 << (i % 8);
+        write_dict(b, n); expect_dict_error("dict is damaged");
+    }
+
+    /* CRC は正しいが中身が壊れている */
+    #define DBAD(...) do { memcpy(b, d, n); __VA_ARGS__; uint32_t c = dict_crc(b, n); memcpy(b + 16, &c, 4); write_dict(b, n); expect_dict_error("dict is damaged"); } while (0)
+    DBAD(b[0] = 'X');
+    DBAD(b[4] = 2);
+    DBAD(b[5] = 1);
+    DBAD(b[8] = b[9] = b[10] = b[11] = 0);
+    DBAD(b[12] = b[13] = b[14] = b[15] = 0);
+    DBAD(memcpy(b + 32, b + 20, 8));                  /* ハッシュ重複 */
+    DBAD(b[20] = 0xFF; b[21] = 0xFF; b[22] = 0xFF; b[23] = 0xFF); /* 昇順違反 */
+    DBAD(b[28] = 0xFF; b[29] = 0xFF; b[30] = 0xFF; b[31] = 0xFF); /* オフセット範囲外 */
+    DBAD(b[n - 1] = 'A');                              /* 末尾 NUL 欠落 */
+
+    /* メモリ不足・読み込み失敗 */
+    write_dict(d, n);
+    fail_malloc = 1; expect_dict_error("not enough memory");
+    fail_malloc = 2; expect_dict_error("dict read error");
+    short_read = 1;  expect_dict_error("dict read error");
+    short_read = 3;  expect_dict_error("dict read error");
+    free_malloc = 100 * 1024; free_shared = 1000 * 1024; expect_dict_error("not enough memory");
+    free_shared = 3000 * 1024; max_region = 40 * 1024;   expect_dict_error("not enough memory");
+    max_region = 2000 * 1024; region_err = 1;            expect_dict_error("not enough memory");
+    region_err = 0; free_malloc = 700 * 1024;
+
+    /* 途中失敗時のロールバック (辞書だけ無い場合、先に読んだフォントも解放される) */
+    int blocks = live_blocks;
+    remove("ML/LANG/JA.MJL");
+    ja_lang_set_enabled(1);
+    ja_lang_ensure_loaded();
+    assert(!g_loaded && g_error && !strcmp(g_error, "dict not found"));
+    assert(live_blocks == blocks && !F23->ja && !F32->ja && !g_dict);
+    ja_lang_set_drawing(1);
+    assert(!strcmp(T("Audio"), "Audio"));
+    ja_lang_set_drawing(0);
+
+    /* 正常読み込み・翻訳・言語切替・描画フラグ */
+    write_dict(d, n);
+    ja_lang_set_enabled(1);
+    ja_lang_ensure_loaded();
+    assert(g_loaded && !g_error && g_dict && F23->ja && F32->ja);
+    int de = 0, db = 0; const char *derr = 0;
+    ja_lang_info(&de, &db, &derr);
+    assert(de == (int)count && db == n && !derr);
+
+    /* drawing=0 (スクリプトからの値取得など) では必ず英語のまま */
+    ja_lang_set_drawing(0);
+    assert(!ja_lang_active());
+    assert(!strcmp(T("Audio"), "Audio"));
+    assert(!strcmp(T("Prefs"), "Prefs"));
+
+    /* drawing=1 && enabled=1 では日本語を返す */
+    ja_lang_set_drawing(1);
+    assert(ja_lang_active());
+    assert(!strcmp(T("Audio"), "音声"));
+    assert(!strcmp(T("Prefs"), "設定"));
+    assert(!strcmp(T("Language"), "表示言語"));
+    assert(!strcmp(T("Japanese"), "日本語"));
+    assert(!strcmp(T("English"), "English"));
+    assert(!strcmp(T("%s is disabled."), "%s は無効です。"));
+    assert(!strcmp(T("\x86 or Zoom In"), "\x86 か拡大ボタン"));
+    assert(!strcmp(T("When you set \"ImageReview: Hold\", it will go to Play mode."),
+                   "撮影画像の確認を「ホールド」にすると、再生モードに入る"));
+    /* 未登録語・NULL・空文字はそのまま返す */
+    const char *unk = "Unknown String XYZ";
+    assert(T(unk) == unk && T(0) == 0 && !strcmp(T(""), ""));
+
+    /* 英語へ切替 → 即英語に戻る */
+    ja_lang_set_enabled(0);
+    assert(!ja_lang_active());
+    assert(!strcmp(T("Audio"), "Audio"));
+    assert(!strcmp(T("Language"), "Language"));
+
+    /* 日本語へ戻す → 即日本語に戻る */
+    ja_lang_set_enabled(1);
+    assert(ja_lang_active());
+    assert(!strcmp(T("Audio"), "音声"));
+    ja_lang_set_drawing(0);
+
+    /* Prefs メニュー登録と警告更新 */
+    ja_lang_menu_init();
+    assert(menu_added_prefs == 1);
+
+    /* 常駐フォント共有中の Japanese test: 終了後もフォントを解放しない */
+    int res_blocks = live_blocks;
+    act = 0; ticks = 0; menu = 1; ml_shutdown_requested = 0;
+    ja_test_start(0, 0);
+    task();
+    assert(live_blocks == res_blocks && F23->ja && F32->ja && g_dict);
+
+    /* 後片付け (ja_test の非共有テストのため一度解放) */
+    ja_dict_unload();
+    ja_font_unload(FONT_MED);
+    ja_font_unload(FONT_LARGE);
+    g_tried = 0;
+    menu_redrawn = 0;
+    canon_redrawn = 0;
+    assert(live_blocks == blocks && open_files == 0);
+}
+
+/* テスト画面 */
 static int key(int p) { struct event e = { p }; return handle_ja_test_keys(&e); }
 static void tick()
 {
@@ -244,8 +434,10 @@ int main(int argc, char **argv)
     snprintf(dir_, sizeof(dir_), "%s", argv[1]);
     _load_fonts();
     test_utf8();
+    test_utf8_helpers();
     test_drawing();
     test_loading();
+    test_dict_and_lang();
 
     init_();
     for (int a = 0; a < 7; a++) run_screen(a, a ? 0 : "ok.raw");

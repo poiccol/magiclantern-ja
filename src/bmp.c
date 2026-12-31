@@ -454,7 +454,7 @@ bmp_printf(
 {
     va_list            ap;
 
-    char bmp_printf_buf[128];
+    char bmp_printf_buf[192];
 
     va_start( ap, fmt );
     vsnprintf( bmp_printf_buf, sizeof(bmp_printf_buf)-1, fmt, ap );

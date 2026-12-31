@@ -907,11 +907,11 @@ static MENU_UPDATE_FUNC(script_print_state)
             {
                 MENU_SET_WARNING(MENU_WARN_INFO,
                     "Running in background. Complex script%s%s%s%s%s.",
-                    script->cant_unload & (1<<LUA_TASK_UNLOAD_MASK)   ? "; task running" : "",
-                    script->cant_unload & (1<<LUA_LVINFO_UNLOAD_MASK) ? "; LVInfo item" : "",
-                    script->cant_unload & (1<<LUA_PROP_UNLOAD_MASK)   ? "; property handler" : "",
-                    script->cant_unload & 0xFFFFFFF0                  ? "; event handler" : "",
-                    script->cant_unload & (1<<LUA_MENU_UNLOAD_MASK)   ? "; menu item" : ""
+                    script->cant_unload & (1<<LUA_TASK_UNLOAD_MASK)   ? T("; task running") : "",
+                    script->cant_unload & (1<<LUA_LVINFO_UNLOAD_MASK) ? T("; LVInfo item") : "",
+                    script->cant_unload & (1<<LUA_PROP_UNLOAD_MASK)   ? T("; property handler") : "",
+                    script->cant_unload & 0xFFFFFFF0                  ? T("; event handler") : "",
+                    script->cant_unload & (1<<LUA_MENU_UNLOAD_MASK)   ? T("; menu item") : ""
                 );
             }
             break;

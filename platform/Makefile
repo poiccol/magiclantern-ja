@@ -217,6 +217,7 @@ $(BUILD_DIR):
 	@mkdir -p $(BUILD_DIR)/zip/ML/data
 	@mkdir -p $(BUILD_DIR)/zip/ML/doc
 	@mkdir -p $(BUILD_DIR)/zip/ML/fonts
+	@mkdir -p $(BUILD_DIR)/zip/ML/lang
 	@mkdir -p $(BUILD_DIR)/zip/ML/modules
 	@mkdir -p $(BUILD_DIR)/zip/ML/scripts/lib
 endif
@@ -337,6 +338,8 @@ ML_SRC_OBJS_00 = \
     compositor.o \
     bmp.o \
     rbf_font.o \
+    ja_font.o \
+    ja_lang.o \
     config.o \
     stdio.o \
     lcdsensor.o \

@@ -20,6 +20,7 @@
 #include "tasks.h"
 #include "timer.h"
 #include "ja_font.h"
+#include "ja_lang.h"
 #include "ja_test.h"
 
 extern int menu_redraw_blocked;
@@ -33,6 +34,7 @@ static volatile int closed = 0;     /* テスト中に ML メニューが閉じ�
 
 static const int fonts[2] = { FONT_MED, FONT_LARGE };      /* 23px, 32px */
 static const char *errors[2];
+static int already_loaded[2];
 static int free_before[2], free_after[2];       /* malloc, AllocateMemory */
 static int load_ms;
 
@@ -66,27 +68,38 @@ static void draw_page()
     draw_samples();
     int draw_ms = get_ms_clock() - t0;
 
-    int y = 272;
-    for (int i = 0; i < 2; i++, y += 27)
+    int y = 266;
+    int font_total = 0;
+    for (int i = 0; i < 2; i++, y += 24)
     {
         int px = fontspec_height(fonts[i]);
         int chars, bytes;
         ja_font_info(fonts[i], &chars, &bytes);
+        font_total += bytes;
         if (errors[i])
             bmp_printf(FONT(FONT_MED, COLOR_RED, COLOR_BLACK), 10, y, "%dpx font: %s", px, errors[i]);
         else
             bmp_printf(FONT(FONT_MED, COLOR_GREEN1, COLOR_BLACK), 10, y,
-                       "%dpx font: %d chars, %d bytes", px, chars, bytes);
+                       "%dpx font: %d chars, %d bytes%s", px, chars, bytes, already_loaded[i] ? " (shared)" : "");
     }
 
-    y += 8;
+    int d_entries = 0, d_bytes = 0;
+    const char *d_err = 0;
+    ja_lang_info(&d_entries, &d_bytes, &d_err);
+    if (d_err)
+        bmp_printf(FONT(FONT_MED, COLOR_RED, COLOR_BLACK), 10, y, "Dict: %s", d_err);
+    else if (d_entries)
+        bmp_printf(FONT(FONT_MED, COLOR_GREEN1, COLOR_BLACK), 10, y, "Dict: %d entries, %d bytes", d_entries, d_bytes);
+    else
+        bmp_printf(FONT(FONT_MED, COLOR_GRAY(50), COLOR_BLACK), 10, y, "Dict: not loaded");
+    y += 28;
+
     bmp_printf(FONT_MED, 10, y, "Free before: %dK + %dK", free_before[0] / 1024, free_before[1] / 1024);
-    y += 27;
+    y += 24;
     bmp_printf(FONT_MED, 10, y, "Free now: %dK + %dK", free_after[0] / 1024, free_after[1] / 1024);
-    y += 27;
-    bmp_printf(FONT_MED, 10, y, "Used: %d + %d bytes",
-               free_before[0] - free_after[0], free_before[1] - free_after[1]);
-    y += 27;
+    y += 24;
+    bmp_printf(FONT_MED, 10, y, "Resident (fonts+dict): %d bytes", font_total + d_bytes);
+    y += 24;
     bmp_printf(FONT_MED, 10, y, "Load: %d ms   Draw: %d ms", load_ms, draw_ms);
 
     bmp_printf(FONT_SMALL, 4, 464, "MENU / SET / trash: exit   INFO: redraw");
@@ -102,7 +115,12 @@ static void ja_test_task()
     get_free_memory(free_before);
     int t0 = get_ms_clock();
     for (int i = 0; i < 2; i++)
-        errors[i] = ja_font_load(fonts[i]);
+    {
+        int chars = 0, bytes = 0;
+        ja_font_info(fonts[i], &chars, &bytes);
+        already_loaded[i] = chars > 0;
+        errors[i] = already_loaded[i] ? 0 : ja_font_load(fonts[i]);
+    }
     load_ms = get_ms_clock() - t0;
     get_free_memory(free_after);
 
@@ -118,9 +136,12 @@ static void ja_test_task()
         msleep(50);
     }
 
-    /* 日本語を描くのはこのタスクだけなので、ここで返してよい */
+    /* 常駐フォントを共有している場合は解放せず、このテストで新たに読んだ分だけ返す */
     for (int i = 0; i < 2; i++)
-        ja_font_unload(fonts[i]);
+    {
+        if (!already_loaded[i])
+            ja_font_unload(fonts[i]);
+    }
 
     menu_redraw_blocked = 0;
     running = 0;

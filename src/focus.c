@@ -564,7 +564,7 @@ static MENU_UPDATE_FUNC(focus_show_a)
         focus_task_delta > 0 ? "+" : 
         focus_task_delta < 0 ? "-" : "",
         ABS(focus_task_delta),
-        focus_task_delta ? "steps from here" : "(here)"
+        T(focus_task_delta ? "steps from here" : "(here)")
     );
     MENU_SET_ICON(MNI_BOOL(focus_task_delta), 0);
     MENU_SET_ENABLED(focus_task_delta);

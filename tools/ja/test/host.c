@@ -84,7 +84,7 @@ int bfnt_draw_char(int c, int x, int y, int fg, int bg)
 void beep(void) {}
 int bmp_printf(uint32_t fontspec, int x, int y, const char *fmt, ...)
 {
-    char buf[128];      /* src/bmp.c と同じ大きさ */
+    char buf[192];      /* src/bmp.c と同じ大きさ */
     va_list ap;
     va_start(ap, fmt);
     vsnprintf(buf, sizeof(buf) - 1, fmt, ap);

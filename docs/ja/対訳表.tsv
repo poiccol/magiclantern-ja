@@ -439,7 +439,7 @@ Memory Benchmarks	メモリーの速度測定	訳	項目名	modules/bench/bench.
 Memcpy benchmark (20s)	memcpy 測定（20秒）	訳	項目名	modules/bench/bench.c:76	
 Memory benchmark (1 min)	メモリー測定（1分）	訳	項目名	modules/bench/bench.c:83	
 Cache benchmark (RAM)	キャッシュ測定 (RAM)	訳	項目名	modules/bench/bench.c:90	
-Cache benchmark (RAM, no cache)	キャッシュなし測定(RAM)	訳	項目名	modules/bench/bench.c:97	
+Cache benchmark (RAM, no cache)	RAM測定(キャッシュ無)	訳	項目名	modules/bench/bench.c:97	
 Cache benchmark (ROM)	キャッシュ測定 (ROM)	訳	項目名	modules/bench/bench.c:104	
 Misc Benchmarks	その他の速度測定	訳	項目名	modules/bench/bench.c:114	
 Focus peaking benchmark (30s)	ピーキング測定（30秒）	訳	項目名	modules/bench/bench.c:119	
@@ -1442,7 +1442,7 @@ On some lenses, this may be reversed.	レンズによっては前後が逆にな
 Default value: 19 for APS-C and 29 for full-frame cameras.	初期値: APS-C は 19、フルサイズは 29	訳	説明2	src/focus.c:1303	
 Simple: only consider defocus blur, ignoring diffraction effects.\nDiffraction-aware: consider both defocus and diffraction blur.\n	簡易: ピントのボケだけを考え、回折の影響は無視する\n回折も考慮: ピントのボケと回折のボケの両方を考える\n	訳	説明2	src/focus.c:1311	
 Tip: in photo mode, it makes LiveView usable in darkness.	ヒント: 静止画モードでは、暗い所でも LV が見えるようになる	訳	説明2	src/fps-engio.c:1548	
-Low light: at low FPS, use 1/FPS (360 deg) shutter speeds.\nExact FPS: for 24.000 instead of 23.976 and similar.\nLow Jello, 180d: for 1/2fps shutter speed (1/20 at 10fps).\nHiJello, FastTv: jello effects and fast shutters (2-5 fps).\n	暗い場所: 低い FPS で、1/FPS（360度）のシャッター速度を使う\n正確な FPS: 23.976 でなく 24.000 にする、など\nゆがみ少、180度: シャッター速度は FPS の半分（10fps で 1/20）\nゆがみ大、高速Tv: ゆがみの効果と高速シャッター（2～5fps）\n	訳	説明2	src/fps-engio.c:1584	
+Low light: at low FPS, use 1/FPS (360 deg) shutter speeds.\nExact FPS: for 24.000 instead of 23.976 and similar.\nLow Jello, 180d: for 1/2fps shutter speed (1/20 at 10fps).\nHiJello, FastTv: jello effects and fast shutters (2-5 fps).\n	暗い場所: 低い FPS で、1/FPS（360度）のシャッター速度を使う\n正確な FPS: 23.976 でなく 24.000 にする、など\nゆがみ少、180度: シャッターは FPS の半分（10fps で 1/20）\nゆがみ大、高速Tv: ゆがみの効果と高速シャッター（2～5fps）\n	訳	説明2	src/fps-engio.c:1584	
 You can fine-tune this, but don't expect miracles.	細かく調整できますが、大きな効果は期待しないでください	訳	説明2	src/fps-engio.c:1602	
 This works by lowering ISO => you may get pink highlights.	ISO を下げて調整するので、明るい部分がピンクになることがある	訳	説明2	src/fps-engio.c:1653	
 To start ramping, press INFO or just start recording.	INFO を押すか、録画を始めると変化が始まる	訳	説明2	src/fps-engio.c:1687	
@@ -1461,7 +1461,7 @@ Advanced: WBShift, RGB multipliers, Push-button WB...	詳細: WB 補正、RGB �
 Advanced: digital ISO tweaks, HTP, ISO 50, ISO 800.000...	詳細: デジタル ISO の調整、高輝度側・階調優先、ISO 50 など	訳	説明2	src/shoot.c:4034	
 It may change the way you use M mode. Maybe I'm just crazy.	M モードの使い方が変わるかも。変な考えかもしれませんが	訳	説明2	src/shoot.c:4155	
 Tip: set this to -1 for a nice vignette effect.	ヒント: -1 にすると、周辺が暗くなる効果が出る	訳	説明2	src/lv-img-engio.c:925	
-Other ML features may use the options below (e.g. intervalometer in LV).	ほかの ML 機能も下の設定を使うことがある（LV でインターバルなど）	訳	説明2	src/powersave.c:595	
+Other ML features may use the options below (e.g. intervalometer in LV).	他機能も下の設定を使うことがある（LV インターバルなど）	訳	説明2	src/powersave.c:595	
 LED will blink every 10s. WARNING: this limit is there for good reason!	10秒ごとにランプが点滅。警告: この制限には理由があります！	訳	説明2	src/powersave.c:647	
 (in EVs above the noise floor)	（ノイズの下限から何 EV 上か）	訳	説明2	src/zebra.c:2762	
 Strong edges: looks for edges, works best in low light.\nBalanced: tries to cover both strong edges and fine details.\nFine details: looks for microcontrast. Needs lots of light.\n	はっきりした輪郭: 輪郭を探す。暗い場所に向く\nバランス: はっきりした輪郭と細かい部分の両方を見る\n細かい部分: 小さな明暗の差を探す。十分な明るさが必要\n	訳	説明2	src/zebra.c:2792	
@@ -1618,8 +1618,8 @@ I hope I get to rated lifespan (rated lifespan %d).	設計寿命まで持ちま�
 You may get around %d.	%d 回くらいは使えそうです。	訳	警告(動的)	src/debug.c:719	書式指定つき
 Restart your camera to complete the process.	カメラを再起動すると完了します。	訳	警告(動的)	src/config.c:534	
 Usable in complete darkness; try with FPS Override or Bulb Timer.	真っ暗でも使えます。FPS 変更やバルブタイマーもお試しを。	訳	警告(動的)	src/tweaks.c:205	
-Expo Override is active, LiveView exposure may be incorrect.	露出の直接制御が ON です。LV の露出が正しくないことがあります。	訳	警告(動的)	src/tweaks.c:209	
-LiveView exposure may be incorrect. Enable expo override to fix it.	LV の露出が正しくないことがあります。露出の直接制御で直せます。	訳	警告(動的)	src/tweaks.c:214	
+Expo Override is active, LiveView exposure may be incorrect.	露出の直接制御が ON。LV の露出が正しくないことがあります。	訳	警告(動的)	src/tweaks.c:209	
+LiveView exposure may be incorrect. Enable expo override to fix it.	LV の露出が正しくないことがあります。直接制御で直せます。	訳	警告(動的)	src/tweaks.c:214	
 , 	, 	そのまま	警告(動的)・右側の表示(動的)	src/tweaks.c:1990 src/patch.c:433 src/patch.c:434	実行時につなぐ部品
 Focus peaking with grayscale preview is enabled.	白黒表示のピーキングが ON です。	訳	警告(動的)	src/tweaks.c:2579	
 Does not work on external monitors.	外部モニターでは使えません。	訳	警告(動的)	src/tweaks.c:2595 src/tweaks.c:2604	
@@ -1691,20 +1691,20 @@ in LiveView and 	ライブビューと、	訳	警告(動的)	src/zebra.c:864	実
 Not used for RAW zebras.	RAW ゼブラでは使いません。	訳	警告(動的)	src/zebra.c:1977	
 Magic Zoom does not work with SD monitors	マジックズームは SD 画質のモニターでは使えません	訳	警告(動的)	src/zebra.c:2112	
 Magic Zoom does not work in HDMI 1080i.	マジックズームは HDMI 1080i では使えません。	訳	警告(動的)	src/zebra.c:2114	
-After using display filters, go outside LiveView and back.	表示フィルターを使ったあとは、一度ライブビューを出てください。	訳	警告(動的)	src/zebra.c:2118	
+After using display filters, go outside LiveView and back.	表示フィルター使用後は、一度ライブビューを出てください。	訳	警告(動的)	src/zebra.c:2118	
 Magic Zoom does not work well in current video mode	今の動画モードでは、マジックズームがうまく動きません	訳	警告(動的)	src/zebra.c:2122	
 Full-screen Magic Zoom does not work in crop mode	全画面のマジックズームは、クロップモードでは使えません	訳	警告(動的)	src/zebra.c:2125	
 Magic Zoom is not available in this mode	このモードではマジックズームを使えません	訳	警告(動的)	src/zebra.c:2127	
 Frame size not multiple of 512 bytes!	コマの大きさが 512 バイトの倍数ではありません！	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:895	
 %d.%d MB/s, %dx%s, %d.%03dp%s. %s	%d.%d MB/s, %dx%s, %d.%03dp%s. %s	そのまま	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:906	書式指定つき
 Enable RAW video first.	先に RAW 動画を ON にしてください。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1094 modules/raw_video/mlv_lite/mlv_lite.c:1173	
-Lossless 8...12-bit not working in video modes with increased resolution.	8...12ビットのロスレスは、解像度を上げたモードでは使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1222	
+Lossless 8...12-bit not working in video modes with increased resolution.	8...12bit ロスレスは高解像度モードでは使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1222	
 Half-shutter trigger uses pre-recording internally.	半押しのきっかけは、内部でプリ記録を使います。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1274	
 Using %d.%ds (%d frames) out of %d.%ds (%d frames) for pre-recording.	%d.%d秒（%dコマ）をプリ記録に使用。全体 %d.%d秒（%dコマ）。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1290	書式指定つき
 Not compatible with x5 zoom.	x5 拡大と同時には使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1308	
 Not working in video modes with broken preview.	プレビューが乱れる動画モードでは使えません。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1317	
 Framing in H.264 is not accurate in modes with higher vertical resolution.	縦の解像度が高いモードでは、H.264 の構図は不正確です。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1322	
-For best performance, record H.264 on SD. RAW is always saved on CF.	速く書き込むには H.264 を SD に。RAW はいつも CF に入ります。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1327	
+For best performance, record H.264 on SD. RAW is always saved on CF.	高速書込は H.264 を SD へ。RAW は常に CF に保存されます。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:1327	
 You need to load the mlv_play module.	mlv_play モジュールを読み込む必要があります。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:4005	
 Record a video clip first.	先に動画を撮影してください。	訳	警告(動的)	modules/raw_video/mlv_lite/mlv_lite.c:4011	
 Auto ETTR Does not work in LV on this camera.	このカメラでは、自動 ETTR をライブビューで使えません。	訳	警告(動的)	modules/ettr/ettr.c:1483	
@@ -1712,7 +1712,7 @@ Auto ETTR only works in M, BULB and RAW MOVIE modes.	自動 ETTR は M、BULB、
 Auto ETTR requires manual ISO.	自動 ETTR を使うには、ISO感度をオート以外にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1489	
 Photo RAW data not available, try in LiveView.	静止画の RAW データがありません。LV で試してください。	訳	警告(動的)	modules/ettr/ettr.c:1492	
 Enable image review from Canon menu.	Canon のメニューで撮影画像の確認を ON にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1497 modules/deflick/deflick.c:183	
-Not compatible with HDR bracketing. Use trigger mode SET.	HDR ブラケットとは使えません。きっかけを SET にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1500	
+Not compatible with HDR bracketing. Use trigger mode SET.	HDR ブラケットと併用不可。きっかけを SET にしてください。	訳	警告(動的)	modules/ettr/ettr.c:1500	
 In LiveView, this requires ExpSim enabled.	ライブビューでは、露出シミュレーションが必要です。	訳	警告(動的)	modules/ettr/ettr.c:1503	
 Not fully compatible with continuous drive.	連続撮影では、正しく動かないことがあります。	訳	警告(動的)	modules/ettr/ettr.c:1506 modules/deflick/deflick.c:186	
 For long exposures, enable bulb timer (maybe also intervalometer).	長時間露光にはバルブタイマーを使います（インターバルも）。	訳	警告(動的)	modules/ettr/ettr.c:1546	
@@ -1732,7 +1732,7 @@ AFMA is disabled.	AF マイクロ調整は無効です。	訳	警告(動的)	mod
 Photo RAW data not available.	静止画の RAW データがありません。	訳	警告(動的)	modules/deflick/deflick.c:177	
 Not compatible with HDR bracketing.	HDR ブラケットと同時には使えません。	訳	警告(動的)	modules/deflick/deflick.c:180	
 You must rename *.UFR to *.ufraw: rename 's/UFR$/ufraw/' *	*.UFR を *.ufraw に変えてください: rename 's/UFR$/ufraw/' *	訳	警告(動的)	modules/deflick/deflick.c:195	
-Please load the IME modules (ime_base.mo and one ime_*.mo)	IME モジュール（ime_base.mo と ime_*.mo）を読み込んでください	訳	警告(動的)	modules/img_name/img_name.c:103	
+Please load the IME modules (ime_base.mo and one ime_*.mo)	IME モジュール (ime_base.mo と ime_*.mo) を読込んでください	訳	警告(動的)	modules/img_name/img_name.c:103	
 Please restart your camera to apply the changes.	変更を反映するには、カメラを再起動してください。	訳	警告(動的)	modules/img_name/img_name.c:182 modules/img_name/img_name.c:241	
 Please take a picture to apply the changes.	変更を反映するには、1枚撮影してください。	訳	警告(動的)	modules/img_name/img_name.c:223 modules/img_name/img_name.c:246	
 This keyframe already exists, will be overwritten	このキーフレームはすでにあります。上書きされます	訳	警告(動的)	modules/adv_int/adv_int.c:415	
@@ -1980,3 +1980,18 @@ ISO%d	ISO%d	そのまま	右側の表示(動的)	modules/adv_int/adv_int.c:451	�
 from %d	元 %d	訳	右側の表示(動的)	modules/crop_rec/crop_rec.c:1501	書式指定つき
 %s,%d	%s,%d	そのまま	短い値(動的)	src/shoot.c:581	書式指定つき
  	 	そのまま	短い名前(動的)	src/shoot.c:1586 src/shoot.c:1755 src/shoot.c:1816 src/shoot.c:1934 modules/adv_int/adv_int.c:474 modules/adv_int/adv_int.c:500 modules/adv_int/adv_int.c:535	
+Language	表示言語	訳	項目名	src/ja_lang.c	日本語化メニュー用
+Japanese	日本語	訳	選択肢	src/ja_lang.c	日本語化メニュー用
+English	English	そのまま	選択肢	src/ja_lang.c	日本語化メニュー用
+Switch ML menu language between Japanese and English.	ML メニューの表示言語を日本語と英語で切り替える	訳	説明	src/ja_lang.c	日本語化メニュー用
+Japanese test	日本語表示テスト	訳	項目名	platform/5D2.212/ja_test.c:211	日本語化テスト用
+Show sample Japanese text with the fonts from ML/FONTS.	ML/FONTS のフォントで日本語の見本を表示する	訳	説明	platform/5D2.212/ja_test.c:214	日本語化テスト用
+Does not write anything to the card or the camera.	カードにもカメラの設定にも書き込まない	訳	説明2	platform/5D2.212/ja_test.c:215	日本語化テスト用
+%s is disabled.	%s は無効です。	訳	警告(動的)	src/menu.c:2401	書式指定つき
+Press SET to choose MyMenu items or hide what you don't use.	SET でマイメニューに追加、または不要な項目を隠します。	訳	説明	src/menu.c:3078	日本語化メニュー用
+Hidden: 	非表示: 	訳	説明	src/menu.c:3950	実行時につなぐ部品
+ (Prefs->Customize).	（設定→メニュー編集）	訳	説明	src/menu.c:3967	日本語化メニュー用
+Module disabled	モジュールは無効です	訳	警告(動的)	src/module.c:606	実行時につなぐ部品
+Module not loaded	モジュール未読込	訳	警告(動的)	src/module.c:616	実行時につなぐ部品
+Module loaded successfully	モジュール読込完了	訳	警告(動的)	src/module.c:887	実行時につなぐ部品
+Module init failed	モジュール初期化失敗	訳	警告(動的)	src/module.c:840	実行時につなぐ部品

@@ -510,7 +510,7 @@ static MENU_UPDATE_FUNC(iso_icon_update)
 
 static MENU_UPDATE_FUNC(iso_display)
 {
-    MENU_SET_VALUE("%s", lens_info.iso ? "" : "Auto");
+    MENU_SET_VALUE("%s", lens_info.iso ? "" : T("Auto"));
     if (lens_info.iso)
     {
         if (lens_info.raw_iso == lens_info.iso_equiv_raw)
